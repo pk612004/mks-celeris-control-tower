@@ -193,12 +193,6 @@ tests/test_pipeline.py      unit and business-rule tests
 requirements.txt
 ```
 
-## Use of AI tools (transparency)
-
-This submission was built with substantial help from an AI assistant (Claude by Anthropic): drafting and debugging
-the Python pipeline, tests and dashboard code, and checking results. The data, every cleaning rule, modelling choice,
-backtest result and assumption are documented in this README, the code comments and the output files, so each step can
-be inspected and reproduced with `python run_all.py`. No external data was used.
 
 ## Environment
 
