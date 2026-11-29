@@ -1,0 +1,4 @@
+Segment,Rule_fires,Listed_stockouts,Precision,Recall,Stockout_base_rate
+"Electrical Assemblies, chip-shortage window",691,4296,0.669,0.108,0.688
+"Other families, chip-shortage window",3408,258,0.043,0.562,0.006
+"All families, outside the window",16716,1250,0.046,0.62,0.006

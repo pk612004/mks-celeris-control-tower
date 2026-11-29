@@ -1,0 +1,169 @@
+Product_Family,Indicator,Period,Corr,Lag
+Brake & Safety Systems,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.752,1
+Brake & Safety Systems,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.267,6
+Brake & Safety Systems,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.611,1
+Brake & Safety Systems,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.888,2
+Brake & Safety Systems,Auto_Production_YoY_Pct,2024-01 to 2026-10,0.569,5
+Brake & Safety Systems,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.864,2
+Brake & Safety Systems,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.269,0
+Brake & Safety Systems,Vehicle_Inventory_Days,2024-01 to 2026-10,-0.802,1
+Brake & Safety Systems,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.34,0
+Brake & Safety Systems,Raw_Material_Cost_Index,2021-01 to 2023-12,-0.382,6
+Brake & Safety Systems,Raw_Material_Cost_Index,2024-01 to 2026-10,-0.779,0
+Brake & Safety Systems,Raw_Material_Cost_Index,2021-01 to 2026-10,0.303,0
+Brake & Safety Systems,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.763,0
+Brake & Safety Systems,New_Vehicle_Orders_Index,2024-01 to 2026-10,-0.693,0
+Brake & Safety Systems,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.629,1
+Brake & Safety Systems,Industrial_Util_Rate_Pct,2021-01 to 2023-12,-0.749,6
+Brake & Safety Systems,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.684,6
+Brake & Safety Systems,Industrial_Util_Rate_Pct,2021-01 to 2026-10,-0.441,6
+Brake & Safety Systems,Fuel_Price_Index,2021-01 to 2023-12,-0.443,6
+Brake & Safety Systems,Fuel_Price_Index,2024-01 to 2026-10,-0.856,2
+Brake & Safety Systems,Fuel_Price_Index,2021-01 to 2026-10,-0.277,6
+Brake & Safety Systems,EV_Adoption_Index,2021-01 to 2023-12,-0.438,0
+Brake & Safety Systems,EV_Adoption_Index,2024-01 to 2026-10,0.143,3
+Brake & Safety Systems,EV_Adoption_Index,2021-01 to 2026-10,0.103,2
+Chassis & Structural,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.719,1
+Chassis & Structural,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.823,3
+Chassis & Structural,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.68,1
+Chassis & Structural,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.87,2
+Chassis & Structural,Auto_Production_YoY_Pct,2024-01 to 2026-10,-0.59,0
+Chassis & Structural,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.845,2
+Chassis & Structural,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.22,0
+Chassis & Structural,Vehicle_Inventory_Days,2024-01 to 2026-10,0.593,6
+Chassis & Structural,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.208,0
+Chassis & Structural,Raw_Material_Cost_Index,2021-01 to 2023-12,0.435,0
+Chassis & Structural,Raw_Material_Cost_Index,2024-01 to 2026-10,-0.613,0
+Chassis & Structural,Raw_Material_Cost_Index,2021-01 to 2026-10,0.386,0
+Chassis & Structural,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.767,1
+Chassis & Structural,New_Vehicle_Orders_Index,2024-01 to 2026-10,0.653,6
+Chassis & Structural,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.708,1
+Chassis & Structural,Industrial_Util_Rate_Pct,2021-01 to 2023-12,-0.613,6
+Chassis & Structural,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.669,5
+Chassis & Structural,Industrial_Util_Rate_Pct,2021-01 to 2026-10,-0.417,6
+Chassis & Structural,Fuel_Price_Index,2021-01 to 2023-12,-0.382,6
+Chassis & Structural,Fuel_Price_Index,2024-01 to 2026-10,-0.506,3
+Chassis & Structural,Fuel_Price_Index,2021-01 to 2026-10,-0.292,6
+Chassis & Structural,EV_Adoption_Index,2021-01 to 2023-12,-0.382,0
+Chassis & Structural,EV_Adoption_Index,2024-01 to 2026-10,0.875,2
+Chassis & Structural,EV_Adoption_Index,2021-01 to 2026-10,0.129,2
+Electrical Assemblies,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.935,2
+Electrical Assemblies,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.955,2
+Electrical Assemblies,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.913,2
+Electrical Assemblies,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.674,3
+Electrical Assemblies,Auto_Production_YoY_Pct,2024-01 to 2026-10,0.216,4
+Electrical Assemblies,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.631,3
+Electrical Assemblies,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.663,0
+Electrical Assemblies,Vehicle_Inventory_Days,2024-01 to 2026-10,0.893,6
+Electrical Assemblies,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.569,0
+Electrical Assemblies,Raw_Material_Cost_Index,2021-01 to 2023-12,0.837,0
+Electrical Assemblies,Raw_Material_Cost_Index,2024-01 to 2026-10,0.427,5
+Electrical Assemblies,Raw_Material_Cost_Index,2021-01 to 2026-10,0.704,0
+Electrical Assemblies,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.965,2
+Electrical Assemblies,New_Vehicle_Orders_Index,2024-01 to 2026-10,0.914,4
+Electrical Assemblies,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.931,2
+Electrical Assemblies,Industrial_Util_Rate_Pct,2021-01 to 2023-12,0.697,0
+Electrical Assemblies,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.872,2
+Electrical Assemblies,Industrial_Util_Rate_Pct,2021-01 to 2026-10,0.695,0
+Electrical Assemblies,Fuel_Price_Index,2021-01 to 2023-12,0.274,0
+Electrical Assemblies,Fuel_Price_Index,2024-01 to 2026-10,-0.583,0
+Electrical Assemblies,Fuel_Price_Index,2021-01 to 2026-10,0.203,0
+Electrical Assemblies,EV_Adoption_Index,2021-01 to 2023-12,-0.719,0
+Electrical Assemblies,EV_Adoption_Index,2024-01 to 2026-10,0.816,0
+Electrical Assemblies,EV_Adoption_Index,2021-01 to 2026-10,0.24,0
+Hydraulic Systems,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.951,3
+Hydraulic Systems,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.968,3
+Hydraulic Systems,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.948,3
+Hydraulic Systems,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.483,3
+Hydraulic Systems,Auto_Production_YoY_Pct,2024-01 to 2026-10,0.128,5
+Hydraulic Systems,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.436,3
+Hydraulic Systems,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.833,3
+Hydraulic Systems,Vehicle_Inventory_Days,2024-01 to 2026-10,0.825,6
+Hydraulic Systems,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.67,0
+Hydraulic Systems,Raw_Material_Cost_Index,2021-01 to 2023-12,0.905,0
+Hydraulic Systems,Raw_Material_Cost_Index,2024-01 to 2026-10,0.414,6
+Hydraulic Systems,Raw_Material_Cost_Index,2021-01 to 2026-10,0.738,0
+Hydraulic Systems,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.969,2
+Hydraulic Systems,New_Vehicle_Orders_Index,2024-01 to 2026-10,0.9,5
+Hydraulic Systems,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.914,2
+Hydraulic Systems,Industrial_Util_Rate_Pct,2021-01 to 2023-12,0.81,0
+Hydraulic Systems,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.858,2
+Hydraulic Systems,Industrial_Util_Rate_Pct,2021-01 to 2026-10,0.742,0
+Hydraulic Systems,Fuel_Price_Index,2021-01 to 2023-12,0.512,0
+Hydraulic Systems,Fuel_Price_Index,2024-01 to 2026-10,-0.561,0
+Hydraulic Systems,Fuel_Price_Index,2021-01 to 2026-10,0.356,0
+Hydraulic Systems,EV_Adoption_Index,2021-01 to 2023-12,-0.786,0
+Hydraulic Systems,EV_Adoption_Index,2024-01 to 2026-10,0.8,0
+Hydraulic Systems,EV_Adoption_Index,2021-01 to 2026-10,0.175,0
+Powertrain Components,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.826,3
+Powertrain Components,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.84,2
+Powertrain Components,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.786,3
+Powertrain Components,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.76,4
+Powertrain Components,Auto_Production_YoY_Pct,2024-01 to 2026-10,0.447,4
+Powertrain Components,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.749,4
+Powertrain Components,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.51,3
+Powertrain Components,Vehicle_Inventory_Days,2024-01 to 2026-10,0.8,6
+Powertrain Components,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.484,0
+Powertrain Components,Raw_Material_Cost_Index,2021-01 to 2023-12,0.747,0
+Powertrain Components,Raw_Material_Cost_Index,2024-01 to 2026-10,0.662,5
+Powertrain Components,Raw_Material_Cost_Index,2021-01 to 2026-10,0.665,0
+Powertrain Components,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.9,2
+Powertrain Components,New_Vehicle_Orders_Index,2024-01 to 2026-10,0.974,4
+Powertrain Components,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.88,2
+Powertrain Components,Industrial_Util_Rate_Pct,2021-01 to 2023-12,0.657,0
+Powertrain Components,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.956,2
+Powertrain Components,Industrial_Util_Rate_Pct,2021-01 to 2026-10,0.674,1
+Powertrain Components,Fuel_Price_Index,2021-01 to 2023-12,0.176,1
+Powertrain Components,Fuel_Price_Index,2024-01 to 2026-10,-0.716,0
+Powertrain Components,Fuel_Price_Index,2021-01 to 2026-10,0.175,2
+Powertrain Components,EV_Adoption_Index,2021-01 to 2023-12,-0.539,0
+Powertrain Components,EV_Adoption_Index,2024-01 to 2026-10,0.646,0
+Powertrain Components,EV_Adoption_Index,2021-01 to 2026-10,0.225,0
+Precision Machined Parts,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.871,2
+Precision Machined Parts,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.958,3
+Precision Machined Parts,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.843,2
+Precision Machined Parts,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.757,2
+Precision Machined Parts,Auto_Production_YoY_Pct,2024-01 to 2026-10,0.176,5
+Precision Machined Parts,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.706,2
+Precision Machined Parts,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.599,3
+Precision Machined Parts,Vehicle_Inventory_Days,2024-01 to 2026-10,0.758,6
+Precision Machined Parts,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.512,0
+Precision Machined Parts,Raw_Material_Cost_Index,2021-01 to 2023-12,0.701,0
+Precision Machined Parts,Raw_Material_Cost_Index,2024-01 to 2026-10,-0.482,0
+Precision Machined Parts,Raw_Material_Cost_Index,2021-01 to 2026-10,0.567,0
+Precision Machined Parts,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.903,2
+Precision Machined Parts,New_Vehicle_Orders_Index,2024-01 to 2026-10,0.92,6
+Precision Machined Parts,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.851,2
+Precision Machined Parts,Industrial_Util_Rate_Pct,2021-01 to 2023-12,0.668,0
+Precision Machined Parts,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.904,3
+Precision Machined Parts,Industrial_Util_Rate_Pct,2021-01 to 2026-10,0.656,1
+Precision Machined Parts,Fuel_Price_Index,2021-01 to 2023-12,0.283,0
+Precision Machined Parts,Fuel_Price_Index,2024-01 to 2026-10,-0.575,0
+Precision Machined Parts,Fuel_Price_Index,2021-01 to 2026-10,0.229,0
+Precision Machined Parts,EV_Adoption_Index,2021-01 to 2023-12,-0.632,0
+Precision Machined Parts,EV_Adoption_Index,2024-01 to 2026-10,0.804,0
+Precision Machined Parts,EV_Adoption_Index,2021-01 to 2026-10,0.277,0
+Thermal Management,ISM_Manufacturing_PMI,2021-01 to 2023-12,0.858,1
+Thermal Management,ISM_Manufacturing_PMI,2024-01 to 2026-10,0.911,3
+Thermal Management,ISM_Manufacturing_PMI,2021-01 to 2026-10,0.839,1
+Thermal Management,Auto_Production_YoY_Pct,2021-01 to 2023-12,0.823,2
+Thermal Management,Auto_Production_YoY_Pct,2024-01 to 2026-10,-0.364,0
+Thermal Management,Auto_Production_YoY_Pct,2021-01 to 2026-10,0.775,2
+Thermal Management,Vehicle_Inventory_Days,2021-01 to 2023-12,-0.429,0
+Thermal Management,Vehicle_Inventory_Days,2024-01 to 2026-10,0.755,6
+Thermal Management,Vehicle_Inventory_Days,2021-01 to 2026-10,-0.38,0
+Thermal Management,Raw_Material_Cost_Index,2021-01 to 2023-12,0.569,0
+Thermal Management,Raw_Material_Cost_Index,2024-01 to 2026-10,-0.597,0
+Thermal Management,Raw_Material_Cost_Index,2021-01 to 2026-10,0.485,0
+Thermal Management,New_Vehicle_Orders_Index,2021-01 to 2023-12,0.863,1
+Thermal Management,New_Vehicle_Orders_Index,2024-01 to 2026-10,0.822,6
+Thermal Management,New_Vehicle_Orders_Index,2021-01 to 2026-10,0.797,1
+Thermal Management,Industrial_Util_Rate_Pct,2021-01 to 2023-12,-0.695,6
+Thermal Management,Industrial_Util_Rate_Pct,2024-01 to 2026-10,0.772,3
+Thermal Management,Industrial_Util_Rate_Pct,2021-01 to 2026-10,-0.485,6
+Thermal Management,Fuel_Price_Index,2021-01 to 2023-12,-0.476,6
+Thermal Management,Fuel_Price_Index,2024-01 to 2026-10,-0.597,2
+Thermal Management,Fuel_Price_Index,2021-01 to 2026-10,-0.4,6
+Thermal Management,EV_Adoption_Index,2021-01 to 2023-12,-0.598,0
+Thermal Management,EV_Adoption_Index,2024-01 to 2026-10,0.897,1
+Thermal Management,EV_Adoption_Index,2021-01 to 2026-10,0.083,2

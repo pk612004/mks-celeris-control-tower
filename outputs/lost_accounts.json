@@ -1,0 +1,102 @@
+{
+ "series_stopped_before_2026_05": 41,
+ "unexplained_lost_series": [
+  {
+   "SKU_ID": "BSS-034",
+   "Region": "North America",
+   "Customer_Name": "Solaris Automotive",
+   "Last_Order": "2025-11"
+  },
+  {
+   "SKU_ID": "BSS-082",
+   "Region": "India",
+   "Customer_Name": "Quantum Drive Systems",
+   "Last_Order": "2025-12"
+  },
+  {
+   "SKU_ID": "CSS-045",
+   "Region": "India",
+   "Customer_Name": "Vantara Auto",
+   "Last_Order": "2025-10"
+  },
+  {
+   "SKU_ID": "CSS-062",
+   "Region": "Asia Pacific",
+   "Customer_Name": "Quantum Drive Systems",
+   "Last_Order": "2025-09"
+  },
+  {
+   "SKU_ID": "CSS-085",
+   "Region": "Europe",
+   "Customer_Name": "Apex Tier One",
+   "Last_Order": "2025-11"
+  },
+  {
+   "SKU_ID": "ELA-040",
+   "Region": "North America",
+   "Customer_Name": "Crestline Manufacturing",
+   "Last_Order": "2025-07"
+  },
+  {
+   "SKU_ID": "ELA-055",
+   "Region": "Latin America",
+   "Customer_Name": "Orion Driveline",
+   "Last_Order": "2025-12"
+  },
+  {
+   "SKU_ID": "ELA-084",
+   "Region": "India",
+   "Customer_Name": "Vantara Auto",
+   "Last_Order": "2025-10"
+  },
+  {
+   "SKU_ID": "HYD-061",
+   "Region": "Europe",
+   "Customer_Name": "Nexon Motor Group",
+   "Last_Order": "2025-10"
+  },
+  {
+   "SKU_ID": "HYD-081",
+   "Region": "North America",
+   "Customer_Name": "Quantum Drive Systems",
+   "Last_Order": "2025-03"
+  },
+  {
+   "SKU_ID": "PMP-022",
+   "Region": "India",
+   "Customer_Name": "Helios Auto Parts",
+   "Last_Order": "2025-12"
+  },
+  {
+   "SKU_ID": "PMP-076",
+   "Region": "India",
+   "Customer_Name": "Meridian Assembly",
+   "Last_Order": "2025-10"
+  },
+  {
+   "SKU_ID": "PTC-002",
+   "Region": "North America",
+   "Customer_Name": "Quantum Drive Systems",
+   "Last_Order": "2025-05"
+  },
+  {
+   "SKU_ID": "PTC-003",
+   "Region": "Europe",
+   "Customer_Name": "Solaris Automotive",
+   "Last_Order": "2025-10"
+  },
+  {
+   "SKU_ID": "PTC-038",
+   "Region": "North America",
+   "Customer_Name": "Vantara Auto",
+   "Last_Order": "2025-10"
+  },
+  {
+   "SKU_ID": "THM-015",
+   "Region": "North America",
+   "Customer_Name": "Crestline Manufacturing",
+   "Last_Order": "2025-06"
+  }
+ ],
+ "customers_zero_last_12m": []
+}

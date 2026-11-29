@@ -1,0 +1,204 @@
+{
+ "train_rows_raw": 248248,
+ "train_rows_clean": 244565,
+ "issues": [
+  {
+   "file": "macro_indicators",
+   "issue_type": "Duplicate month",
+   "rows_affected": 2,
+   "action": "Averaged the duplicate rows into one"
+  },
+  {
+   "file": "macro_indicators",
+   "issue_type": "Unit error (fraction instead of percent)",
+   "rows_affected": 12,
+   "action": "Multiplied by 100"
+  },
+  {
+   "file": "macro_indicators",
+   "issue_type": "Decimal shift in ISM_Manufacturing_PMI",
+   "rows_affected": 1,
+   "action": "Rescaled by 10x to match neighbours"
+  },
+  {
+   "file": "macro_indicators",
+   "issue_type": "Missing value",
+   "rows_affected": 5,
+   "action": "Linear interpolation between neighbouring months"
+  },
+  {
+   "file": "inventory_stockouts",
+   "issue_type": "Fill_Rate_Pct does not reconcile with units",
+   "rows_affected": 4644,
+   "action": "Recomputed Fill_Rate_Pct from units; units are trusted"
+  },
+  {
+   "file": "train",
+   "issue_type": "Inconsistent region labels",
+   "rows_affected": 6199,
+   "action": "Mapped to canonical label"
+  },
+  {
+   "file": "train",
+   "issue_type": "Inconsistent channel labels",
+   "rows_affected": 3745,
+   "action": "Mapped to canonical label"
+  },
+  {
+   "file": "train",
+   "issue_type": "Malformed SKU_ID (case, spaces, separators, missing zero-padding)",
+   "rows_affected": 3741,
+   "action": "Rebuilt as FAM-NNN"
+  },
+  {
+   "file": "train",
+   "issue_type": "Customer name variants (typos, case, spacing, 'Inc.')",
+   "rows_affected": 2490,
+   "action": "Fuzzy-matched to 12 canonical customers"
+  },
+  {
+   "file": "train",
+   "issue_type": "Non-standard date format",
+   "rows_affected": 9967,
+   "action": "Parsed to YYYY-MM"
+  },
+  {
+   "file": "train",
+   "issue_type": "Impossible year in Date (e.g. 2062 for 2026)",
+   "rows_affected": 30,
+   "action": "Replaced year with the Year column (Load_Timestamp agrees)"
+  },
+  {
+   "file": "train",
+   "issue_type": "Year/Month columns disagree with Date",
+   "rows_affected": 246,
+   "action": "Date is authoritative; Year/Month rebuilt from Date"
+  },
+  {
+   "file": "train",
+   "issue_type": "Record loaded twice (duplicate Record_ID)",
+   "rows_affected": 3682,
+   "action": "Kept the row with the latest Load_Timestamp"
+  },
+  {
+   "file": "train",
+   "issue_type": "Blank Product_Family",
+   "rows_affected": 1228,
+   "action": "Filled from sku_master"
+  },
+  {
+   "file": "train",
+   "issue_type": "Blank SKU_Description",
+   "rows_affected": 982,
+   "action": "Filled from sku_master"
+  },
+  {
+   "file": "train",
+   "issue_type": "Business_Unit contradicts sku_master",
+   "rows_affected": 524,
+   "action": "sku_master is trusted"
+  },
+  {
+   "file": "train",
+   "issue_type": "Negative units and revenue (sign error)",
+   "rows_affected": 491,
+   "action": "Took absolute value"
+  },
+  {
+   "file": "train",
+   "issue_type": "Price x100 (cents recorded as dollars)",
+   "rows_affected": 614,
+   "action": "Replaced with list price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Price x10 (decimal shift)",
+   "rows_affected": 385,
+   "action": "Replaced with list price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Europe price recorded in EUR not USD (2022-Q1)",
+   "rows_affected": 495,
+   "action": "Replaced with USD list price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Zero price on a row with units",
+   "rows_affected": 295,
+   "action": "Replaced with list price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Other price deviation >2%",
+   "rows_affected": 3,
+   "action": "Replaced with list price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Units x100 (e.g. '9,600' for 96)",
+   "rows_affected": 75,
+   "action": "Recovered units from revenue / price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Units x10",
+   "rows_affected": 293,
+   "action": "Recovered units from revenue / price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Revenue x10 (units and price agree)",
+   "rows_affected": 810,
+   "action": "Recomputed revenue = units x price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Missing units recoverable from revenue",
+   "rows_affected": 2545,
+   "action": "Units = revenue / price"
+  },
+  {
+   "file": "train",
+   "issue_type": "Missing units, no revenue",
+   "rows_affected": 999,
+   "action": "Left missing (treated like a missing month, not zero)"
+  },
+  {
+   "file": "train",
+   "issue_type": "Revenue does not reconcile with units x price",
+   "rows_affected": 1915,
+   "action": "Recomputed revenue"
+  },
+  {
+   "file": "train",
+   "issue_type": "Blank region",
+   "rows_affected": 737,
+   "action": "Inferred 736 from SKU+customer and the region missing that month; rest dropped"
+  },
+  {
+   "file": "train",
+   "issue_type": "Sales before Launch_Date",
+   "rows_affected": 16,
+   "action": "Flagged; master data vs transactions conflict"
+  },
+  {
+   "file": "inventory_stockouts",
+   "issue_type": "Shipped_Units differs from train Units_Sold",
+   "rows_affected": 62,
+   "action": "Train value kept for history; Requested_Units used as demand"
+  },
+  {
+   "file": "train",
+   "issue_type": "Stockout months (listed) - shipments below demand",
+   "rows_affected": 5804,
+   "action": "Demand = Requested_Units"
+  },
+  {
+   "file": "train",
+   "issue_type": "Month after a stockout includes back-orders",
+   "rows_affected": 1050,
+   "action": "Demand = shipped - back-ordered units from previous month"
+  }
+ ]
+}

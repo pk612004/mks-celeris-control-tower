@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celeris Planning Control Tower</title>
+<style>
+  :root { --ink:#1c1b19; --quiet:#6f6b63; --line:#e3dfd6; --bg:#f8fafc; --card:#fff; --hist:#2e2c29;
+          --fc:#0f6e6e; --band:rgba(15,110,110,.13); --ship:#a8a399; --bad:#a8432c; --good:#4d7c3a; --warn:#b0701e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:16px 24px 8px; background:var(--card); border-bottom:1px solid var(--line); }
+  h1 { font-size:20px; margin:0; }
+  .sub { color:var(--quiet); font-size:12.5px; margin-top:2px; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px; padding:10px 24px; background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; align-items:flex-end; }
+  .filters label { display:flex; flex-direction:column; font-size:11.5px; color:var(--quiet); }
+  .filters select { min-width:150px; padding:5px 6px; border:1px solid #d2cdc2; border-radius:6px; background:#fff; font-size:13px; }
+  .filters button, .btn { padding:6px 12px; border:1px solid #d2cdc2; border-radius:6px; background:#fff; cursor:pointer; font-size:13px; }
+  .filters .count { font-size:12px; color:var(--quiet); margin-left:auto; }
+  nav { display:flex; flex-wrap:wrap; gap:4px; padding:8px 24px 0; background:var(--card); border-bottom:1px solid var(--line); }
+  nav .grp { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--quiet); padding:8px 6px 0 14px; }
+  nav button { border:0; background:none; padding:8px 10px; font-size:13.5px; cursor:pointer; color:var(--quiet); border-bottom:2px solid transparent; }
+  nav button.on { color:var(--ink); border-bottom-color:var(--fc); font-weight:600; }
+  main { padding:18px 24px 40px; max-width:1280px; }
+  .view { display:none; } .view.on { display:block; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  .card h3 { margin:0 0 2px; font-size:15px; } .card .note { color:var(--quiet); font-size:12px; margin-bottom:8px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; } .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  @media (max-width:900px) { .grid2,.grid3 { grid-template-columns:1fr; } }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:16px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .kpi .l { font-size:12px; color:var(--quiet); } .kpi .v { font-size:22px; font-weight:650; margin-top:2px; } .kpi .d { font-size:12px; color:var(--quiet); }
+  table { border-collapse:collapse; width:100%; font-size:12.5px; }
+  th, td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:600; color:var(--quiet); font-size:11.5px; text-transform:uppercase; letter-spacing:.03em; position:sticky; top:0; background:#fff; }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  tr.click { cursor:pointer; } tr.click:hover { background:#eff6ff; }
+  .scroll { max-height:420px; overflow:auto; }
+  svg text { font-family:inherit; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--quiet); margin-top:4px; }
+  .legend i { display:inline-block; width:18px; height:3px; vertical-align:middle; margin-right:5px; }
+  .pill { white-space:nowrap; display:inline-block; padding:1px 7px; border-radius:999px; font-size:11.5px; background:#efece5; }
+  .pill.err { background:#fee2e2; color:#991b1b; } .pill.real { background:#dbeafe; color:#1e40af; } .pill.sys { background:#fef3c7; color:#92400e; } .pill.md { background:#ede9fe; color:#5b21b6; }
+  .slider { display:grid; grid-template-columns:230px 1fr 60px; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
+  .muted { color:var(--quiet); }
+
+  body { background:#f4f6fa; }
+  .app { display:flex; min-height:100vh; }
+  aside#side { width:228px; flex:0 0 228px; background:#0f172a; color:#cbd5e1; position:sticky; top:0; height:100vh; overflow:auto; padding:18px 12px; }
+  aside .brand { color:#fff; font-weight:700; font-size:15px; line-height:1.25; padding:0 8px 4px; }
+  aside .brand small { display:block; color:#94a3b8; font-weight:500; font-size:11.5px; margin-top:3px; }
+  aside .grp { font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:#8b877d; padding:16px 8px 6px; }
+  aside button.nv { display:block; width:100%; text-align:left; border:0; background:none; color:#cbd5e1; padding:7px 10px; border-radius:7px; font-size:13.5px; cursor:pointer; }
+  aside button.nv:hover { background:#1e293b; color:#fff; }
+  aside button.nv.on { background:#0f6e6e; color:#fff; font-weight:600; }
+  aside .tourbtn { margin:18px 6px 0; width:calc(100% - 12px); padding:9px 10px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-weight:600; cursor:pointer; }
+  aside .tourbtn:hover { background:#0f6e6e; border-color:#0f6e6e; }
+  aside .foot { font-size:11px; color:#8b877d; padding:14px 8px 0; line-height:1.4; }
+  .content { flex:1; min-width:0; }
+  header { padding:16px 28px 10px; }
+  main { padding:16px 28px 48px; max-width:1320px; }
+  .filters { padding:10px 28px; box-shadow:0 1px 0 #e3dfd6; }
+  .filters input[type=search] { min-width:190px; padding:6px 9px; border:1px solid #d2cdc2; border-radius:6px; font-size:13px; }
+  .card { border-radius:12px; box-shadow:0 1px 2px rgba(15,23,42,.04); }
+  .hero { background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%); color:#e2e8f0; border-radius:14px; padding:20px 24px; margin-bottom:16px; }
+  .hero h2 { margin:0 0 6px; font-size:19px; color:#fff; } .hero p { margin:0; font-size:14px; line-height:1.6; max-width:1100px; }
+  .hero b { color:#fff; } .hero .tag { display:inline-block; background:rgba(255,255,255,.12); padding:1px 8px; border-radius:999px; font-size:11.5px; margin-right:6px; }
+  .money { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:16px; }
+  .money .m { background:#fff; border:1px solid var(--line); border-radius:12px; padding:13px 15px; position:relative; }
+  .money .m .l { font-size:12px; color:var(--quiet); } .money .m .v { font-size:24px; font-weight:700; margin:3px 0 1px; }
+  .money .m .d { font-size:12px; color:var(--quiet); line-height:1.35; } .money .m.alert { border-left:4px solid var(--bad); } .money .m.good { border-left:4px solid var(--good); } .money .m.info { border-left:4px solid var(--fc); } .money .m.warn { border-left:4px solid var(--warn); }
+  .actions { display:flex; flex-direction:column; gap:8px; }
+  .act { display:grid; grid-template-columns:34px 1fr 130px 92px; gap:12px; align-items:center; border:1px solid var(--line); border-radius:10px; padding:10px 12px; background:#fff; }
+  .act .ic { width:34px; height:34px; border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:17px; }
+  .act .t { font-weight:600; font-size:13.5px; } .act .x { font-size:12.5px; color:var(--quiet); margin-top:1px; }
+  .act .val { text-align:right; font-weight:700; font-size:15px; } .act .val small { display:block; font-weight:500; font-size:11px; color:var(--quiet); }
+  .act button { border:1px solid #c7d2fe; background:#eef2ff; color:#1e40af; border-radius:7px; padding:6px 8px; cursor:pointer; font-size:12.5px; font-weight:600; }
+  .badge { display:inline-block; padding:1px 8px; border-radius:999px; font-size:11.5px; font-weight:600; }
+  .badge.g { background:#d1fae5; color:#065f46; } .badge.a { background:#fef3c7; color:#92400e; } .badge.r { background:#fee2e2; color:#991b1b; }
+  .up { color:var(--good); font-weight:600; } .down { color:var(--bad); font-weight:600; }
+  #tour { position:fixed; right:24px; bottom:24px; width:420px; background:#0f172a; color:#e2e8f0; border-radius:14px; padding:16px 18px; box-shadow:0 12px 40px rgba(15,23,42,.35); z-index:50; display:none; }
+  #tour h4 { margin:0 0 6px; color:#fff; font-size:15px; } #tour p { margin:0 0 12px; font-size:13.5px; line-height:1.55; }
+  #tour .row { display:flex; justify-content:space-between; align-items:center; } #tour .n { font-size:12px; color:#94a3b8; }
+  #tour button { border:0; border-radius:7px; padding:6px 12px; margin-left:6px; cursor:pointer; font-weight:600; } #tour .nx { background:#0f6e6e; color:#fff; } #tour .pv { background:#334155; color:#e2e8f0; }
+  .spark { display:block; }
+  @media (max-width:1000px) { aside#side { display:none; } .act { grid-template-columns:34px 1fr; } .act .val, .act button { grid-column:2; text-align:left; } }
+
+  /* ---- Reimagination Lab theme: cream paper, chunky Archivo Black headings, ink borders + hard shadows, dome shapes ---- */
+  /*__FONTS__*/
+  :root { --bg:#e9e4d4; --bg2:#ded8c5; --panel:#f3efe2; --panel2:#fbf8ef; --line:rgba(20,24,58,.18); --ink:#14183a; --quiet:#4a4f73; --sh:#14183a;
+          --axis:#5d6288; --grid:rgba(20,24,58,.09); --muted:#8e92ad; --muted2:#cfcab8; --cell:rgba(20,24,58,.04);
+          --hist:#14183a; --fc:#2e40dc; --accrgb:46,64,220; --band:rgba(46,64,220,.16); --ship:#9a9eb9; --good:#14804a; --bad:#e0306f; --badrgb:224,48,111;
+          --warn:#c76a00; --warn2:#d9480f; --amber:#ff9a1f; --amberrgb:255,154,31; --violet:#7b5cf0; --pink:#ff5fa3; --yellow:#ffd84d; --mint:#4fd6a0;
+          --t-yellow:#ffd84d; --t-pink:#ffb3d6; --t-lav:#c9d1ff; --t-mint:#bff0d8; --t-peach:#ffd2a1; --tile-ink:#14183a;
+          --shade:rgba(255,154,31,.16); --onacc:#fff; --glow:4px 4px 0 var(--sh);
+          --head:"Archivo Black","Arial Black",Impact,sans-serif; --disp:"DM Sans",-apple-system,"Segoe UI",sans-serif; --mono:var(--disp); }
+  body.dark { --bg:#0f1230; --bg2:#161a44; --panel:#181c4a; --panel2:#1d2254; --line:rgba(255,255,255,.16); --ink:#f3f4ff; --quiet:#b7bce2; --sh:#04061a;
+          --axis:#9aa0cf; --grid:rgba(255,255,255,.08); --muted:#6f75a8; --muted2:#2c3170; --cell:rgba(255,255,255,.04); --hist:#f3f4ff;
+          --fc:#7d8cff; --accrgb:125,140,255; --band:rgba(125,140,255,.2); --ship:#5d6290; --good:#4fd68e; --bad:#ff6b9d; --badrgb:255,107,157;
+          --warn:#ffb347; --warn2:#ff8a4c; --onacc:#0f1230; }
+  html, body { background:var(--bg); }
+  body { color:var(--ink); font-family:var(--disp); font-size:14.5px; font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased; transition:background-color .25s, color .25s; }
+  body::before { content:""; position:fixed; z-index:-1; pointer-events:none; width:520px; height:460px; right:-140px; top:-120px; background:var(--t-pink); opacity:.45;
+     border-radius:46% 54% 58% 42% / 52% 44% 56% 48%; transform:translateZ(0); }
+  body::after { content:""; position:fixed; z-index:-1; pointer-events:none; width:420px; height:380px; left:180px; bottom:-200px; background:var(--t-lav); opacity:.5;
+     border-radius:58% 42% 46% 54% / 44% 56% 48% 52%; transform:translateZ(0); }
+  body.dark::before, body.dark::after { opacity:.12; }
+  h1, h2, h3, h4 { font-family:var(--head); font-weight:400; letter-spacing:-.005em; }
+  h1 { font-size:26px; line-height:1.05; }
+  h1 .acc { color:var(--fc); padding-bottom:4px;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 14' preserveAspectRatio='none'><path d='M3 9C28 2 46 12 72 7S118 3 142 8 196 11 237 4' fill='none' stroke='%23ff9a1f' stroke-width='5' stroke-linecap='round'/></svg>") no-repeat left bottom/100% .28em; }
+  .sub { color:var(--quiet); }
+  header { background:transparent; border-bottom:2px solid var(--ink); display:flex; align-items:center; gap:12px; }
+  header .live { white-space:nowrap; flex:none; display:inline-flex; align-items:center; gap:7px; font:800 12px var(--disp); color:var(--good); background:rgba(79,214,160,.28); padding:6px 13px; border-radius:99px; margin-left:auto; }
+  header .live i { width:8px; height:8px; border-radius:50%; background:currentColor; animation:blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity:.25; } }
+  #themebtn, #printbtn { white-space:nowrap; flex:none; background:var(--panel); color:var(--ink); border:2px solid var(--ink); border-radius:99px; padding:7px 15px; cursor:pointer; font:800 13px var(--disp); box-shadow:3px 3px 0 var(--sh); transition:transform .12s, box-shadow .12s; }
+  #printbtn { background:var(--fc); color:#fff; }
+  #themebtn:hover, #printbtn:hover { transform:translate(-1px,-1px); box-shadow:5px 5px 0 var(--sh); }
+  #themebtn:active, #printbtn:active { transform:translate(2px,2px); box-shadow:1px 1px 0 var(--sh); }
+  .printhead { display:none; }
+  @media print {
+    :root, body, body.dark { --bg:#fff; --panel:#fff; --panel2:#fff; --line:#d5d2c6; --ink:#14183a; --quiet:#4a4f73; --sh:#14183a; --axis:#5d6288; --grid:#ebe7dc; --muted:#8e92ad; --muted2:#cfcab8;
+      --hist:#14183a; --fc:#2e40dc; --accrgb:46,64,220; --band:rgba(46,64,220,.14); --good:#14804a; --bad:#e0306f; --badrgb:224,48,111; --onacc:#fff; }
+    body::before, body::after, aside#side, .filters, header .live, #themebtn, #printbtn, .ticker, #tour, .acttab a, .spk { display:none !important; }
+    .app { display:block !important; } .content { margin:0 !important; } header { border:0; padding:0 0 6px; }
+    .card, .summary, .money .m, .kpis .kpi { box-shadow:none !important; break-inside:avoid; border:1.5px solid #14183a !important; }
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+    svg path.draw { stroke-dashoffset:0 !important; } svg .fadein { opacity:1 !important; }
+    .printhead { display:block; font:600 11px var(--disp); color:#4a4f73; margin:0 0 10px; }
+    .money { grid-template-columns:repeat(5,1fr) !important; } .summary { grid-template-columns:1fr 200px !important; }
+    @page { size:A4 landscape; margin:10mm; }
+  }
+  .filters { background:var(--bg); border-bottom:2px solid var(--ink); box-shadow:none; }
+  .filters label { color:var(--quiet); font-weight:800; font-size:11px; letter-spacing:.06em; text-transform:uppercase; }
+  .filters select, .filters input[type=search], .filters button, .btn { background:var(--panel2); color:var(--ink); border:2px solid var(--ink); border-radius:12px; font:600 13.5px var(--disp); box-shadow:3px 3px 0 var(--sh); transition:transform .12s, box-shadow .12s; }
+  .filters select:hover, .filters input:focus, .btn:hover, .filters button:hover { transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--sh); outline:none; }
+  .filters button { background:var(--yellow); color:#14183a; font-weight:800; }
+  .filters .count { color:var(--fc); font-weight:800; }
+  aside#side { background:var(--panel); border-right:2px solid var(--ink); color:var(--ink); }
+  aside .brand { color:var(--ink); font:400 18px var(--head); letter-spacing:-.01em; display:block; }
+  aside .brand .mark { display:inline-block; width:30px; height:30px; vertical-align:-8px; margin-right:7px; }
+  aside .brand b { color:var(--pink); } aside .brand small { color:var(--quiet); font:600 12px var(--disp); }
+  aside .grp { color:var(--fc); font:800 10.5px var(--disp); letter-spacing:.12em; display:flex; align-items:center; gap:8px; }
+  aside .grp::before { content:""; width:18px; height:8px; border-radius:99px; background:currentColor; transform:rotate(-8deg); flex:none; }
+  aside button.nv { color:var(--ink); font:600 14px var(--disp); border-radius:99px; border:2px solid transparent; padding:6px 12px; transition:background .15s; position:relative; }
+  aside button.nv:hover { background:rgba(var(--accrgb),.1); }
+  aside button.nv.on { color:#fff; background:var(--fc); border-color:var(--ink); box-shadow:3px 3px 0 var(--sh); font-weight:800; }
+  aside .tourbtn { background:var(--yellow); color:#14183a; border:2px solid var(--ink); border-radius:99px; font:800 14px var(--disp); box-shadow:4px 4px 0 var(--sh); transition:transform .12s, box-shadow .12s; }
+  aside .tourbtn:hover { transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--sh); }
+  aside .tourbtn:active { transform:translate(2px,2px); box-shadow:1px 1px 0 var(--sh); }
+  aside .foot { color:var(--quiet); }
+  /* cards: dome top and bottom, ink border, hard shadow */
+  .card { position:relative; background:var(--panel); border:2px solid var(--ink); border-radius:50% / 34px; padding:26px 30px 24px; box-shadow:6px 6px 0 var(--sh);
+          animation:fadeUp .5s cubic-bezier(.2,.7,.2,1) both; }
+  .card::after { content:none; }
+  .card h3 { font:400 19px var(--head); color:var(--ink); margin-bottom:2px; } .card .note { color:var(--quiet); }
+  .view > *:nth-child(1) { animation-delay:.02s } .view > *:nth-child(2) { animation-delay:.08s } .view > *:nth-child(3) { animation-delay:.14s } .view > *:nth-child(4) { animation-delay:.2s }
+  .view > *:nth-child(5) { animation-delay:.26s } .view > *:nth-child(6) { animation-delay:.32s } .view > *:nth-child(n+7) { animation-delay:.38s }
+  .grid2 > .card:nth-child(2), .grid3 > .card:nth-child(2) { animation-delay:.12s } .grid3 > .card:nth-child(3) { animation-delay:.2s }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  table { color:var(--ink); } th { background:transparent; color:var(--quiet); font:800 10.5px var(--disp); letter-spacing:.08em; text-transform:uppercase; }
+  td, th { border-bottom:1.5px solid var(--line); } tr.click:hover, .acttab tr:hover { background:rgba(255,216,77,.28); }
+  .scroll::-webkit-scrollbar { width:9px; height:9px; } .scroll::-webkit-scrollbar-thumb { background:var(--ink); border-radius:9px; }
+  /* tiles: pastel, chunky numbers */
+  .kpis .kpi, .money .m { background:var(--t-lav); color:var(--tile-ink); border:2px solid var(--ink); border-radius:50% / 22%; box-shadow:5px 5px 0 var(--sh); animation:fadeUp .5s both; transition:transform .15s, box-shadow .15s; }
+  .kpis .kpi:hover, .money .m:hover { transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--sh); }
+  .kpis .kpi:nth-child(5n+1), .money .m:nth-child(5n+1) { background:var(--t-yellow); } .kpis .kpi:nth-child(5n+2), .money .m:nth-child(5n+2) { background:var(--t-pink); }
+  .kpis .kpi:nth-child(5n+3), .money .m:nth-child(5n+3) { background:var(--t-lav); } .kpis .kpi:nth-child(5n+4), .money .m:nth-child(5n+4) { background:var(--t-mint); }
+  .kpis .kpi:nth-child(5n+5), .money .m:nth-child(5n+5) { background:var(--t-peach); }
+  .kpi .l, .money .m .l { color:#3d4266; font:800 10.5px var(--disp); letter-spacing:.09em; text-transform:uppercase; }
+  .kpi .v, .money .m .v { font:400 27px var(--head); letter-spacing:-.01em; color:#14183a; margin:6px 0 2px; }
+  .kpi .d, .money .m .d { color:#3d4266; font-size:12px; }
+  .kpi .d .up, .money .m .d .up { color:#0d6b3c; } .kpi .d .down, .money .m .d .down { color:#b0144f; }
+  .money { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; background:transparent; border:0; margin-bottom:20px; }
+  .money .m { border-left:2px solid var(--ink) !important; padding:20px 20px 18px; text-align:center; }
+  .money .m::before { content:none; }
+  .money .m:nth-child(2) { animation-delay:.06s } .money .m:nth-child(3) { animation-delay:.12s } .money .m:nth-child(4) { animation-delay:.18s } .money .m:nth-child(5) { animation-delay:.24s }
+  .kpis .kpi:nth-child(2) { animation-delay:.06s } .kpis .kpi:nth-child(3) { animation-delay:.12s } .kpis .kpi:nth-child(4) { animation-delay:.18s } .kpis .kpi:nth-child(5) { animation-delay:.24s }
+  @media (max-width:1100px) { .money { grid-template-columns:repeat(2,1fr); } }
+  /* hero: the USP-frame look from the Lab site */
+  .summary { contain:paint; position:relative; display:grid; grid-template-columns:1fr 230px; gap:24px; align-items:center; background:var(--panel); border:3px solid var(--ink); border-radius:30px;
+     padding:24px 30px; margin-bottom:20px; box-shadow:7px 7px 0 var(--sh); overflow:hidden; animation:fadeUp .5s both; }
+  .summary::before { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(105deg,transparent 35%,rgba(255,216,77,.35) 48%,rgba(255,255,255,.5) 52%,transparent 65%);
+     transform:translateX(-120%); animation:shine 5s ease-in-out infinite; }
+  @keyframes shine { 0%, 55% { transform:translateX(-120%); } 100% { transform:translateX(120%); } }
+  .summary > * { position:relative; z-index:1; }
+  .summary h2 { font:400 30px var(--head); margin:0 0 4px; letter-spacing:-.01em; } .summary h2 .acc { color:var(--pink); }
+  .summary .dt { color:var(--quiet); font:600 12px var(--disp); margin-bottom:12px; }
+  .summary p { font-size:15.5px; line-height:1.7; color:var(--ink); }
+  .summary p b { color:#14183a; background:var(--yellow); padding:0 5px; border-radius:6px; font-weight:800; }
+  .spk { position:absolute; width:var(--z,20px); height:var(--z,20px); z-index:0 !important; pointer-events:none; animation:twinkle 2.6s ease-in-out infinite; }
+  .spk svg { width:100%; height:100%; fill:var(--c); stroke:#14183a; stroke-width:1.2; }
+  @keyframes twinkle { 50% { transform:scale(.6) rotate(25deg); } }
+  .gauge { text-align:center; } .gauge .lbl { font:700 11px var(--disp); color:var(--quiet); margin-top:4px; }
+  .gauge circle.track { stroke:var(--muted2); } .gauge circle.val { stroke:url(#ggrad); stroke-linecap:round; transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1); }
+  .gauge circle.rim { stroke:var(--ink); }
+  .gauge .num { font:400 30px var(--head); fill:var(--ink); } .gauge .unit { font:800 10px var(--disp); fill:var(--quiet); letter-spacing:.1em; }
+  /* ticker: the stats strip */
+  .ticker { position:relative; overflow:hidden; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); background:var(--bg2); margin:0 -4px 20px; height:46px; display:flex; align-items:center; }
+  .ticker .track { display:flex; gap:44px; white-space:nowrap; animation:tick 60s linear infinite; padding-left:20px; font:600 14px var(--disp); color:var(--ink); will-change:transform; }
+  .ticker:hover .track { animation-play-state:paused; } .ticker b { font:400 15px var(--head); color:var(--fc); }
+  .ticker span::before { content:"✦"; color:var(--pink); margin-right:12px; }
+  @keyframes tick { to { transform:translateX(-50%); } }
+  /* actions */
+  .acttab td { vertical-align:top; padding:11px 8px; } .acttab .rk { font:400 17px var(--head); color:var(--fc); width:28px; }
+  .acttab .ttl { font-weight:800; } .acttab .why { color:var(--quiet); font-size:12.5px; margin-top:2px; }
+  .acttab .own span { display:inline-block; font:800 11.5px var(--disp); padding:4px 11px; border-radius:99px; color:var(--bg); background:var(--ink); white-space:nowrap; }
+  .acttab .vv { text-align:right; white-space:nowrap; font:400 16px var(--head); } .acttab .vv small { display:block; color:var(--quiet); font:600 11px var(--disp); }
+  .acttab a { color:#fff; background:var(--fc); text-decoration:none; font-weight:800; white-space:nowrap; cursor:pointer; padding:5px 12px; border-radius:99px; border:2px solid var(--ink); box-shadow:2px 2px 0 var(--sh); transition:transform .12s, box-shadow .12s; }
+  .acttab a:hover { transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--sh); }
+  .acttab tbody tr { animation:slideIn .45s both; } @keyframes slideIn { from { opacity:0; transform:translateX(-10px); } to { opacity:1; transform:none; } }
+  .conf { white-space:nowrap; font-size:12.5px; font-weight:700; } .conf i { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; border:1.5px solid var(--ink); }
+  .up { color:var(--good); font-weight:700; } .down { color:var(--bad); font-weight:700; }
+  .pill { border-radius:99px; background:var(--cell); color:var(--ink); border:1.5px solid var(--ink); font-weight:700; }
+  .pill.err { background:var(--t-pink); color:#14183a; } .pill.real { background:var(--t-mint); color:#14183a; } .pill.sys { background:var(--t-peach); color:#14183a; } .pill.md { background:var(--t-lav); color:#14183a; }
+  .legend { color:var(--quiet); }
+  .slider input[type=range] { accent-color:var(--fc); }
+  select option { background:var(--panel2); color:var(--ink); }
+  /* chart animations */
+  svg path.draw { stroke-dasharray:1; stroke-dashoffset:1; animation:draw 1.4s cubic-bezier(.4,.1,.2,1) forwards; }
+  @keyframes draw { to { stroke-dashoffset:0; } }
+  svg .fadein { opacity:0; animation:fade .9s .5s forwards; } @keyframes fade { to { opacity:1; } }
+  svg rect.grow { transform-box:fill-box; transform-origin:bottom; animation:growY .8s cubic-bezier(.2,.7,.2,1) both; }
+  svg rect.growx { transform-box:fill-box; transform-origin:left; animation:growX .8s cubic-bezier(.2,.7,.2,1) both; }
+  svg rect.pop { transform-box:fill-box; transform-origin:center; animation:pop .5s cubic-bezier(.2,.9,.3,1.3) both; }
+  @keyframes growY { from { transform:scaleY(0); } } @keyframes growX { from { transform:scaleX(0); } } @keyframes pop { from { transform:scale(.4); opacity:0; } }
+  svg circle.dot { animation:pop .5s both; transform-box:fill-box; transform-origin:center; }
+  #tour { background:var(--panel); color:var(--ink); border:2px solid var(--ink); border-radius:24px; box-shadow:7px 7px 0 var(--sh); animation:fadeUp .4s both; }
+  #tour h4 { color:var(--fc); font:400 18px var(--head); } #tour .n { color:var(--quiet); font-weight:800; }
+  #tour .nx { background:var(--fc); color:#fff; border:2px solid var(--ink); border-radius:99px; box-shadow:3px 3px 0 var(--sh); font-weight:800; }
+  #tour .pv { background:var(--panel2); color:var(--ink); border:2px solid var(--ink); border-radius:99px; font-weight:800; }
+  #main.swap { animation:viewIn .4s cubic-bezier(.2,.7,.2,1); } @keyframes viewIn { from { opacity:0; transform:translateY(8px); } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } svg path.draw { stroke-dashoffset:0; } svg .fadein { opacity:1; } }
+</style>
+</head>
+<body>
+<div class="app">
+<aside id="side"><div class="brand"><svg class="mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="1.5" y="1.5" width="33" height="33" rx="10" fill="#2e40dc" stroke="#14183a" stroke-width="2.5"/><path d="M9 25l6-7 5 4 7-10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="25" r="3.4" fill="#ff9a1f" stroke="#14183a" stroke-width="2"/><circle cx="20" cy="22" r="3.4" fill="#ff5fa3" stroke="#14183a" stroke-width="2"/><circle cx="27" cy="12" r="3.4" fill="#ffd84d" stroke="#14183a" stroke-width="2"/></svg>Celeris<b>·</b>Automobili<small>Demand planning · forecast Nov 2026 to May 2028</small></div><div id="nav"></div>
+<button class="tourbtn" id="tourbtn">Take the 8-step tour</button>
+<div class="foot">Every number here is calculated from the data files, none typed by hand. Point at a chart to see exact values.</div></aside>
+<div class="content">
+<header>
+  <div><h1 id="ptitle">Sales Forecast &amp; Planning <span class="acc">Control Tower</span></h1>
+  <div class="sub" id="subtitle"></div></div>
+  <span class="live"><i></i>Built from data</span><button id="printbtn" title="Print this page or save it as a PDF">⎙ Save as PDF</button><button id="themebtn" title="Switch light / dark">☾ Dark</button>
+</header>
+<div class="filters" id="filters"></div>
+<main id="main"></main>
+</div></div>
+<div id="tour"></div>
+<script>
+const D = /*__DATA__*/null;
+const M = D.months, HN = D.hist_n, FN = M.length - HN, S = D.series, NS = S.sku.length;
+const VIEWS = [
+  ["Start here", [["tower", "The big picture"], ["overview", "Sales at a glance"]]],
+  ["Past sales", [["health", "Data cleaning"], ["explorer", "Explore past sales"], ["anomaly", "Unusual months"], ["stockouts", "Out-of-stock losses"], ["leadlag", "Economy early signals"]]],
+  ["Future sales", [["accuracy", "Forecast & how accurate"], ["whatif", "What if the economy changes?"], ["procure", "How much to buy"], ["lifecycle", "New & retiring products"], ["exceptions", "Items needing attention"], ["download", "Download data"]]],
+];
+const RHO = D.calib.rho;   // series error correlation, estimated from the backtest in model.py
+const F = { family:-1, sku:-1, region:-1, channel:-1, customer:-1 };
+let current = "tower";
+
+// ---------- helpers ----------
+const fmt = v => v == null || isNaN(v) ? "–" : Math.round(v).toLocaleString("en-US");
+const fmtM = v => v == null || isNaN(v) ? "–" : (Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + "B" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + "M" : Math.abs(v) >= 1e3 ? (v / 1e3).toFixed(0) + "k" : Math.round(v).toString());
+const pct = v => v == null || isNaN(v) ? "–" : !isFinite(v) ? "new" : (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dictv = (k, i) => D.dicts[k][i];
+const sum = a => a.reduce((x, y) => x + (y || 0), 0);
+const shipBy = {}; D.ship.forEach(([s, t, u]) => { (shipBy[s] = shipBy[s] || []).push([t, u]); });
+const yearIdx = m => D.years.indexOf(+M[m].slice(0, 4));
+
+function selected() {
+  const out = [];
+  for (let i = 0; i < NS; i++) {
+    if (F.family >= 0 && S.family[i] !== F.family) continue;
+    if (F.sku >= 0 && S.sku[i] !== F.sku) continue;
+    if (F.region >= 0 && S.region[i] !== F.region) continue;
+    if (F.channel >= 0 && S.channel[i] !== F.channel) continue;
+    if (F.customer >= 0 && S.customer[i] !== F.customer) continue;
+    out.push(i);
+  }
+  return out;
+}
+function aggregate(idx) {
+  const dem = new Array(HN).fill(0), ship = new Array(HN).fill(0), rev = new Array(HN).fill(0), cnt = new Array(HN).fill(0);
+  const p10 = new Array(FN).fill(0), p50 = new Array(FN).fill(0), p90 = new Array(FN).fill(0), frev = new Array(FN).fill(0);
+  for (const s of idx) {
+    const d = D.dem[s], pr = D.price[S.sku[s]];
+    for (let t = 0; t < HN; t++) if (d[t] != null) { dem[t] += d[t]; ship[t] += d[t]; cnt[t]++; rev[t] += d[t] * (pr[yearIdx(t)] || 0); }
+    (shipBy[s] || []).forEach(([t, u]) => { ship[t] += u - (d[t] || 0); });
+    for (let k = 0; k < FN; k++) { const v = D.fc.p50[s][k]; if (v != null) { p10[k] += D.fc.p10[s][k]; p50[k] += v; p90[k] += D.fc.p90[s][k]; frev[k] += v * (pr[yearIdx(HN + k)] || 0); } }
+  }
+  for (let t = 0; t < HN; t++) if (!cnt[t]) { dem[t] = null; ship[t] = null; rev[t] = null; }
+  // Range of a SUM: summing series P10/P90 overstates it. Treat series errors as weakly correlated (rho = RHO):
+  // var = (1-rho)*sum(sigma^2) + rho*(sum sigma)^2, separately below and above P50.
+  if (idx.length > 1) for (let k = 0; k < FN; k++) {
+    let vl = 0, vh = 0, sl = 0, sh = 0;
+    for (const s of idx) { const m = D.fc.p50[s][k]; if (m == null) continue; const a = (m - D.fc.p10[s][k]) / 1.2816, b = (D.fc.p90[s][k] - m) / 1.2816; vl += a * a; vh += b * b; sl += a; sh += b; }
+    p10[k] = Math.max(0, p50[k] - 1.2816 * Math.sqrt((1 - RHO) * vl + RHO * sl * sl));
+    p90[k] = p50[k] + 1.2816 * Math.sqrt((1 - RHO) * vh + RHO * sh * sh);
+  }
+  return { dem, ship, rev, p10, p50, p90, frev };
+}
+
+// ---------- charts (plain SVG) ----------
+function niceTicks(max) {
+  if (!(max > 0)) return [0, 1];
+  const step0 = max / 4, mag = Math.pow(10, Math.floor(Math.log10(step0))), r = step0 / mag;
+  const step = (r <= 1 ? 1 : r <= 2 ? 2 : r <= 5 ? 5 : 10) * mag, out = [];
+  for (let v = 0; v <= max * 1.0001 + step; v += step) { out.push(v); if (v >= max) break; }
+  return out;
+}
+function lineChart(o) {
+  const W = o.W || 1000, H = o.height || 300, L = 64, R = 20, T = 18, B = 34, n = o.labels.length;
+  const all = [];
+  o.series.forEach(s => s.values.forEach(v => { if (v != null) all.push(v); }));
+  if (o.band) o.band.hi.forEach(v => { if (v != null) all.push(v); });
+  const ticks = niceTicks(Math.max(1, ...all)), ymax = ticks.at(-1);
+  const X = i => L + (n <= 1 ? 0 : i / (n - 1) * (W - L - R)), Y = v => H - B - v / ymax * (H - B - T);
+  let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(o.title || "chart")}">`;
+  ticks.forEach(t => { g += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--grid)"/><text x="${L - 8}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="var(--axis)">${(o.yfmt || fmtM)(t)}</text>`; });
+  o.labels.forEach((m, i) => { if (o.xEvery ? i % o.xEvery === 0 : m.endsWith("-01")) g += `<text x="${X(i)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="var(--axis)">${o.xEvery ? m : m.slice(0, 4)}</text>`; });
+  if (o.shade) o.shade.forEach(([a, b, c]) => { g += `<rect x="${X(a)}" y="${T}" width="${Math.max(2, X(b) - X(a))}" height="${H - B - T}" fill="${c || "#fef3c7"}" opacity=".55"/>`; });
+  if (o.band) {
+    let p = "", q = "";
+    o.band.lo.forEach((v, i) => { if (v != null) p += (p ? "L" : "M") + X(i) + " " + Y(v); });
+    for (let i = o.band.hi.length - 1; i >= 0; i--) if (o.band.hi[i] != null) q += "L" + X(i) + " " + Y(o.band.hi[i]);
+    if (p) g += `<path d="${p}${q}Z" fill="var(--band)" class="fadein"/>`;
+  }
+  if (o.vline != null) g += `<line x1="${X(o.vline)}" x2="${X(o.vline)}" y1="${T}" y2="${H - B}" stroke="var(--muted)" stroke-dasharray="3 3"/><text x="${X(o.vline) + 5}" y="${T + 10}" font-size="11" fill="var(--axis)">${esc(o.vlabel || "forecast →")}</text>`;
+  o.series.forEach(s => {
+    let d = "", pen = false;
+    s.values.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; });
+    g += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="${s.width || 1.8}" stroke-linejoin="round" ${s.dash ? `stroke-dasharray="${s.dash}" class="fadein"` : `pathLength="1" class="draw"`}/>`;
+  });
+  (o.markers || []).forEach(mk => { if (mk.v == null) return; g += `<circle cx="${X(mk.i)}" cy="${Y(mk.v)}" r="${mk.r || 4}" fill="${mk.color || "var(--bad)"}" fill-opacity=".85" class="dot"><title>${esc(mk.title)}</title></circle>`; });
+  // hover columns
+  o.labels.forEach((m, i) => {
+    const vals = o.series.map(s => s.values[i] == null ? null : `${s.name}: ${(o.tipfmt || fmt)(s.values[i])}`).filter(Boolean);
+    if (o.band && o.band.lo[i] != null) vals.push(`Likely range: ${fmt(o.band.lo[i])}–${fmt(o.band.hi[i])}`);
+    if (!vals.length) return;
+    const w = (W - L - R) / Math.max(1, n - 1);
+    g += `<rect x="${X(i) - w / 2}" y="${T}" width="${w}" height="${H - B - T}" fill="transparent"><title>${esc(m + "\n" + vals.join("\n"))}</title></rect>`;
+  });
+  g += "</svg>";
+  if (o.legend) g += `<div class="legend">${o.series.map(s => `<span><i style="background:${s.color}${s.dash ? ";opacity:.8" : ""}"></i>${esc(s.name)}</span>`).join("")}${o.band ? `<span><i style="background:var(--band);height:10px"></i>Likely range (8 in 10)</span>` : ""}</div>`;
+  return g;
+}
+function hbars(rows, o = {}) {
+  const W = o.W || 1000, rowH = 24, L = o.labelW || 210, H = rows.length * rowH + 26;
+  const max = Math.max(1, ...rows.map(r => Math.max(r.a || 0, r.b || 0)));
+  let g = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  rows.forEach((r, i) => {
+    const y = 6 + i * rowH, w = v => (v || 0) / max * (W - L - 150);
+    g += `<text x="${L - 8}" y="${y + 13}" text-anchor="end" font-size="12" fill="var(--ink)">${esc(r.label)}</text>`;
+    if (r.b != null) {
+      g += `<rect x="${L}" y="${y}" width="${w(r.a)}" height="8" fill="var(--muted)" class="growx"><title>${esc(o.aName + ": " + fmt(r.a))}</title></rect>`;
+      g += `<rect x="${L}" y="${y + 9}" width="${w(r.b)}" height="8" fill="var(--fc)" class="growx"><title>${esc(o.bName + ": " + fmt(r.b))}</title></rect>`;
+      g += `<text x="${L + Math.max(w(r.a), w(r.b)) + 6}" y="${y + 13}" font-size="11.5" fill="var(--axis)">${(o.fmt || fmtM)(r.b)} (${pct(growth(r.b, r.a))})</text>`;
+    } else {
+      g += `<rect x="${L}" y="${y + 3}" width="${w(r.a)}" height="12" rx="2" fill="${r.color || "var(--fc)"}" class="growx"/><text x="${L + w(r.a) + 6}" y="${y + 13}" font-size="11.5" fill="var(--axis)">${(o.fmt || fmtM)(r.a)}${r.extra ? " · " + esc(r.extra) : ""}</text>`;
+    }
+  });
+  g += "</svg>";
+  if (o.aName && o.bName) g += `<div class="legend"><span><i style="background:var(--muted)"></i>${esc(o.aName)}</span><span><i style="background:var(--fc)"></i>${esc(o.bName)}</span></div>`;
+  return g;
+}
+function heatmap(rowsL, colsL, val, txt, o = {}) {
+  const cw = o.cw || 90, rh = 26, L = o.labelW || 200, T = o.headH || 60, W = L + colsL.length * cw + 10, H = T + rowsL.length * rh + 6;
+  let g = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  colsL.forEach((c, j) => { g += `<text x="${L + j * cw + cw / 2}" y="${T - 8}" text-anchor="middle" font-size="11" fill="var(--axis)">${esc(c)}</text>`; });
+  rowsL.forEach((r, i) => {
+    g += `<text x="${L - 8}" y="${T + i * rh + 17}" text-anchor="end" font-size="12" fill="var(--ink)">${esc(r)}</text>`;
+    colsL.forEach((c, j) => {
+      const v = val(i, j), col = o.color(v);
+      g += `<rect x="${L + j * cw + 1}" y="${T + i * rh + 1}" width="${cw - 2}" height="${rh - 2}" rx="3" fill="${col}" class="pop" style="animation-delay:${((i + j) * 12) % 600}ms"><title>${esc(r + " · " + c + ": " + txt(i, j))}</title></rect><text x="${L + j * cw + cw / 2}" y="${T + i * rh + 17}" text-anchor="middle" font-size="11" fill="${o.ink ? o.ink(v) : "var(--ink)"}">${esc(txt(i, j))}</text>`;
+    });
+  });
+  return g + "</svg>";
+}
+function table(cols, rows, o = {}) {
+  let h = `<div class="${o.noscroll ? "" : "scroll"}"><table><thead><tr>${cols.map(c => `<th class="${c.n ? "n" : ""}">${esc(c.h)}</th>`).join("")}</tr></thead><tbody>`;
+  rows.slice(0, o.limit || 500).forEach((r, i) => {
+    h += `<tr ${o.click ? `class="click" data-i="${i}"` : ""}>${cols.map(c => { const v = c.f(r), t = c.html ? v : esc(v); const short = !c.html && String(v).length <= 20; return `<td class="${c.n ? "n" : ""}"${short ? ' style="white-space:nowrap"' : ""}>${t}</td>`; }).join("")}</tr>`;
+  });
+  return h + "</tbody></table></div>" + (rows.length > (o.limit || 500) ? `<div class="note">${rows.length - (o.limit || 500)} more rows not shown. Use the filters above to narrow down.</div>` : "");
+}
+function bindRows(el, rows, fn) { el.querySelectorAll("tr.click").forEach(tr => tr.onclick = () => fn(rows[+tr.dataset.i])); }
+const card = (title, note, body, id) => `<div class="card" ${id ? `id="${id}"` : ""}><h3>${title}</h3>${note ? `<div class="note">${note}</div>` : ""}${body}</div>`;
+const pad = (arr, before, after) => [...new Array(before).fill(null), ...arr, ...new Array(after).fill(null)];
+function filterText() {
+  const p = [];
+  [["family", "family"], ["sku", "sku"], ["region", "region"], ["channel", "channel"], ["customer", "customer"]].forEach(([k, d]) => { if (F[k] >= 0) p.push(dictv(d, F[k])); });
+  return p.length ? p.join(" · ") : "All products, regions, sales channels and customers";
+}
+
+// ---------- filters ----------
+function renderFilters() {
+  const el = document.getElementById("filters"), idx = selected();
+  const opts = (key, label) => {
+    // options limited to values present under the other filters
+    const keep = new Set(); const save = F[key]; F[key] = -1; selected().forEach(i => keep.add(S[key][i])); F[key] = save;
+    const list = D.dicts[key].map((v, i) => [v, i]).filter(([, i]) => keep.has(i));
+    return `<label>${label}<select data-k="${key}"><option value="-1">All</option>${list.map(([v, i]) => `<option value="${i}" ${F[key] === i ? "selected" : ""}>${esc(v)}</option>`).join("")}</select></label>`;
+  };
+  el.innerHTML = opts("family", "Product group") + opts("sku", "Product") + opts("region", "Region") + opts("channel", "Sales channel") + opts("customer", "Customer") +
+    `<label>Search a product code<input type="search" id="skusearch" list="skulist" placeholder="e.g. HYD-015"><datalist id="skulist">${D.dicts.sku.map(k => `<option value="${k}">${esc(D.sku_desc[k] || "")}</option>`).join("")}</datalist></label><button id="reset">Show everything</button><span class="count">${idx.length.toLocaleString()} product–region combinations shown</span>`;
+  el.querySelectorAll("select").forEach(s => s.onchange = () => {
+    const k = s.dataset.k; F[k] = +s.value;
+    // a SKU belongs to one family: drop a SKU that is not in the newly chosen family
+    if (k === "family" && F.sku >= 0) { const s0 = S.sku.indexOf(F.sku); if (F.family >= 0 && S.family[s0] !== F.family) F.sku = -1; }
+    if (k === "sku" && F.sku >= 0) F.family = S.family[S.sku.indexOf(F.sku)];
+    refresh(); });
+  document.getElementById("reset").onclick = () => { Object.keys(F).forEach(k => F[k] = -1); refresh(); };
+  const se = document.getElementById("skusearch");
+  se.onchange = () => { const k = D.dicts.sku.indexOf(se.value.trim().toUpperCase()); if (k >= 0) { const s0 = S.sku.indexOf(k); Object.keys(F).forEach(x => F[x] = -1); F.sku = k; F.family = S.family[s0]; if (current === "tower" || current === "overview") current = "explorer"; refresh(); } };
+}
+function setFilter(obj, view) { Object.assign(F, obj); if (view) current = view; refresh(); window.scrollTo(0, 0); }
+
+// ---------- views ----------
+const R = {};
+R.overview = () => {
+  const idx = selected(), a = aggregate(idx);
+  const last12 = sum(a.dem.slice(HN - 12)), next12 = sum(a.p50.slice(0, 12)), lastRev = sum(a.rev.slice(HN - 12)), nextRev = sum(a.frev.slice(0, 12));
+  const tot = sum(a.p50), lo = sum(a.p10), hi = sum(a.p90);
+  const ov = D.bt_metrics.find(r => r.model === "final_p50" && r.dimension === "overall");
+  let h = `<div class="kpis">
+    <div class="kpi"><div class="l">Sold, last 12 months</div><div class="v">${fmtM(last12)}</div><div class="d">units (Nov 2025–Oct 2026)</div></div>
+    <div class="kpi"><div class="l">Expected, next 12 months</div><div class="v">${fmtM(next12)}</div><div class="d">${pct(growth(next12, last12))} compared with last year</div></div>
+    <div class="kpi"><div class="l">Expected sales value, next 12 months</div><div class="v">$${fmtM(nextRev)}</div><div class="d">${pct(growth(nextRev, lastRev))} vs $${fmtM(lastRev)} last year, price rises included</div></div>
+    <div class="kpi"><div class="l">Expected, Nov 2026 to May 2028</div><div class="v">${fmtM(tot)}</div><div class="d">units; likely between ${fmtM(lo)} and ${fmtM(hi)}</div></div>
+    <div class="kpi"><div class="l">Accuracy when tested on past data</div><div class="v">${ov ? (100 - ov.WAPE).toFixed(1) + "%" : "–"}</div><div class="d">average error ${ov ? ov.WAPE : "–"}% (WAPE); the total was off by only ${ov ? Math.abs(ov.Bias_pct).toFixed(1) : "–"}%</div></div>
+  </div>`;
+  h += card("Units sold each month: past and future", filterText() + ". Solid line = what customers wanted (including orders we could not ship). Dashed line = our forecast. Shaded area = the likely range.",
+    lineChart({ labels: M, legend: true, vline: HN, title: "units", series: [
+      { name: "Past demand", values: pad(a.dem, 0, FN), color: "var(--hist)" },
+      { name: "Forecast", values: pad([a.dem[HN - 1], ...a.p50], HN - 1, 0), color: "var(--fc)", dash: "6 4", width: 2.2 }],
+      band: { lo: pad(a.p10, HN, 0), hi: pad(a.p90, HN, 0) } }));
+  h += card("Sales value in US dollars", "Units × price. The future includes the price rises already announced: " + D.facts.price_rises.map(r => `+${r.pct}% from ${r.month}`).join(", ") + ".",
+    lineChart({ labels: M, legend: true, vline: HN, height: 240, tipfmt: v => "$" + fmtM(v), series: [
+      { name: "Past sales value", values: pad(a.rev, 0, FN), color: "var(--hist)" },
+      { name: "Expected sales value", values: pad([a.rev[HN - 1], ...a.frev], HN - 1, 0), color: "var(--fc)", dash: "6 4", width: 2.2 }] }));
+  const mix = key => {
+    const m = {};
+    idx.forEach(s => { const k = dictv(key, S[key][s]); m[k] = m[k] || { a: 0, b: 0 }; m[k].a += sum(D.dem[s].slice(HN - 19)); m[k].b += sum(D.fc.p50[s]); });
+    return Object.entries(m).map(([label, v]) => ({ label, a: v.a, b: v.b })).sort((x, y) => y.b - x.b);
+  };
+  const o = { aName: "Last 19 months (Apr 2025–Oct 2026)", bName: "Next 19 months (forecast)" };
+  h += `<div class="grid3">${card("Which product groups sell most", "Grey bar = last 19 months. Blue bar = next 19 months.", hbars(mix("family"), { ...o, W: 430, labelW: 170 }))}${card("Which regions buy most", "", hbars(mix("region"), { ...o, W: 430, labelW: 140 }))}${card("Which sales channels sell most", "", hbars(mix("channel"), { ...o, W: 430, labelW: 125 }))}</div>`;
+  return h;
+};
+R.health = () => {
+  let h = card("The data before and after cleaning", "The raw sales file had mistakes (wrong dates, duplicate rows, mixed spellings). This shows what it looked like before and after we fixed it.",
+    table([{ h: "What we counted", f: r => r.item }, { h: "Before", n: 1, f: r => fmt(r.before) }, { h: "After", n: 1, f: r => fmt(r.after) }], D.before_after, { noscroll: 1 }));
+  const byFile = {};
+  D.dq.forEach(r => { byFile[r.file] = (byFile[r.file] || 0) + r.rows_affected; });
+  h += card("How many rows were fixed in each file", "", hbars(Object.entries(byFile).map(([k, v]) => ({ label: k, a: v })).sort((a, b) => b.a - a.a), { labelW: 160, fmt })) +
+    card("The most common problems", "", hbars(D.dq.slice().sort((a, b) => b.rows_affected - a.rows_affected).slice(0, 12).map(r => ({ label: r.issue_type.slice(0, 60), a: r.rows_affected })), { labelW: 420, fmt }));
+  h += card("Full list of every fix", "Each problem we found, how many rows it touched, and what we did about it. Also saved as outputs/data_quality_report.csv.",
+    table([{ h: "File", f: r => r.file }, { h: "Problem", f: r => r.issue_type }, { h: "Rows", n: 1, f: r => fmt(r.rows_affected) }, { h: "What we did", f: r => r.action }], D.dq));
+  return h;
+};
+R.explorer = () => {
+  const idx = selected(), a = aggregate(idx);
+  let h = card("Past sales, month by month", filterText() + ". Grey line = what we actually shipped. Dark line = what customers wanted. They only differ in months when we ran out of stock.",
+    lineChart({ labels: M.slice(0, HN), legend: true, series: [
+      { name: "Shipped", values: a.ship, color: "var(--ship)", width: 1.4 },
+      { name: "What customers wanted", values: a.dem, color: "var(--hist)" }] }));
+  // drill-down level
+  let level = F.family < 0 ? "family" : F.sku < 0 ? "sku" : F.region < 0 ? "region" : "customer";
+  const g = {};
+  idx.forEach(s => { const k = S[level][s]; g[k] = g[k] || { k, units: 0, l12: 0, zero: 0, n: 0, series: 0, cls: new Set() }; const d = D.dem[s]; g[k].units += sum(d); g[k].l12 += sum(d.slice(HN - 12)); g[k].series++; g[k].cls.add(dictv("iclass", S.iclass[s])); d.slice(HN - 24).forEach(v => { if (v != null) { g[k].n++; if (v === 0) g[k].zero++; } }); });
+  const rows = Object.values(g).sort((x, y) => y.l12 - x.l12);
+  h += card(`Click to dig deeper: ${{ family: "product groups", sku: "products", region: "regions", customer: "customers" }[level]}`, "Click any row to zoom in: product group → product → region → customer.",
+    table([{ h: { family: "Product group", sku: "Product", region: "Region", customer: "Customer" }[level], f: r => dictv(level, r.k) + (level === "sku" ? ", " + (D.sku_desc[dictv("sku", r.k)] || "") : "") }, { h: "Combinations", n: 1, f: r => r.series }, { h: "Units sold 2019–2026", n: 1, f: r => fmt(r.units) }, { h: "Last 12 months", n: 1, f: r => fmt(r.l12) }, { h: "Months with no order (last 2 yrs)", n: 1, f: r => r.n ? (100 * r.zero / r.n).toFixed(0) + "%" : "–" }, { h: "Order pattern", f: r => r.cls.size === 1 ? [...r.cls][0] : r.cls.size + " patterns" }], rows, { click: 1 }), "drill");
+  // seasonality heatmap year x month
+  const yrs = [...new Set(M.slice(0, HN).map(m => m.slice(0, 4)))];
+  const mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const val = (i, j) => { const t = i * 12 + j; if (t >= HN || a.dem[t] == null) return null; const ys = a.dem.slice(i * 12, i * 12 + 12).filter(v => v != null); const avg = ys.length ? sum(ys) / ys.length : 0; return avg ? a.dem[t] / avg : null; };
+  const cls = {}; idx.forEach(s => { const k = dictv("iclass", S.iclass[s]); cls[k] = cls[k] || { n: 0, v: 0 }; cls[k].n++; cls[k].v += sum(D.dem[s].slice(HN - 36)); });
+  const vtot = sum(Object.values(cls).map(x => x.v));
+  h += card("How regularly do customers order?", "Smooth = orders every month in similar amounts. Intermittent = some months with no order, but similar amounts. Erratic = orders every month, but amounts jump around. Lumpy = gaps and jumpy amounts (hardest to predict).",
+    table([{ h: "Order pattern", f: r => r[0] }, { h: "Combinations", n: 1, f: r => fmt(r[1].n) }, { h: "Share of sales, last 3 years", n: 1, f: r => vtot ? (100 * r[1].v / vtot).toFixed(1) + "%" : "–" }], Object.entries(cls).sort((a, b) => b[1].v - a[1].v), { noscroll: 1 }));
+  h += `<div class="grid2">${card("Busy and quiet months", "Each box compares a month with that year's average (1.00 = normal). Blue = busier than normal, orange = quieter (for example August holidays in Europe).",
+    heatmap(yrs, mon, val, (i, j) => { const v = val(i, j); return v == null ? "" : v.toFixed(2); }, { cw: 52, labelW: 60, headH: 30, color: v => v == null ? "var(--cell)" : v >= 1 ? `rgba(var(--accrgb),${Math.min(.65, (v - 1) * 1.6)})` : `rgba(var(--amberrgb),${Math.min(.7, (1 - v) * 1.6)})` }))}`;
+  const zs = yrs.map(y => { let z = 0, n = 0; idx.forEach(s => D.dem[s].forEach((v, t) => { if (v != null && M[t].startsWith(y)) { n++; if (v === 0) z++; } })); return { label: y, a: n ? 100 * z / n : 0 }; });
+  h += card("Months with no order at all, by year", "Out of all product–region months, the share where nobody ordered anything.", hbars(zs, { W: 560, labelW: 60, fmt: v => v.toFixed(1) + "%" })) + "</div>";
+  if (F.sku >= 0) {
+    const sku = dictv("sku", F.sku), lc = D.life.find(l => l.sku === sku), rep = D.life.find(l => l.replaces === sku);
+    h += card("Product life: " + esc(sku), esc(D.sku_desc[sku] || ""), `<div>Launched: <b>${D.sku_launch[sku] || "–"}</b> · Stops being sold: <b>${D.sku_eol[sku] || "not planned"}</b>${lc && lc.replaces ? ` · Replaces <b>${lc.replaces}</b>` : ""}${rep ? ` · Will be replaced by <b>${rep.sku}</b> (from ${rep.launch})` : ""}${lc ? ` · Status: <b>${lc.status}</b>` : ""}</div>`);
+  }
+  return h;
+};
+R.explorer_bind = (el) => {
+  const idx = selected();
+  let level = F.family < 0 ? "family" : F.sku < 0 ? "sku" : F.region < 0 ? "region" : "customer";
+  const g = {}; idx.forEach(s => { const k = S[level][s]; g[k] = g[k] || { k, l12: 0 }; g[k].l12 += sum(D.dem[s].slice(HN - 12)); });
+  const rows = Object.values(g).sort((x, y) => y.l12 - x.l12);
+  const d = el.querySelector("#drill"); if (d) bindRows(d, rows, r => setFilter({ [level]: r.k }));
+};
+// everyday words for the labels that come from the anomaly register
+const PL = { "Data error": "Data mistake (fixed)", "Real event": "Really happened", "System event": "System problem", "Master data conflict": "Product list disagrees",
+  "Stockout (listed)": "Ran out of stock (recorded)", "Stockout (estimated, not in file)": "Probably ran out of stock (not recorded)", "Units missing": "Units left blank",
+  "Units missing, no revenue": "Units and value both blank", "Missing row": "Month missing from the file", "Revenue x10": "Sales value 10× too big", "Price x100": "Price 100× too big",
+  "Price x10": "Price 10× too big", "Units x10": "Units 10× too big", "Units x100": "Units 100× too big", "Price in EUR, not USD": "Price in euros, not dollars",
+  "Negative units/revenue": "Minus sign by mistake", "Zero price on a row with units": "Price of zero", "One-off order spike": "One unusually big order",
+  "ERP migration gap (EV-033)": "Lost in a system move", "Order-cycle change": "Customer changed how often they order", "Customer strike (EV-038)": "Strike at a customer",
+  "Structural break: capacity up (EV-052)": "New factory line (sales stepped up)", "Customer switch": "Product moved to another customer", "Sale before Launch_Date": "Sold before official launch date",
+  "Lost account": "Customer stopped ordering", "Pre-buy before price rise (EV-030)": "Customers stocked up before a price rise", "Post pre-buy dip": "Dip after customers stocked up",
+  "COVID-19 trough": "COVID drop", "Red Sea catch-up (EV-039)": "Catch-up after Red Sea shipping delays",
+  "Demand = Requested_Units": "Used what customers asked for", "Units = revenue / price": "Worked units out from value ÷ price", "Replaced with list price": "Used the official price",
+  "Left missing, not zero": "Left blank (not counted as zero)", "Left missing, not zero (rule 3)": "Left blank (not counted as zero)", "Revenue = units x price": "Recalculated value = units × price",
+  "Capped at 3x typical order for training": "Limited so it does not distort the forecast", "Replaced with USD list price": "Used the official dollar price",
+  "Demand estimated as normal order size": "Used the normal order size", "Absolute value": "Removed the minus sign", "Excluded from training; shown as gap": "Left out of the forecast",
+  "Cycle features use the last 24 months": "Forecast uses the new ordering rhythm", "Excluded from training (one-off)": "Left out (one-off)",
+  "Level shift kept; recent level drives forecast": "Forecast uses the new, higher level", "Model uses level after the switch": "Forecast uses the level after the move",
+  "Kept, flagged": "Kept and flagged", "Forecast decays to zero": "Forecast set to zero",
+  "Order > 3x the series' typical non-zero order": "Order over 3× the usual size", "Raw ERP value did not reconcile": "Numbers in the file did not add up",
+  "Shipments below requested units": "Shipped less than customers asked for", "No ERP row for the month inside the series' life": "No record for that month",
+  "Inside chip-shortage window (EV-019), shipment < 60% of normal order size": "Chip shortage, and shipped under 60% of the usual order",
+  "Transactions not migrated; units blank": "Records lost when the computer system was changed", "Labour strike at Nexon EU plants": "Strike at Nexon's European plants",
+  "Second Indian assembly line, permanent": "A second factory line opened in India", "No order for 6+ months and SKU not at EOL": "No order for 6+ months, though still on sale",
+  "Event feature": "Forecast knows about this event", "Event feature; not repeated in forecast": "Forecast knows; not repeated in future", "COVID feature; excluded as target": "Forecast knows; not copied into future",
+  "Holiday-days feature by region and month (moving holidays included)": "Forecast knows each region's holidays", "Post pre-buy dip": "Dip after customers stocked up",
+  "Lost-account check": "Check for customers who stopped", "Structural break: new region opened": "New region opened" };
+const pl = s => PL[s] || String(s).replace(/ \(EV-[^)]*\)/, "");
+const catClass = c => c.startsWith("Data") ? "err" : c.startsWith("Real") ? "real" : c.startsWith("System") ? "sys" : "md";
+R.anomaly = () => {
+  const idx = new Set(selected()), a = aggregate([...idx]);
+  if (R._acat == null) R._acat = "events";
+  const catOK = r => { const c = dictv("an_cat", r[2]); return R._acat === "all" || (R._acat === "events" ? !c.startsWith("Data") && dictv("an_type", r[3]) !== "Stockout (listed)" : c === R._acat); };
+  const rows = D.anom.filter(r => idx.has(r[0]) && catOK(r));
+  const typeSel = R._atype == null ? -1 : R._atype;
+  const shown = rows.filter(r => typeSel < 0 || r[3] === typeSel);
+  const byM = {};
+  shown.forEach(r => { byM[r[1]] = byM[r[1]] || []; byM[r[1]].push(r); });
+  const markers = Object.entries(byM).map(([m, rs]) => ({ i: +m, v: a.dem[+m], r: Math.min(9, 2.5 + Math.log2(rs.length + 1)), color: rs.some(x => dictv("an_cat", x[2]).startsWith("Data")) ? "var(--bad)" : rs.some(x => dictv("an_cat", x[2]).startsWith("System")) ? "var(--warn2)" : "var(--warn)", title: `${M[m]}: ${rs.length} flag(s)\n` + [...new Set(rs.map(x => dictv("an_type", x[3])))].slice(0, 6).join("\n") }));
+  const shade = D.anom_global.filter(g => !g.type.startsWith("Holiday")).map(g => [g.m, g.m + 1, "var(--shade)"]);
+  const cats = ["events", "all", ...D.dicts.an_cat];
+  const catName = c => c === "events" ? "Real business events (default)" : c === "all" ? "Everything, including data mistakes we fixed" : pl(c);
+  let h = card("Months that looked unusual", filterText() + ". Each dot is a month where something odd happened; a bigger dot means more products were affected. Red dots include data mistakes we fixed. Shaded months hit the whole company: the COVID drop, customers stocking up in Dec 2022 (and the dip after), and the catch-up after Red Sea shipping delays. Pick a product to see its own flags.",
+    lineChart({ labels: M.slice(0, HN), series: [{ name: "Units wanted", values: a.dem, color: "var(--hist)" }], markers, shade }));
+  const types = {}; rows.forEach(r => { types[r[3]] = (types[r[3]] || 0) + 1; });
+  h += `<div class="card"><h3>List of unusual months</h3><div class="note">${rows.length.toLocaleString()} flags for what is selected. Show: <select id="acat">${cats.map(c => `<option value="${esc(c)}" ${c === R._acat ? "selected" : ""}>${esc(catName(c))}</option>`).join("")}</select> Kind: <select id="atype"><option value="-1">All kinds</option>${Object.entries(types).sort((x, y) => y[1] - x[1]).map(([t, c]) => `<option value="${t}" ${+t === typeSel ? "selected" : ""}>${esc(pl(dictv("an_type", +t)))} (${c})</option>`).join("")}</select></div>` +
+    table([{ h: "Month", f: r => M[r[1]] }, { h: "Product", f: r => dictv("sku", S.sku[r[0]]) }, { h: "Region", f: r => dictv("region", S.region[r[0]]) },
+      { h: "Group", html: 1, f: r => `<span class="pill ${catClass(dictv("an_cat", r[2]))}">${esc(pl(dictv("an_cat", r[2])))}</span>` }, { h: "What happened", f: r => pl(dictv("an_type", r[3])) },
+      { h: "Why", f: r => pl(dictv("an_reason", r[5])) }, { h: "What we did", f: r => pl(dictv("an_action", r[4])) }, { h: "Units", n: 1, f: r => fmt(r[6]) }, { h: "Normal level", n: 1, f: r => fmt(r[7]) }],
+      shown.sort((x, y) => y[1] - x[1]), { limit: 400 }) + "</div>";
+  const cnt = {}; D.anom.forEach(r => { const k = dictv("an_cat", r[2]) + " | " + dictv("an_type", r[3]); cnt[k] = (cnt[k] || 0) + 1; });
+  h += `<div class="grid2">` + card("Events that hit the whole company", "", table([{ h: "Month", f: r => M[r.m] }, { h: "Event", f: r => pl(r.type) }, { h: "Why", f: r => pl(r.reason) }, { h: "What we did", f: r => pl(r.action) }], D.anom_global, { noscroll: 1 })) +
+    card("Count of each kind (all products)", "Data mistakes are corrected. Real events are kept, but the forecast learns not to repeat one-off spikes or drops.", table([{ h: "Group | what happened", f: r => r[0].split(" | ").map(pl).join(" | ") }, { h: "Count", n: 1, f: r => fmt(r[1]) }], Object.entries(cnt).sort((x, y) => y[1] - x[1]))) + "</div>";
+  return h;
+};
+R.anomaly_bind = el => { const s = el.querySelector("#atype"); if (s) s.onchange = () => { R._atype = +s.value; refresh(); }; const c = el.querySelector("#acat"); if (c) c.onchange = () => { R._acat = c.value; R._atype = -1; refresh(); }; };
+R.stockouts = () => {
+  const idx = selected(), a = aggregate(idx);
+  const lost = a.dem.map((v, i) => v == null ? null : v - a.ship[i]);
+  const totLost = sum(lost.filter(v => v > 0));
+  let h = card("What customers wanted vs what we shipped", filterText() + `. The gap is orders we could not ship because we ran out of stock: ${fmt(totLost)} units in 2019–2026 for this selection. The 2021–22 computer-chip shortage hit Electrical Assemblies hardest.`,
+    lineChart({ labels: M.slice(0, HN), legend: true, series: [{ name: "What customers wanted", values: a.dem, color: "var(--hist)" }, { name: "Shipped", values: a.ship, color: "var(--bad)", width: 1.4 }] }));
+  const yrs = [...new Set(D.so_reason.map(r => r.Year))].sort(), rs = [...new Set(D.so_reason.map(r => r.Reason))];
+  const v = (i, j) => { const r = D.so_reason.find(x => x.Reason === rs[i] && x.Year === yrs[j]); return r ? r.lost : 0; };
+  const mx = Math.max(...D.so_reason.map(r => r.lost));
+  h += card("Units lost to running out, by reason and year", "Lost = ordered but never shipped. The stock-out file is missing some cases; the ones we estimated are in 'Unusual months'.",
+    heatmap(rs, yrs, v, (i, j) => fmtM(v(i, j)), { cw: 80, labelW: 200, headH: 30, color: x => `rgba(var(--badrgb),${Math.min(.75, x / mx)})`, ink: x => x / mx > .5 ? "var(--onacc)" : "var(--ink)" }));
+  h += card("Why we only guess missing stock-outs during the chip shortage", "Our rule: if a month shipped less than 60% of the usual order, it was probably a stock-out. We tested the rule on the stock-outs we do know about. During the chip shortage it is right 2 times out of 3. At other times it is right less than 1 time in 20, because small orders are usually just small orders, so we do not use it there.",
+    table([{ h: "When", f: r => r.Segment }, { h: "Months the rule flags", n: 1, f: r => fmt(r.Rule_fires) }, { h: "Known stock-outs", n: 1, f: r => fmt(r.Listed_stockouts) },
+      { h: "Rule is right", n: 1, f: r => (100 * r.Precision).toFixed(0) + "%" }, { h: "Known ones it catches", n: 1, f: r => (100 * r.Recall).toFixed(0) + "%" }, { h: "Months that are stock-outs", n: 1, f: r => (100 * r.Stockout_base_rate).toFixed(1) + "%" }], D.stockout_rule, { noscroll: 1 }));
+  return h;
+};
+R.leadlag = () => {
+  const periods = [...new Set(D.heat.map(r => r.period))];
+  const per = R._period || periods.find(p => p.startsWith("2021-01 to 2026")) || periods[0];
+  const H = D.heat.filter(r => r.period === per);
+  const fams = [...new Set(H.map(r => r.family))], inds = [...new Set(H.map(r => r.indicator))];
+  const get = (i, j) => H.find(r => r.family === fams[i] && r.indicator === inds[j]);
+  const short = s => ({ ISM_Manufacturing_PMI: "ISM PMI", Auto_Production_YoY_Pct: "Auto prod. YoY", Vehicle_Inventory_Days: "Veh. inventory", Raw_Material_Cost_Index: "Raw material", New_Vehicle_Orders_Index: "New veh. orders", Industrial_Util_Rate_Pct: "Industrial util.", Fuel_Price_Index: "Fuel price", EV_Adoption_Index: "EV adoption" })[s] || s;
+  let h = `<div class="card"><h3>Which economy signal warns us early, and how many months ahead</h3><div class="note">Each box: how closely a product group's sales growth follows an economy signal (1.00 = moves exactly together, 0 = no link), and how many months earlier the signal moves. Example: "0.70 · 3m" means a strong link, 3 months ahead. Period: <select id="lperiod">${periods.map(p => `<option ${p === per ? "selected" : ""}>${esc(p)}</option>`).join("")}</select> The COVID years make links look stronger than usual. These are early warnings, not causes.</div>` +
+    heatmap(fams, inds.map(short), (i, j) => get(i, j).corr, (i, j) => `${get(i, j).corr.toFixed(2)} · ${get(i, j).lag}m`,
+      { cw: 102, labelW: 190, headH: 40, color: v => v >= 0 ? `rgba(var(--accrgb),${Math.min(.8, Math.abs(v))})` : `rgba(var(--amberrgb),${Math.min(.8, Math.abs(v))})`, ink: v => Math.abs(v) > .6 ? "var(--onacc)" : "var(--ink)" }) + "</div>";
+  // lag stability
+  const ends = [...new Set(D.lagstab.map(r => r.Window_End))].sort(), sf = [...new Set(D.lagstab.map(r => r.Product_Family))];
+  const cols = ["var(--fc)", "var(--pink)", "var(--amber)", "var(--good)", "var(--violet)", "#0ea5b7", "var(--axis)"];
+  h += card("Is the early warning getting earlier?", "For each product group, how many months ahead its main economy signal moves, measured over moving 3-year windows. For most groups the warning has grown from 1–2 months to 3–6 months, because customers now order earlier. The forecast model looks at all gaps from 1 to 6 months, so it keeps up.",
+    lineChart({ labels: ends, legend: true, height: 280, xEvery: 2, yfmt: v => v.toFixed(0) + " m", tipfmt: v => v + " months", series: sf.map((f, i) => ({ name: f + " (" + short(D.lagstab.find(r => r.Product_Family === f).Indicator) + ")", values: ends.map(e => { const r = D.lagstab.find(x => x.Product_Family === f && x.Window_End === e); return r ? r.Lag : null; }), color: cols[i % cols.length], width: f.startsWith("Hydraulic") ? 2.6 : 1.6 })) }));
+  // EV shift (respects filters through series powertrain)
+  const idx = selected(), pts = D.dicts.powertrain.filter(p => p !== "Universal");
+  const byP = pts.map(p => aggregate(idx.filter(s => dictv("powertrain", S.powertrain[s]) === p)));
+  const pcol = { EV: "var(--fc)", ICE: "var(--axis)", Universal: "var(--muted2)" };
+  h += card("Electric (EV) vs petrol/diesel (ICE) car parts", filterText() + ". Parts that fit both kinds of car (about 85% of sales) are left out so the two lines are easy to read. Solid = past, dashed = forecast. EV share of units sold: " + D.evshift.map(r => `${r.Year} ${r.EV_share_pct}%`).join(" · ") + ". How closely sales growth follows EV adoption (1 = exactly, 0 = not at all): " + D.evsens.map(r => `${r.Powertrain} ${r.Corr_with_EV_index_YoY.toFixed(2)}`).join(", ") + ". New launches replace petrol/diesel parts with EV or fit-both parts (see 'New & retiring products').",
+    lineChart({ labels: M, legend: true, vline: HN, series: pts.flatMap((p, i) => [
+      { name: p + " past", values: pad(byP[i].dem, 0, FN), color: pcol[p] || "#999" },
+      { name: p + " forecast", values: pad([byP[i].dem[HN - 1], ...byP[i].p50], HN - 1, 0), color: pcol[p] || "#999", dash: "6 4" }]) }));
+  h += card("The 2 economy signals we use for each product group", "These nudge each group's total forecast up or down with the economy (half of the final total comes from them), and they power the 'What if' page. The number of months is how far ahead the signal moves.",
+    table([{ h: "Product group", f: r => r[0] }, { h: "Signal 1", f: r => `${r[1][0].indicator.replace(/_/g, " ")} (${r[1][0].lag} months ahead)` }, { h: "Signal 2", f: r => `${r[1][1].indicator.replace(/_/g, " ")} (${r[1][1].lag} months ahead)` }], Object.entries(D.whatif), { noscroll: 1 }));
+  return h;
+};
+R.leadlag_bind = el => { const s = el.querySelector("#lperiod"); if (s) s.onchange = () => { R._period = s.value; refresh(); }; };
+R.accuracy = () => {
+  const idx = selected(), a = aggregate(idx);
+  let h = card("Our forecast for the next 19 months", filterText() + ". Dashed line = most likely amount. Shaded area = likely range (8 times out of 10 the real number lands inside). New products start slowly and grow; retiring products drop to zero after their last date.",
+    lineChart({ labels: M.slice(HN - 36), legend: true, vline: 36, xEvery: 6, series: [
+      { name: "What customers wanted", values: pad(a.dem.slice(HN - 36), 0, FN), color: "var(--hist)" },
+      { name: "Shipped", values: pad(a.ship.slice(HN - 36), 0, FN), color: "var(--ship)", width: 1.2 },
+      { name: "Forecast", values: pad([a.dem[HN - 1], ...a.p50], 35, 0), color: "var(--fc)", dash: "6 4", width: 2.2 }],
+      band: { lo: pad(a.p10, 36, 0), hi: pad(a.p90, 36, 0) } }));
+  const folds = [...new Set(D.bt_month.map(r => r.fold))];
+  h += `<div class="grid2">` + folds.map(f => {
+    const rs = D.bt_month.filter(r => r.fold === f);
+    const inside = rs.filter(r => r.final_p10 != null && r.actual >= r.final_p10 && r.actual <= r.final_p90).length;
+    return card(`Test on past data: forecast made in ${f}`, `We hid everything after ${f}, let the model forecast the next 19 months, then compared with what really happened. The real total landed inside the shaded range in ${inside} of ${rs.length} months (aim: about 8 in 10).`,
+      lineChart({ labels: rs.map(r => r.Date), legend: true, W: 560, height: 300, xEvery: 3, series: [
+        { name: "What really happened", values: rs.map(r => r.actual), color: "var(--hist)", width: 2.2 },
+        { name: "Our model", values: rs.map(r => r.final_p50), color: "var(--fc)", width: 2.2 },
+        { name: "Simple: usual order rhythm", values: rs.map(r => r.cycle_baseline), color: "var(--violet)", dash: "4 3" },
+        { name: "Simple: copy last year", values: rs.map(r => r.seasonal_naive), color: "var(--muted2)", dash: "2 3" }],
+        band: rs[0].final_p10 != null ? { lo: rs.map(r => r.final_p10), hi: rs.map(r => r.final_p90) } : null }));
+  }).join("") + "</div>";
+  const mt = (dim, models) => {
+    const vals = [...new Set(D.bt_metrics.filter(r => r.dimension === dim).map(r => r.value))];
+    if (dim === "h") vals.sort((a, b) => +a - +b);
+    return vals.map(v => { const o = { v }; models.forEach(m => { const r = D.bt_metrics.find(x => x.dimension === dim && x.value === v && x.model === m); o[m] = r ? r.WAPE : null; o[m + "_b"] = r ? r.Bias_pct : null; }); return o; });
+  };
+  const models = ["seasonal_naive", "cycle_baseline", "tsb", "gbm_p50", "final_p50"], names = { seasonal_naive: "Copy last year", cycle_baseline: "Usual order rhythm", tsb: "Textbook gap method (TSB)", gbm_p50: "Machine-learning model", final_p50: "Our final forecast" };
+  const dimName = { overall: "", fold: "Test start", Product_Family: "Product group", Region: "Region", Intermittency_Class: "Order pattern", h: "Months ahead" };
+  const cols = dim => [{ h: dimName[dim] ?? dim, f: r => dim === "overall" ? "All products" : r.v }, ...models.map(m => ({ h: names[m], n: 1, f: r => r[m] == null ? "–" : r[m].toFixed(1) + "%" })), { h: "Ours: too high (+) / low (−)", n: 1, f: r => pct(r.final_p50_b) }];
+  h += card("How far off is each method? (lower is better)", "Average error = how many units we got wrong, as a % of what was really sold (WAPE). Tested twice on past data, 19 months each time. Our final forecast beats the simple methods everywhere.",
+    table(cols("overall"), mt("overall", models), { noscroll: 1 }) + table(cols("fold"), mt("fold", models), { noscroll: 1 }));
+  const hz = mt("h", models);
+  h += card("Does the error grow the further ahead we look?", "Average error by how many months ahead the forecast was made. Lower is better.", lineChart({ labels: hz.map(r => "h" + r.v), legend: true, height: 240, xEvery: 1, yfmt: v => v.toFixed(0) + "%", tipfmt: v => v.toFixed(1) + "%",
+    series: models.map((m, i) => ({ name: names[m], values: hz.map(r => r[m]), color: ["var(--muted2)", "var(--violet)", "var(--amber)", "var(--axis)", "var(--fc)"][i], width: m === "final_p50" ? 2.4 : 1.5 })) }));
+  h += card("Error by product group", "Average error, lower is better.", table(cols("Product_Family"), mt("Product_Family", models), { noscroll: 1 })) + card("Error by region", "Average error, lower is better.", table(cols("Region"), mt("Region", models), { noscroll: 1 }));
+  h += card("Error by order pattern", "Products with gaps and jumpy amounts (lumpy) are the hardest to predict. Our model beats the textbook gap method because most customers order on a fixed rhythm, which it learns.", table(cols("Intermittency_Class"), mt("Intermittency_Class", models), { noscroll: 1 }));
+  h += card("What the model relies on most", "How much worse the forecast gets (in error points) if we scramble one input. Longer bar = more important.", hbars(D.importance.map(r => ({ label: r.feature, a: r.wape_increase })), { labelW: 200, fmt: v => v.toFixed(2) }));
+  const C = D.calib, cv = [["One product in one region, one month", C.series_month], ["Product group in one region, one month", C.family_region_month], ["Product group, one month", C.family_month],
+    ["Region, one month", C.region_month], ["Whole company, one month", C.total_month]];
+  const oo = Object.entries(C.out_of_sample || {}).map(([f, o]) => `${(100 * o.family_month_coverage).toFixed(0)}%`).join(" and ");
+  h += card("Can you trust the shaded range?", `We promise the real number lands inside the range about 8 times out of 10 (80%). On past data, this is how often it really did. When we set the range on one test and checked it on the other, product-group months landed inside ${oo} of the time.`,
+    table([{ h: "Looking at", f: r => r[0] }, { h: "Landed inside the range", n: 1, html: 1, f: r => `<span class="${Math.abs(r[1] - .8) <= .06 ? "up" : r[1] > .8 ? "up" : "down"}">${(100 * r[1]).toFixed(0)}%</span>` }, { h: "Aim", n: 1, f: () => "80%" }], cv, { noscroll: 1 }));
+  return h;
+};
+R.whatif = () => {
+  R._shock = R._shock || {};
+  const inds = [...new Set(Object.values(D.whatif).flat().map(d => d.indicator))];
+  const idx = selected(), base = aggregate(idx);
+  const famMult = {};
+  Object.entries(D.whatif).forEach(([f, ds]) => { let g = 0; ds.forEach(d => { g += d.beta * (R._shock[d.indicator] || 0) / d.sd; }); famMult[f] = Math.exp(g); });
+  const scen = new Array(FN).fill(0);
+  idx.forEach(s => { const m = famMult[dictv("family", S.family[s])] || 1; D.fc.p50[s].forEach((v, k) => { if (v != null) scen[k] += v * m; }); });
+  let h = `<div class="card"><h3>What if the economy changes?</h3><div class="note">Move a slider to imagine an economy signal getting better (right) or worse (left) than last year, for example factory activity (PMI) down 3 points. The forecast below updates for the product groups that follow that signal.</div>` +
+    inds.map(i => `<div class="slider"><span>${esc(i.replace(/_/g, " "))}</span><input type="range" min="-10" max="10" step="0.5" value="${R._shock[i] || 0}" data-i="${esc(i)}"><b>${(R._shock[i] || 0).toFixed(1)}</b></div>`).join("") + `<button class="btn" id="wreset">Back to normal</button></div>`;
+  h += card("Normal forecast vs your scenario", filterText() + `. Total for the next 19 months: normal ${fmtM(sum(base.p50))} → your scenario ${fmtM(sum(scen))} units (${pct((sum(scen) / sum(base.p50) - 1) * 100)}).`,
+    lineChart({ labels: M.slice(HN - 12), legend: true, vline: 12, xEvery: 3, series: [
+      { name: "Past", values: pad(base.dem.slice(HN - 12), 0, FN), color: "var(--hist)" },
+      { name: "Normal forecast", values: pad(base.p50, 12, 0), color: "var(--fc)", dash: "6 4" },
+      { name: "Your scenario", values: pad(scen, 12, 0), color: "var(--warn)", width: 2.4 }] }));
+  h += card("Effect on each product group", "", table([{ h: "Product group", f: r => r[0] }, { h: "Multiply forecast by", n: 1, f: r => r[1].toFixed(3) }, { h: "Change", n: 1, f: r => pct((r[1] - 1) * 100) }], Object.entries(famMult), { noscroll: 1 }));
+  return h;
+};
+R.whatif_bind = el => {
+  el.querySelectorAll("input[type=range]").forEach(s => s.oninput = () => { R._shock[s.dataset.i] = +s.value; refresh(true); });
+  const b = el.querySelector("#wreset"); if (b) b.onclick = () => { R._shock = {}; refresh(); };
+};
+R.procure = () => {
+  let rows = D.procurement.filter(r => F.family < 0 || r.Product_Family === dictv("family", F.family));
+  const qs = [...new Set(rows.map(r => r.Quarter))].sort();
+  const byQ = qs.map(q => { const rs = rows.filter(r => r.Quarter === q); return { label: q, a: sum(rs.map(r => r.P50_units)), b: sum(rs.map(r => r.P90_units)) }; });
+  let h = card("How much to buy each quarter", (F.family >= 0 ? dictv("family", F.family) : "All product groups") + ". Grey bar = the most likely amount we will sell. Blue bar = the amount to buy: a safer number that is enough 9 times out of 10 for each product (P90). The difference is spare stock so we do not run out. (Only the product-group filter works on this page.)",
+    hbars(byQ, { aName: "Most likely to sell", bName: "Plan to buy (safe amount)", labelW: 90 }));
+  h += card("Buying plan by product group and quarter", "Also saved as outputs/procurement_plan.csv.",
+    table([{ h: "Product group", f: r => r.Product_Family }, { h: "Quarter", f: r => r.Quarter }, { h: "Most likely to sell", n: 1, f: r => fmt(r.P50_units) }, { h: "Plan to buy", n: 1, f: r => fmt(r.P90_units) }, { h: "Extra safety units", n: 1, f: r => fmt(r.Safety_units) }, { h: "Cost of plan (USD)", n: 1, f: r => "$" + fmtM(r.P90_value_USD) }], rows));
+  return h;
+};
+R.lifecycle = () => {
+  const pairs = D.life.filter(l => l.replaces);
+  let h = card("New products replacing old ones", "Click a row to compare the two. The old product drops to zero after its last date. The new one takes over the old one's customers, starting slowly (see the ramp below).",
+    table([{ h: "New product", f: r => r.sku }, { h: "Car type", f: r => r.powertrain }, { h: "Launch", f: r => r.launch }, { h: "Replaces", f: r => r.replaces }, { h: "Old one stops", f: r => (D.life.find(x => x.sku === r.replaces) || {}).eol || "" }, { h: "Status", f: r => r.status }], pairs, { click: 1, noscroll: 1 }), "lpairs");
+  const pick = R._pair || pairs.find(p => p.status === "Planned Launch") || pairs[0];
+  const agg1 = sku => aggregate(selected().filter(s => dictv("sku", S.sku[s]) === sku));
+  const o = agg1(pick.replaces), nw = agg1(pick.sku);
+  const comb = (x) => [...x.dem, ...x.p50].map((v, i) => i < HN ? v : x.p50[i - HN]);
+  h += card(`${pick.replaces} → ${pick.sku}`, `Old one stops ${(D.life.find(x => x.sku === pick.replaces) || {}).eol || "–"}, new one launches ${pick.launch}. Past sales and forecast (the region filter applies).`,
+    lineChart({ labels: M.slice(HN - 48), legend: true, vline: 48, xEvery: 6, series: [
+      { name: pick.replaces + " (old)", values: comb(o).slice(HN - 48).map(v => v || null), color: "var(--ship)" },
+      { name: pick.sku + " (new)", values: comb(nw).slice(HN - 48).map(v => v || null), color: "var(--fc)", width: 2.2 }] }));
+  h += card("How fast a new product picks up", "Learnt from past replacements: in its first months, a new product sells this share of what the old one used to sell. It reaches 100% after a few months.",
+    hbars(D.ramp.map(r => ({ label: "Month " + r.k, a: r.ratio })), { labelW: 80, fmt: v => (100 * v).toFixed(0) + "%" }));
+  const lp = D.launch_price, med = lp.map(r => r.Ratio).sort((a, b) => a - b), mm = med.length % 2 ? med[(med.length - 1) / 2] : (med[med.length / 2 - 1] + med[med.length / 2]) / 2;
+  h += card("Price of a new product", `In the past, new products were usually priced about ${((mm - 1) * 100).toFixed(0)}% higher than the product they replaced, so we price upcoming launches the same way (old price × ${mm.toFixed(2)}).`,
+    table([{ h: "New product", f: r => r.SKU_ID }, { h: "Replaces", f: r => r.Replaces_SKU }, { h: "First year", f: r => r.Year }, { h: "New price", n: 1, f: r => "$" + r.Successor_price.toFixed(2) },
+      { h: "Old price", n: 1, f: r => "$" + r.Predecessor_price.toFixed(2) }, { h: "New ÷ old", n: 1, f: r => r.Ratio.toFixed(2) + "×" }], lp, { noscroll: 1 }));
+  return h;
+};
+R.lifecycle_bind = el => { const t = el.querySelector("#lpairs"); if (t) bindRows(t, D.life.filter(l => l.replaces), r => { R._pair = r; refresh(); }); };
+R.exceptions = () => {
+  const idx = new Set(selected());
+  const rows = D.exceptions.filter(e => idx.has(e.s));
+  return card("Items a planner should check", filterText() + `. ${rows.length} product–region items look different from normal: a big jump or drop vs last year, a very uncertain forecast, a new launch or a product being retired. Click a row to see its forecast.`,
+    table([{ h: "Product", f: r => r.sku }, { h: "Region", f: r => r.region }, { h: "Sold, last 12 months", n: 1, f: r => fmt(r.last12) }, { h: "Expected, next 12 months", n: 1, f: r => fmt(r.next12) }, { h: "Safe amount to plan", n: 1, f: r => fmt(r.p90_12) }, { h: "Why it is flagged", f: r => r.reason }], rows, { click: 1 }), "exc");
+};
+R.exceptions_bind = el => { const idx = new Set(selected()); const rows = D.exceptions.filter(e => idx.has(e.s)); const t = el.querySelector("#exc"); if (t) bindRows(t, rows, r => setFilter({ sku: S.sku[r.s], region: S.region[r.s], family: S.family[r.s] }, "accuracy")); };
+R.download = () => card("Download what you are looking at", filterText() + ". Get it as a spreadsheet file (CSV) that opens in Excel.",
+  `<button class="btn" id="dl1">Monthly totals, past and forecast</button> <button class="btn" id="dl2">Forecast for each product and region</button><div class="note" style="margin-top:8px">All result files are also in the outputs folder: forecast_final.csv, submission.csv, anomaly_register.csv, data_quality_report.csv, backtest_metrics.csv.</div>`);
+R.download_bind = el => {
+  const save = (name, text) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type: "text/csv" })); a.download = name; a.click(); };
+  el.querySelector("#dl1").onclick = () => { const a = aggregate(selected()); let t = "Date,Demand,Shipped,Revenue_USD,P10,P50,P90,Revenue_P50_USD\n"; M.forEach((m, i) => { t += i < HN ? `${m},${a.dem[i] ?? ""},${a.ship[i] ?? ""},${a.rev[i] != null ? a.rev[i].toFixed(2) : ""},,,,\n` : `${m},,,,${a.p10[i - HN]},${a.p50[i - HN]},${a.p90[i - HN]},${a.frev[i - HN].toFixed(2)}\n`; }); save("control_tower_monthly.csv", t); };
+  el.querySelector("#dl2").onclick = () => { let t = "SKU_ID,Region,Product_Family,Sales_Channel,Customer_Name,Date,P10,P50,P90\n"; selected().forEach(s => { for (let k = 0; k < FN; k++) if (D.fc.p50[s][k] != null) t += `${dictv("sku", S.sku[s])},${dictv("region", S.region[s])},${dictv("family", S.family[s])},${dictv("channel", S.channel[s])},${dictv("customer", S.customer[s])},${M[HN + k]},${D.fc.p10[s][k]},${D.fc.p50[s][k]},${D.fc.p90[s][k]}\n`; }); save("control_tower_series_forecast.csv", t); };
+};
+
+// ================= CONTROL TOWER =================
+const LOST = new Set(D.flags.lost), LAUNCH = new Set(D.flags.launch), EOLS = new Set(D.flags.eol);
+const priceAt = (s, t) => D.price[S.sku[s]][yearIdx(t)] || 0;
+const growth = (n, l) => (l > 0 && l >= Math.abs(n) * 0.02) ? (n / l - 1) * 100 : (n > 0 ? Infinity : NaN);
+const money = v => (v < 0 ? "−$" : "$") + fmtM(Math.abs(v));
+function sparkline(hist, fc, o = {}) {
+  const W = o.W || 160, H = o.H || 34, all = [...hist, ...fc].filter(v => v != null);
+  const mx = Math.max(1, ...all), n = hist.length + fc.length;
+  const X = i => 2 + i / (n - 1) * (W - 4), Y = v => H - 3 - v / mx * (H - 6);
+  const path = (arr, off) => { let d = "", pen = false; arr.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i + off).toFixed(1) + " " + Y(v).toFixed(1); pen = true; }); return d; };
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><path d="${path(hist, 0)}" fill="none" stroke="var(--muted)" stroke-width="1.2"/><path d="${path([hist.at(-1), ...fc], hist.length - 1)}" fill="none" stroke="var(--fc)" stroke-width="1.6" pathLength="1" class="draw"/></svg>`;
+}
+function waterfall(steps, o = {}) {
+  const W = 1000, H = o.height || 330, L = 76, R = 20, T = 26, B = 70, n = steps.length, bw = (W - L - R) / n;
+  let run = 0; const bars = steps.map(s => { if (s.total) { const b = { ...s, a: 0, b: s.value }; run = s.value; return b; } const a = run; run += s.value; return { ...s, a, b: run }; });
+  if (!(Math.max(...bars.map(b => Math.abs(b.b))) > 0)) return '<div class="muted">No sales for this choice.</div>';
+  const hiV = Math.max(...bars.map(b => Math.max(b.a, b.b))), loV = Math.min(...bars.filter(b => !b.total).map(b => Math.min(b.a, b.b)), ...bars.filter(b => b.total).map(b => b.b));
+  const span = Math.max(hiV - loV, hiV * 0.02), mn = Math.max(0, loV - span * 1.2), mx = hiV + span * 0.35;
+  const Y = v => T + (mx - v) / (mx - mn) * (H - T - B);
+  let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(o.title || "bridge")}">`;
+  const step = niceTicks(mx - mn).at(1) || 1, t0 = Math.ceil(mn / step) * step, tks = []; for (let v = t0; v <= mx; v += step) tks.push(v);
+  tks.forEach(t => { g += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--grid)"/><text x="${L - 8}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="var(--axis)">${money(t)}</text>`; });
+  bars.forEach((b, i) => {
+    const a0 = b.total ? mn : b.a, x = L + i * bw + bw * 0.18, w = bw * 0.64, top = Y(Math.max(a0, b.b)), h = Math.max(2, Math.abs(Y(a0) - Y(b.b)));
+    const col = b.total ? "var(--fc)" : b.value >= 0 ? "var(--good)" : "var(--bad)";
+    g += `<rect x="${x}" y="${top}" width="${w}" height="${h}" rx="3" fill="${col}" fill-opacity="${b.total ? .9 : .8}" class="grow"><title>${esc(b.label + ": " + money(b.value))}</title></rect>`;
+    g += `<text x="${x + w / 2}" y="${top - 6}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${b.total ? money(b.value) : (b.value >= 0 ? "+" : "") + money(b.value)}</text>`;
+    const words = b.label.split(" "), l1 = words.slice(0, Math.ceil(words.length / 2)).join(" "), l2 = words.slice(Math.ceil(words.length / 2)).join(" ");
+    g += `<text x="${x + w / 2}" y="${H - B + 18}" text-anchor="middle" font-size="11.5" fill="var(--hist)">${esc(l1)}</text><text x="${x + w / 2}" y="${H - B + 33}" text-anchor="middle" font-size="11.5" fill="var(--hist)">${esc(l2)}</text>`;
+    if (i < n - 1) { const nx = L + (i + 1) * bw + bw * 0.18; g += `<line x1="${x + w}" x2="${nx}" y1="${Y(b.b)}" y2="${Y(b.b)}" stroke="var(--muted)" stroke-dasharray="2 2"/>`; }
+  });
+  if (mn > 0) g += `<text x="${L}" y="${H - 6}" font-size="11" fill="var(--axis)">The scale starts at ${money(mn)}, not zero, so the small changes are easy to see. The two total bars are cut off.</text><path d="M${L - 6} ${H - B - 4}l6 -5l6 5" fill="none" stroke="var(--muted)"/>`;
+  return g + `</svg><div class="legend"><span><i style="background:var(--good)"></i>adds money</span><span><i style="background:var(--bad)"></i>takes money away</span><span><i style="background:var(--fc)"></i>12-month total</span></div>`;
+}
+function economics(idx) {
+  // revenue last 12 months (history) vs next 12 months (P50) per series, split into drivers
+  const r = { L: 0, N: 0, lost: 0, eol: 0, launch: 0, price: 0, volume: 0, lostAnnual: 0, lostSeries: 0, lostCust: new Set(),
+              safety3: 0, lostSales: 0, lostSalesUnits: 0, uL: 0, uN: 0 };
+  for (const s of idx) {
+    const d = D.dem[s]; let L = 0, N = 0, pe = 0;
+    for (let t = HN - 12; t < HN; t++) if (d[t] != null) { L += d[t] * priceAt(s, t); r.uL += d[t]; }
+    for (let k = 0; k < 12; k++) { const v = D.fc.p50[s][k]; if (v == null) continue; N += v * priceAt(s, HN + k); r.uN += v; pe += v * (priceAt(s, HN + k) - priceAt(s, HN - 1)); }
+    for (let k = 0; k < 3; k++) { const a = D.fc.p50[s][k], b = D.fc.p90[s][k]; if (a != null) r.safety3 += (b - a) * priceAt(s, HN + k); }
+    (shipBy[s] || []).forEach(([t, u]) => { const gap = (d[t] || 0) - u; if (gap > 0) { r.lostSales += gap * priceAt(s, t); r.lostSalesUnits += gap; } });
+    r.L += L; r.N += N;
+    if (LOST.has(s)) { r.lost += N - L; r.lostSeries++; r.lostCust.add(dictv("customer", S.customer[s]));
+      let last = -1; for (let t = HN - 1; t >= 0; t--) if (d[t] > 0) { last = t; break; }
+      for (let t = Math.max(0, last - 11); t <= last; t++) if (d[t] != null) r.lostAnnual += d[t] * priceAt(s, t); }
+    else if (LAUNCH.has(s)) r.launch += N - L;
+    else if (EOLS.has(s)) r.eol += N - L;
+    else { r.price += pe; r.volume += N - L - pe; }
+  }
+  // pooled: same service level if each SKU's buffer is held once for all its regions (central hub);
+  // different SKUs are not interchangeable, so pooling is per SKU only (region errors weakly correlated, rho as elsewhere)
+  const fams = {}; idx.forEach(s => (fams[S.sku[s]] = fams[S.sku[s]] || []).push(s));
+  r.pooled3 = 0;
+  Object.values(fams).forEach(list => { const a = aggregate(list); let rev = 0, u = 0; list.forEach(s => { for (let k = 0; k < 3; k++) { const v = D.fc.p50[s][k] || 0; u += v; rev += v * priceAt(s, HN + k); } });
+    const ap = u ? rev / u : 0; for (let k = 0; k < 3; k++) r.pooled3 += Math.max(0, a.p90[k] - a.p50[k]) * ap; });
+  return r;
+}
+function familyStats(idx) {
+  const fam = {};
+  for (const s of idx) {
+    const f = dictv("family", S.family[s]); const o = fam[f] = fam[f] || { f, code: S.family[s], hist: new Array(36).fill(0), fc: new Array(FN).fill(0), l12: 0, n12: 0, rev12: 0, ev: 0, all: 0 };
+    const d = D.dem[s];
+    for (let i = 0; i < 36; i++) o.hist[i] += d[HN - 36 + i] || 0;
+    for (let k = 0; k < FN; k++) o.fc[k] += D.fc.p50[s][k] || 0;
+    for (let t = HN - 12; t < HN; t++) o.l12 += d[t] || 0;
+    for (let k = 0; k < 12; k++) { const v = D.fc.p50[s][k] || 0; o.n12 += v; o.rev12 += v * priceAt(s, HN + k); }
+    if (dictv("powertrain", S.powertrain[s]) === "EV") o.ev += sum(D.fc.p50[s].slice(0, 12)); o.all += sum(D.fc.p50[s].slice(0, 12));
+  }
+  return Object.values(fam).sort((a, b) => b.rev12 - a.rev12);
+}
+function narrative(idx) {
+  const e = economics(idx), fs = familyStats(idx);
+  const gU = growth(e.uN, e.uL), gR = growth(e.N, e.L), cont = Math.abs(e.price) + Math.abs(e.volume) > 0;
+  const mover = fs.slice().sort((x, y) => Math.abs(y.n12 - y.l12) - Math.abs(x.n12 - x.l12))[0];
+  const big = fs[0], td = big ? D.top_driver[big.f] : null;
+  const conf = F.family >= 0 ? D.fam_conf[dictv("family", F.family)] : (D.bt_metrics.find(r => r.model === "final_p50" && r.dimension === "overall") || {}).WAPE;
+  const out = [];
+  out.push(`In the next 12 months we expect to sell <b>${fmtM(e.uN)} units</b> (${pct(gU)} vs the last 12 months), worth <b>${money(e.N)}</b> (${pct(gR)}).`);
+  if (cont) out.push(`Of the change, price rises bring ${money(e.price)} and selling ${e.volume >= 0 ? "more" : "less"} brings ${e.volume >= 0 ? "" : "minus "}${money(Math.abs(e.volume))}.`);
+  else if (e.launch > 0) out.push("All of it comes from new products.");
+  if (mover && fs.length > 1) out.push(`${esc(mover.f)} changes the most (${pct(growth(mover.n12, mover.l12))}).`);
+  if (td) out.push(`The economy signal "${esc(td.indicator.replace(/_/g, " ").replace(" Pct", " %"))}" moves before ${esc(big.f)} sales${td.lag_then != null && td.lag_now !== td.lag_then ? `, and the warning now comes ${td.lag_now} months early (it used to be ${td.lag_then})` : `, about ${td.lag} months early`}.`);
+  if (e.lostSeries) out.push(`${e.lostSeries} customer–product accounts have stopped ordering (worth ${money(e.lostAnnual)} a year), so we plan zero for them.`);
+  if (conf) out.push(`When tested on past data, the forecast for ${F.family >= 0 ? "this group" : "the whole company"} was off by ${(+conf).toFixed(1)}% on average.`);
+  return out.join(" ");
+}
+const confBadge = w => w == null ? "" : `<span class="conf" title="Average error when tested on past data"><i style="background:${w < 28.5 ? "var(--good)" : w < 31 ? "var(--warn)" : "var(--bad)"}"></i>${w < 28.5 ? "High" : w < 31 ? "Medium" : "Lower"} (${w.toFixed(1)}%)</span>`;
+function actionsFor(idx) {
+  const A = [], e = economics(idx), set = new Set(idx);
+  if (e.lostSeries) A.push({ own: "Sales", t: `Call the ${e.lostCust.size} customer${e.lostCust.size > 1 ? "s" : ""} who stopped ordering (${e.lostSeries} product–region${e.lostSeries > 1 ? "s" : ""})`, x: `No order for 6+ months, though the product is still on sale: ${[...e.lostCust].slice(0, 3).join(", ")}${e.lostCust.size > 3 ? " and others" : ""}. We plan zero until sales confirm.`, v: e.lostAnnual, vl: "a year", go: ["exceptions", {}] });
+  Object.entries(D.replaced_by).forEach(([old, nw]) => {
+    const os = idx.filter(s => dictv("sku", S.sku[s]) === old); const eol = D.sku_eol[old];
+    if (!os.length || !eol || eol < M[HN]) return;
+    const k = M.indexOf(eol) - HN + 1;
+    let u = 0, v = 0; os.forEach(s => { for (let j = 0; j < Math.max(0, k); j++) { u += D.fc.p50[s][j] || 0; v += (D.fc.p50[s][j] || 0) * priceAt(s, HN + j); } });
+    const ns = idx.filter(s => dictv("sku", S.sku[s]) === nw); let nu = 0; ns.forEach(s => nu += sum(D.fc.p90[s]));
+    const gap = os.length - ns.length;
+    A.push({ own: "Buying", t: `${old} stops on ${eol}: last order of ${fmt(u)} units`, x: `Its replacement ${nw} starts ${D.sku_launch[nw]} in ${ns.length} region${ns.length !== 1 ? "s" : ""} (safe stock: ${fmt(nu)} units).${gap > 0 ? ` ${gap} region${gap > 1 ? "s have" : " has"} no replacement.` : ""}`, v, vl: "to end of life", go: ["lifecycle", {}], pair: nw });
+  });
+  const ori = idx.filter(s => dictv("customer", S.customer[s]) === "Orion Driveline" && dictv("region", S.region[s]) === "North America");
+  if (ori.length && D.orion.units) A.push({ own: "Buying", t: "Move Orion Driveline (North America) deliveries out of Jul and Aug 2027", x: `Their factories shut for refitting in those months. We already cut the forecast to 20% of normal for ${D.orion.series} products.`, v: D.orion.value, vl: `${fmt(D.orion.units)} units`, go: ["accuracy", { customer: D.dicts.customer.indexOf("Orion Driveline"), region: D.dicts.region.indexOf("North America") }] });
+  if (e.safety3 > e.pooled3 * 1.1 && F.region < 0) A.push({ own: "Supply chain", t: "Keep spare stock in one central place instead of every region", x: `The same protection (enough 9 times out of 10) costs ${money(e.pooled3)} instead of ${money(e.safety3)} over the next 3 months, because a busy region and a quiet region partly cancel out.`, v: e.safety3 - e.pooled3, vl: "cash freed up", go: ["procure", {}] });
+  const fam = {}; idx.forEach(s => { const f = S.family[s]; let v = 0; for (let k = 0; k < 3; k++) v += ((D.fc.p90[s][k] || 0) - (D.fc.p50[s][k] || 0)) * priceAt(s, HN + k); fam[f] = (fam[f] || 0) + v; });
+  const topF = Object.entries(fam).sort((a, b) => b[1] - a[1])[0];
+  if (topF && topF[1] > 0) A.push({ own: "Buying", t: `Most spare stock needed: ${dictv("family", +topF[0])}`, x: `Extra stock on top of the most likely amount, Nov 2026 to Jan 2027, at list price.`, v: topF[1], vl: "spare stock", go: ["procure", { family: +topF[0] }] });
+  const fs = familyStats(idx); if (fs.length) { const f = fs[0], td = D.top_driver[f.f], wi = D.whatif[f.f];
+    if (td && wi) { const b = wi.find(x => x.indicator === td.indicator) || wi[0], drop = 1 - Math.exp(-Math.abs(b.beta));
+      A.push({ own: "Planning", t: `Watch "${td.indicator.replace(/_/g, " ").replace(" Pct", " %")}" every month`, x: `It moves about ${td.lag_now ?? td.lag} months before ${f.f} sales. A normal-sized fall in it would cut the group's sales by ${(100 * drop).toFixed(1)}%.`, v: f.rev12 * drop, vl: "12 months at risk", go: ["whatif", { family: f.code }] }); } }
+  const ln = idx.filter(s => LAUNCH.has(s)); if (ln.length) { let v = 0; ln.forEach(s => { for (let k = 0; k < FN; k++) v += (D.fc.p50[s][k] || 0) * priceAt(s, HN + k); });
+    A.push({ own: "Planning", t: `Plan ${ln.length} new product launch${ln.length > 1 ? "es" : ""} with no sales history`, x: `We use the old product's sales and the pick-up speed seen in ${D.facts.n_past_repl} earlier launches (${D.facts.ramp_m1}% in month 1, full sales by month ${D.facts.ramp_full_k}).`, v, vl: "over 19 months", go: ["lifecycle", {}] }); }
+  const wide = D.exceptions.filter(x => set.has(x.s) && x.reason.includes("Wide range")).length;
+  if (wide) A.push({ own: "Planning", t: `Check ${wide} product–regions that are hard to predict`, x: "The safe amount is more than double the most likely amount. Agree spare stock with the sales team instead of trusting one number.", v: null, vl: "", go: ["exceptions", {}] });
+  return A.filter(a => a.v == null || a.v > 0.5).sort((a, b) => (b.v || 0) - (a.v || 0));
+}
+R.tower = () => {
+  const idx = selected(), e = economics(idx), A = actionsFor(idx), fs = familyStats(idx);
+  const ov = D.bt_metrics.find(r => r.model === "final_p50" && r.dimension === "overall"), sn = D.bt_metrics.find(r => r.model === "seasonal_naive" && r.dimension === "overall");
+  const acc = ov ? Math.max(0, 100 - ov.WAPE) : 0, C = 2 * Math.PI * 64;
+  const SPK = (l, t, c, z, d) => `<span class="spk" style="left:${l}%;top:${t}%;--c:${c};--z:${z}px;animation-delay:${d}s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12C7.2 11.1 11.1 7.2 12 0z"/></svg></span>`;
+  let h = `<div class="summary">${SPK(46, 8, "#ffd84d", 22, 0)}${SPK(70, 82, "#ff5fa3", 18, .7)}${SPK(60, 12, "#4fd6a0", 16, 1.3)}${SPK(96, 5, "#2e40dc", 20, .4)}<div><h2>The big <span class="acc">picture</span></h2><div class="dt">${esc(filterText())} · sales data up to Oct 2026 · forecast Nov 2026 to May 2028</div><p>${narrative(idx)}</p></div>
+    <div class="gauge"><svg viewBox="0 0 180 180" width="180" height="180"><defs><linearGradient id="ggrad" x1="0" x2="1"><stop offset="0" stop-color="var(--fc)"/><stop offset="1" stop-color="var(--pink)"/></linearGradient></defs>
+      <circle class="rim" cx="90" cy="90" r="80" fill="var(--panel2)" stroke-width="2.5"/><circle class="track" cx="90" cy="90" r="64" fill="none" stroke-width="14"/>
+      <circle class="val" cx="90" cy="90" r="64" fill="none" stroke-width="14" transform="rotate(-90 90 90)" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" data-off="${(C * (1 - acc / 100)).toFixed(1)}"/>
+      <text class="num" x="90" y="92" text-anchor="middle" data-count="${acc.toFixed(1)}">${acc.toFixed(1)}%</text><text class="unit" x="90" y="114" text-anchor="middle">ACCURACY</text></svg>
+      <div class="lbl">Tested on past data. Copying last year scores ${sn ? (100 - sn.WAPE).toFixed(1) : "–"}%</div></div></div>`;
+  const tk = [`<b>${fmt(NS)}</b> product–region combinations forecast`, `Expected sales next 12 months: <b>${money(e.N)}</b>`, `Months with no order: predicted correctly <b>${D.facts.zero_acc}%</b> of the time`,
+    `Running out of stock cost <b>${money(e.lostSales)}</b> in sales`, `<b>${e.lostSeries}</b> accounts stopped ordering, planned at zero`, `New products start at <b>${D.facts.ramp_m1}%</b> of normal sales in month 1`,
+    `Price rises: ${D.facts.price_rises.map(r => `<b>+${r.pct}%</b> ${r.month}`).join(", ")}`, `Average error <b>${ov ? ov.WAPE.toFixed(1) : "–"}%</b> vs ${sn ? sn.WAPE.toFixed(1) : "–"}% if we just copied last year`];
+  h += `<div class="ticker"><div class="track">${[...tk, ...tk].map(t => `<span>${t}</span>`).join("")}</div></div>`;
+  h += `<div class="money">
+    <div class="m info"><div class="l">Expected sales, next 12 months</div><div class="v">${money(e.N)}</div><div class="d">${pct(growth(e.N, e.L))} vs ${money(e.L)} last year</div></div>
+    <div class="m warn"><div class="l">Spare stock needed, next 3 months</div><div class="v">${money(e.safety3)}</div><div class="d">to avoid running out; only ${money(e.pooled3)} if kept in one central place</div></div>
+    <div class="m alert"><div class="l">Sales lost by running out</div><div class="v">${money(e.lostSales)}</div><div class="d">${fmt(e.lostSalesUnits)} units, 2019 to 2026</div></div>
+    <div class="m alert"><div class="l">Customers who stopped ordering</div><div class="v">${money(e.lostAnnual)}</div><div class="d">a year; ${e.lostCust.size} customers, ${e.lostSeries} product–regions</div></div>
+    <div class="m good"><div class="l">Extra from price rises</div><div class="v">${money(e.price)}</div><div class="d">${D.facts.price_rises.map(r => `+${r.pct}% ${r.month}`).join(", ")}</div></div>
+  </div>`;
+  h += card("From last year's sales to next year's: what changes?", "Start with last 12 months on the left. Each bar in the middle adds money (green) or takes it away (pink). The result is next 12 months on the right.",
+    waterfall([{ label: "Last 12 months (Nov 25–Oct 26)", value: e.L, total: true }, { label: "Price rises", value: e.price }, { label: "Selling more or less", value: e.volume },
+      { label: "New products", value: e.launch }, { label: "Products being retired", value: e.eol }, { label: "Customers who stopped", value: e.lost }, { label: "Next 12 months (Nov 26–Oct 27)", value: e.N, total: true }], { title: "revenue bridge" }));
+  h += `<div class="card"><h3>What to do next</h3><div class="note">Most money at stake first. Click "View" to see the proof.</div>` +
+    (A.length ? `<table class="acttab"><thead><tr><th>#</th><th>What to do</th><th>Who</th><th class="n">Money at stake</th><th></th></tr></thead><tbody>${A.map((a, i) => `<tr><td class="rk">${i + 1}</td><td><div class="ttl">${esc(a.t)}</div><div class="why">${esc(a.x)}</div></td><td class="own">${esc(a.own)}</td><td class="vv">${a.v != null ? money(a.v) : "–"}<small>${esc(a.vl)}</small></td><td><a data-a="${i}">View</a></td></tr>`).join("")}</tbody></table>` : '<div class="muted">Nothing needs action for this selection.</div>') + `</div>`;
+  h += card("Product groups at a glance", "Small chart: grey = last 3 years, blue = forecast. Confidence shows how accurate the forecast was when tested on past data. Click a row to explore that group.",
+    table([{ h: "Product group", f: r => r.f }, { h: "Trend", html: 1, f: r => sparkline(r.hist, r.fc) }, { h: "Units, last 12 months", n: 1, f: r => fmt(r.l12) }, { h: "Units, next 12 months", n: 1, f: r => fmt(r.n12) },
+      { h: "Change", n: 1, html: 1, f: r => { const g = growth(r.n12, r.l12); return `<span class="${g >= 0 ? "up" : "down"}">${pct(g)}</span>`; } }, { h: "Sales value, next 12 months", n: 1, f: r => money(r.rev12) },
+      { h: "Electric-car share", n: 1, f: r => r.all ? (100 * r.ev / r.all).toFixed(1) + "%" : "–" }, { h: "Early economy signal (months ahead: then → now)", f: r => { const t = D.top_driver[r.f]; return t ? `${t.indicator.replace(/_/g, " ").replace(" Pct", " %")}, ${t.lag_then} → ${t.lag_now}` : "–"; } },
+      { h: "Confidence", html: 1, f: r => confBadge(D.fam_conf[r.f]) }], fs, { click: 1, noscroll: 1 }), "famtab");
+  return h;
+};
+R.tower_bind = el => {
+  const idx = selected(), A = actionsFor(idx), fs = familyStats(idx);
+  el.querySelectorAll("a[data-a]").forEach(b => b.onclick = () => { const a = A[+b.dataset.a]; if (a.pair) R._pair = D.life.find(l => l.sku === a.pair); Object.assign(F, a.go[1]); current = a.go[0]; refresh(); window.scrollTo(0, 0); });
+  const t = el.querySelector("#famtab"); if (t) bindRows(t, fs, r => setFilter({ family: r.code }, "explorer"));
+};
+
+// ================= GUIDED TOUR =================
+const TOUR = () => {
+  const ov = D.bt_metrics.find(r => r.model === "final_p50" && r.dimension === "overall"), sn = D.bt_metrics.find(r => r.model === "seasonal_naive" && r.dimension === "overall");
+  const ba = Object.fromEntries(D.before_after.map(r => [r.item, r])), hyd = D.top_driver["Hydraulic Systems"] || {};
+  const ev = D.evshift.at(-2) || {};
+  return [
+    { v: "tower", f: {}, t: "1. The big picture", p: "We forecast every product, in every region, for each of the next 19 months (58,219 numbers). This page turns that into money: what changes next year, what is at stake, and a to-do list with who should act. Each 'View' button shows the proof." },
+    { v: "health", f: {}, t: "2. Cleaning the data", p: `The raw sales file was messy: ${fmt(ba["Train rows"].before)} rows, the same region written ${ba["Region labels"].before} different ways, product codes in ${ba["SKU_ID spellings"].before} spellings, customer names in ${ba["Customer name spellings"].before}. After cleaning: ${fmt(ba["Train rows"].after)} rows, 6 regions, 600 products, 12 customers. Every fix is written down.` },
+    { v: "anomaly", f: {}, t: "3. Mistakes vs real events", p: "Some odd numbers were typing mistakes, so we fixed them. Others really happened: COVID, the chip shortage, customers stocking up in Dec 2022, a strike, holidays, customers switching or stopping. We keep those, but teach the forecast not to expect them again. Each one has a reason and what we did." },
+    { v: "explorer", f: { family: D.dicts.family.indexOf("Electrical Assemblies") }, t: "4. What customers wanted, not just what we shipped", p: "In the 2021-22 chip shortage we shipped much less than customers asked for (grey line below the dark line). We forecast from what customers asked for, so a shortage in the past does not make the future forecast too low." },
+    { v: "leadlag", f: {}, t: "5. Economy early warnings", p: `Some economy numbers move before our sales do. Factory activity (PMI) moves about ${hyd.lag ?? 3} months before Hydraulic Systems sales. For most groups the warning now comes 3–6 months early instead of 1–2, because customers order earlier. Electric-car parts are now ${ev.EV_share_pct ?? ""}% of units (${ev.Year ?? ""}).` },
+    { v: "accuracy", f: {}, t: "6. How accurate is it?", p: `We tested it on past data the model never saw. Average error ${ov ? ov.WAPE.toFixed(1) : ""}%, against ${sn ? sn.WAPE.toFixed(1) : ""}% if you simply copy last year. Added up over everything, the total was only ${ov ? Math.abs(ov.Bias_pct).toFixed(1) : ""}% away from reality. When a product had no order in a month, we predicted zero ${D.facts.zero_acc}% of the time.` },
+    { v: "whatif", f: {}, t: "7. What if?", p: "Move a slider to imagine the economy getting better or worse. The forecast for the product groups that follow that signal changes straight away." },
+    { v: "lifecycle", f: {}, t: "8. New and retiring products", p: `${D.facts.n_eol_window} petrol/diesel-car parts stop being sold in the forecast period. Their forecast drops to zero after the last date, and their replacements (for electric or all cars) pick up slowly, at the speed we saw in ${D.facts.n_past_repl} past replacements.` },
+  ];
+};
+let tourI = -1;
+function showTour() {
+  const el = document.getElementById("tour"), st = TOUR();
+  if (tourI < 0 || tourI >= st.length) { el.style.display = "none"; tourI = -1; return; }
+  const s = st[tourI]; Object.keys(F).forEach(k => F[k] = -1); Object.assign(F, s.f); current = s.v; refresh(); window.scrollTo(0, 0);
+  el.style.display = "block";
+  el.innerHTML = `<h4>${esc(s.t)}</h4><p>${esc(s.p)}</p><div class="row"><span class="n">${tourI + 1} / ${st.length}</span><span><button class="pv" id="tx">Close</button>${tourI ? '<button class="pv" id="tp">Back</button>' : ""}<button class="nx" id="tn">${tourI === st.length - 1 ? "Done" : "Next →"}</button></span></div>`;
+  document.getElementById("tn").onclick = () => { tourI++; showTour(); };
+  document.getElementById("tx").onclick = () => { tourI = -1; showTour(); };
+  const pv = document.getElementById("tp"); if (pv) pv.onclick = () => { tourI--; showTour(); };
+}
+document.getElementById("tourbtn").onclick = () => { tourI = 0; showTour(); };
+
+// ---------- shell ----------
+function renderNav() {
+  const el = document.getElementById("nav");
+  el.innerHTML = VIEWS.map(([g, vs]) => `<div class="grp">${g}</div>` + vs.map(([k, l]) => `<button class="nv ${k === current ? "on" : ""}" data-v="${k}">${l}</button>`).join("")).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { current = b.dataset.v; refresh(); window.scrollTo(0, 0); });
+}
+function refresh(keepScroll) {
+  renderFilters(); renderNav();
+  const main = document.getElementById("main");
+  if (!selected().length && current !== "health") {
+    main.innerHTML = `<div class="card"><h3>Nothing matches this choice</h3><div class="note">${esc(filterText())}. This mix does not exist in the data (for example, a customer who never buys in that region).</div><button class="btn" id="empty-reset">Show everything</button></div>`;
+    document.getElementById("empty-reset").onclick = () => { Object.keys(F).forEach(k => F[k] = -1); refresh(); };
+    return;
+  }
+  if (current !== lastView) { main.classList.remove("swap"); void main.offsetWidth; main.classList.add("swap"); lastView = current; }
+  main.innerHTML = `<div class="printhead">Celeris Automobili · Demand Forecasting &amp; Planning Control Tower · ${esc(filterText())} · generated from pipeline outputs</div><div class="view on">${R[current]()}</div>`;
+  if (R[current + "_bind"]) R[current + "_bind"](main);
+  fx(main);
+}
+let lastView = null;
+const RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countUp(el, txt) {
+  const m = txt.match(/^([^0-9\-]*)(-?[\d,]*\.?\d+)(.*)$/s); if (!m) return;
+  const target = parseFloat(m[2].replace(/,/g, "")), dec = (m[2].split(".")[1] || "").length, comma = m[2].includes(","), t0 = performance.now(), dur = 1100;
+  const f = x => { let s = x.toFixed(dec); if (comma) s = Number(s).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); return m[1] + s + m[3]; };
+  el.dataset.final = txt;
+  const step = now => { if (printing || !el.dataset.final) { el.textContent = txt; return; } const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = f(target * e); if (k < 1) requestAnimationFrame(step); else el.textContent = txt; };
+  requestAnimationFrame(step);
+}
+let printing = false;
+function settle() { document.querySelectorAll("[data-final]").forEach(el => { el.textContent = el.dataset.final; }); document.querySelectorAll(".gauge circle.val").forEach(c => c.setAttribute("stroke-dashoffset", c.dataset.off)); }
+window.addEventListener("beforeprint", () => { printing = true; settle(); });
+window.addEventListener("afterprint", () => { printing = false; });
+function fx(root) {
+  if (RM || (window.matchMedia && matchMedia("print").matches)) { root.querySelectorAll(".money .v, .kpi .v, .gauge .num").forEach(el => el.dataset.final = el.textContent); root.querySelectorAll(".gauge circle.val").forEach(c => c.setAttribute("stroke-dashoffset", c.dataset.off)); return; }
+  root.querySelectorAll(".money .v, .kpi .v, .gauge .num").forEach(el => { if (!el.children.length) countUp(el, el.textContent); });
+  root.querySelectorAll(".gauge circle.val").forEach(c => requestAnimationFrame(() => requestAnimationFrame(() => c.setAttribute("stroke-dashoffset", c.dataset.off))));
+}
+document.getElementById("printbtn").onclick = () => { printing = true; settle(); window.print(); };
+let spotEv = null;
+document.addEventListener("pointermove", ev => {
+  if (spotEv === null) requestAnimationFrame(() => {
+    const e = spotEv; spotEv = null; const c = e.target.closest && e.target.closest(".card");
+    if (!c || c.offsetHeight > 420) return;                      // big chart cards: no spotlight (repainting them is what made hover lag)
+    c.classList.add("spot"); const r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  });
+  spotEv = ev;
+}, { passive: true });
+{ const b = document.getElementById("themebtn"); let th = null; try { th = localStorage.getItem("ct-lab-theme"); } catch (e) {}
+  const set = t => { document.body.classList.toggle("dark", t === "dark"); b.textContent = t === "dark" ? "☀ Light" : "☾ Dark"; };
+  set(th || "light"); b.onclick = () => { const t = document.body.classList.contains("dark") ? "light" : "dark"; set(t); try { localStorage.setItem("ct-lab-theme", t); } catch (e) {} }; }
+const mlabel = m => ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].at(+m.slice(5) - 1) + " " + m.slice(0, 4);
+document.getElementById("subtitle").textContent = `Celeris Automobili Industrial (car parts) · real sales ${mlabel(M[0])} to ${mlabel(M[HN - 1])} · forecast ${mlabel(M[HN])} to ${mlabel(M.at(-1))} with a likely low, most likely and likely high number · 600 products in 6 regions`;
+{ const hv = location.hash.slice(1).split("&"); if (/^tour\d+$/.test(hv[0])) { tourI = +hv[0].slice(4); setTimeout(showTour, 0); } if (R[hv[0]]) current = hv[0]; hv.slice(1).forEach(kv => { const [k, v] = kv.split("="); if (k in F) F[k] = D.dicts[k].indexOf(decodeURIComponent(v)); }); }
+window.onerror = (m, s, l, c) => { document.body.insertAdjacentHTML("afterbegin", `<pre style="color:#b91c1c;padding:8px">JS error: ${esc(m)} @${l}:${c}</pre>`); };
+refresh();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+ "rho": 0.06,
+ "target": 0.8,
+ "family_month": 0.793,
+ "total_month": 0.974,
+ "region_month": 0.908,
+ "family_region_month": 0.756,
+ "series_month": 0.827,
+ "out_of_sample": {
+  "2025-03": {
+   "rho_from_other_fold": 0.06,
+   "family_month_coverage": 0.782
+  },
+  "2023-10": {
+   "rho_from_other_fold": 0.06,
+   "family_month_coverage": 0.805
+  }
+ }
+}

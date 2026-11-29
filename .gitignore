@@ -1,0 +1,13 @@
+# hackathon data is not redistributed: put the CSVs in student_data/ to re-run
+student_data/
+# large intermediates rebuilt by run_all.py
+outputs/clean_train.csv
+outputs/model_panel.csv
+outputs/clean_macro.csv
+outputs/clean_events.csv
+outputs/clean_stockouts.csv
+outputs/forecast_raw.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

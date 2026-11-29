@@ -1,0 +1,196 @@
+model,dimension,value,WAPE,Bias_pct,actual_units
+seasonal_naive,overall,All,37.31,-2.7,5340365.0
+seasonal_naive,Product_Family,Brake & Safety Systems,36.15,-3.41,984470.0
+seasonal_naive,Product_Family,Chassis & Structural,36.03,-5.64,793962.0
+seasonal_naive,Product_Family,Electrical Assemblies,40.4,-4.78,529213.0
+seasonal_naive,Product_Family,Hydraulic Systems,40.38,-3.47,638521.0
+seasonal_naive,Product_Family,Powertrain Components,36.27,2.28,715618.0
+seasonal_naive,Product_Family,Precision Machined Parts,37.01,0.48,859062.0
+seasonal_naive,Product_Family,Thermal Management,36.77,-4.7,819519.0
+seasonal_naive,Region,Asia Pacific,35.99,-1.24,978365.0
+seasonal_naive,Region,Europe,33.75,-2.57,1020383.0
+seasonal_naive,Region,India,38.3,-3.28,966526.0
+seasonal_naive,Region,Latin America,41.03,-2.85,869485.0
+seasonal_naive,Region,Middle East & Africa,46.18,-6.15,490487.0
+seasonal_naive,Region,North America,33.74,-1.86,1015119.0
+seasonal_naive,h,1,35.57,-4.11,282265.0
+seasonal_naive,h,2,38.99,3.95,271998.0
+seasonal_naive,h,3,38.19,-5.23,260439.0
+seasonal_naive,h,4,38.07,-0.48,254903.0
+seasonal_naive,h,5,37.06,-0.43,267455.0
+seasonal_naive,h,6,36.76,2.64,283450.0
+seasonal_naive,h,7,37.62,4.2,285779.0
+seasonal_naive,h,8,37.14,3.04,272731.0
+seasonal_naive,h,9,38.36,2.62,262625.0
+seasonal_naive,h,10,38.46,2.04,257601.0
+seasonal_naive,h,11,37.34,-0.4,278073.0
+seasonal_naive,h,12,35.41,-3.84,299827.0
+seasonal_naive,h,13,37.06,-8.23,297559.0
+seasonal_naive,h,14,39.17,-2.17,288284.0
+seasonal_naive,h,15,38.6,-14.26,287209.0
+seasonal_naive,h,16,38.26,-10.95,284551.0
+seasonal_naive,h,17,36.28,-6.83,285912.0
+seasonal_naive,h,18,35.99,-6.17,309442.0
+seasonal_naive,h,19,35.3,-4.16,310262.0
+seasonal_naive,fold,2023-10,37.83,-8.61,2659895.0
+seasonal_naive,fold,2025-03,36.8,3.17,2680470.0
+seasonal_naive,Intermittency_Class,erratic,48.01,-8.2,149398.0
+seasonal_naive,Intermittency_Class,intermittent,36.05,-2.57,1350474.0
+seasonal_naive,Intermittency_Class,lumpy,51.91,-18.61,22756.0
+seasonal_naive,Intermittency_Class,smooth,37.25,-2.43,3817737.0
+cycle_baseline,overall,All,30.89,-5.02,5340365.0
+cycle_baseline,Product_Family,Brake & Safety Systems,29.64,-4.41,984470.0
+cycle_baseline,Product_Family,Chassis & Structural,29.71,-7.21,793962.0
+cycle_baseline,Product_Family,Electrical Assemblies,33.83,-7.9,529213.0
+cycle_baseline,Product_Family,Hydraulic Systems,33.94,-5.42,638521.0
+cycle_baseline,Product_Family,Powertrain Components,29.92,-0.67,715618.0
+cycle_baseline,Product_Family,Precision Machined Parts,30.71,-3.74,859062.0
+cycle_baseline,Product_Family,Thermal Management,30.31,-6.59,819519.0
+cycle_baseline,Region,Asia Pacific,29.71,-3.56,978365.0
+cycle_baseline,Region,Europe,29.11,-4.75,1020383.0
+cycle_baseline,Region,India,31.86,-5.23,966526.0
+cycle_baseline,Region,Latin America,33.28,-5.61,869485.0
+cycle_baseline,Region,Middle East & Africa,37.44,-9.46,490487.0
+cycle_baseline,Region,North America,27.68,-3.83,1015119.0
+cycle_baseline,h,1,27.92,-4.19,282265.0
+cycle_baseline,h,2,28.4,-3.56,271998.0
+cycle_baseline,h,3,29.43,2.37,260439.0
+cycle_baseline,h,4,31.5,3.63,254903.0
+cycle_baseline,h,5,31.38,-2.37,267455.0
+cycle_baseline,h,6,29.44,-3.06,283450.0
+cycle_baseline,h,7,29.87,-4.05,285779.0
+cycle_baseline,h,8,30.1,-3.51,272731.0
+cycle_baseline,h,9,33.28,-1.29,262625.0
+cycle_baseline,h,10,34.46,1.68,257601.0
+cycle_baseline,h,11,33.51,-4.09,278073.0
+cycle_baseline,h,12,31.26,-8.66,299827.0
+cycle_baseline,h,13,30.69,-8.32,297559.0
+cycle_baseline,h,14,31.17,-9.16,288284.0
+cycle_baseline,h,15,31.01,-7.34,287209.0
+cycle_baseline,h,16,32.21,-7.21,284551.0
+cycle_baseline,h,17,31.66,-8.68,285912.0
+cycle_baseline,h,18,30.23,-11.42,309442.0
+cycle_baseline,h,19,29.93,-11.74,310262.0
+cycle_baseline,fold,2023-10,31.74,-10.69,2659895.0
+cycle_baseline,fold,2025-03,30.05,0.61,2680470.0
+cycle_baseline,Intermittency_Class,erratic,38.2,-15.0,149398.0
+cycle_baseline,Intermittency_Class,intermittent,34.15,-3.95,1350474.0
+cycle_baseline,Intermittency_Class,lumpy,48.38,-20.67,22756.0
+cycle_baseline,Intermittency_Class,smooth,29.35,-4.91,3817737.0
+tsb,overall,All,49.79,-5.86,5340365.0
+tsb,Product_Family,Brake & Safety Systems,47.05,-5.01,984470.0
+tsb,Product_Family,Chassis & Structural,47.22,-9.73,793962.0
+tsb,Product_Family,Electrical Assemblies,51.9,-9.67,529213.0
+tsb,Product_Family,Hydraulic Systems,53.69,-6.13,638521.0
+tsb,Product_Family,Powertrain Components,49.33,-1.27,715618.0
+tsb,Product_Family,Precision Machined Parts,50.41,-3.81,859062.0
+tsb,Product_Family,Thermal Management,50.94,-6.63,819519.0
+tsb,Region,Asia Pacific,49.24,-4.23,978365.0
+tsb,Region,Europe,50.7,-5.52,1020383.0
+tsb,Region,India,50.35,-4.37,966526.0
+tsb,Region,Latin America,50.67,-5.04,869485.0
+tsb,Region,Middle East & Africa,53.74,-18.85,490487.0
+tsb,Region,North America,46.21,-3.63,1015119.0
+tsb,h,1,46.96,-6.92,282265.0
+tsb,h,2,48.32,-2.67,271998.0
+tsb,h,3,49.82,1.9,260439.0
+tsb,h,4,53.37,3.89,254903.0
+tsb,h,5,51.55,-0.95,267455.0
+tsb,h,6,43.93,-6.4,283450.0
+tsb,h,7,47.23,-7.37,285779.0
+tsb,h,8,49.18,-3.07,272731.0
+tsb,h,9,56.52,0.84,262625.0
+tsb,h,10,56.36,2.9,257601.0
+tsb,h,11,51.12,-4.6,278073.0
+tsb,h,12,46.01,-11.72,299827.0
+tsb,h,13,48.76,-11.03,297559.0
+tsb,h,14,50.25,-8.44,288284.0
+tsb,h,15,50.53,-7.91,287209.0
+tsb,h,16,52.81,-7.19,284551.0
+tsb,h,17,51.64,-7.6,285912.0
+tsb,h,18,45.81,-14.54,309442.0
+tsb,h,19,48.13,-14.72,310262.0
+tsb,fold,2023-10,50.07,-10.39,2659895.0
+tsb,fold,2025-03,49.52,-1.37,2680470.0
+tsb,Intermittency_Class,erratic,40.39,-12.17,149398.0
+tsb,Intermittency_Class,intermittent,101.99,-10.26,1350474.0
+tsb,Intermittency_Class,lumpy,97.19,-27.26,22756.0
+tsb,Intermittency_Class,smooth,31.41,-3.93,3817737.0
+gbm_p50,overall,All,28.35,-2.58,5340365.0
+gbm_p50,Product_Family,Brake & Safety Systems,27.2,-4.05,984470.0
+gbm_p50,Product_Family,Chassis & Structural,27.45,-5.93,793962.0
+gbm_p50,Product_Family,Electrical Assemblies,31.87,0.66,529213.0
+gbm_p50,Product_Family,Hydraulic Systems,29.19,-2.32,638521.0
+gbm_p50,Product_Family,Powertrain Components,27.7,2.49,715618.0
+gbm_p50,Product_Family,Precision Machined Parts,28.59,-1.29,859062.0
+gbm_p50,Product_Family,Thermal Management,28.0,-5.63,819519.0
+gbm_p50,Region,Asia Pacific,26.63,-2.76,978365.0
+gbm_p50,Region,Europe,26.0,-1.54,1020383.0
+gbm_p50,Region,India,29.58,-2.72,966526.0
+gbm_p50,Region,Latin America,30.69,-3.19,869485.0
+gbm_p50,Region,Middle East & Africa,35.79,-4.08,490487.0
+gbm_p50,Region,North America,25.61,-2.06,1015119.0
+gbm_p50,h,1,26.01,0.02,282265.0
+gbm_p50,h,2,26.22,1.25,271998.0
+gbm_p50,h,3,27.16,2.44,260439.0
+gbm_p50,h,4,28.35,2.04,254903.0
+gbm_p50,h,5,27.9,-1.69,267455.0
+gbm_p50,h,6,27.21,-0.08,283450.0
+gbm_p50,h,7,27.84,-0.64,285779.0
+gbm_p50,h,8,28.05,-0.02,272731.0
+gbm_p50,h,9,30.16,0.91,262625.0
+gbm_p50,h,10,30.56,1.98,257601.0
+gbm_p50,h,11,28.92,-3.4,278073.0
+gbm_p50,h,12,28.98,-5.62,299827.0
+gbm_p50,h,13,28.55,-5.6,297559.0
+gbm_p50,h,14,28.88,-5.16,288284.0
+gbm_p50,h,15,29.36,-7.81,287209.0
+gbm_p50,h,16,30.03,-7.96,284551.0
+gbm_p50,h,17,28.93,-5.91,285912.0
+gbm_p50,h,18,27.98,-5.64,309442.0
+gbm_p50,h,19,27.7,-5.25,310262.0
+gbm_p50,fold,2023-10,28.11,-7.99,2659895.0
+gbm_p50,fold,2025-03,28.59,2.79,2680470.0
+gbm_p50,Intermittency_Class,erratic,36.85,-12.99,149398.0
+gbm_p50,Intermittency_Class,intermittent,30.04,-1.55,1350474.0
+gbm_p50,Intermittency_Class,lumpy,42.95,-22.58,22756.0
+gbm_p50,Intermittency_Class,smooth,27.33,-2.41,3817737.0
+final_p50,overall,All,28.46,-0.14,5340365.0
+final_p50,Product_Family,Brake & Safety Systems,28.04,-1.23,984470.0
+final_p50,Product_Family,Chassis & Structural,27.26,-5.61,793962.0
+final_p50,Product_Family,Electrical Assemblies,31.49,4.1,529213.0
+final_p50,Product_Family,Hydraulic Systems,29.2,-0.16,638521.0
+final_p50,Product_Family,Powertrain Components,28.07,5.18,715618.0
+final_p50,Product_Family,Precision Machined Parts,28.9,3.11,859062.0
+final_p50,Product_Family,Thermal Management,27.5,-4.31,819519.0
+final_p50,Region,Asia Pacific,26.89,0.03,978365.0
+final_p50,Region,Europe,26.07,0.72,1020383.0
+final_p50,Region,India,29.41,-0.34,966526.0
+final_p50,Region,Latin America,31.06,-0.76,869485.0
+final_p50,Region,Middle East & Africa,35.66,-2.35,490487.0
+final_p50,Region,North America,25.79,0.61,1015119.0
+final_p50,h,1,26.22,-1.11,282265.0
+final_p50,h,2,27.57,2.29,271998.0
+final_p50,h,3,26.7,-2.0,260439.0
+final_p50,h,4,27.94,0.64,254903.0
+final_p50,h,5,27.82,-1.47,267455.0
+final_p50,h,6,27.36,0.64,283450.0
+final_p50,h,7,27.8,1.2,285779.0
+final_p50,h,8,28.05,2.69,272731.0
+final_p50,h,9,30.37,4.54,262625.0
+final_p50,h,10,30.88,5.72,257601.0
+final_p50,h,11,29.15,3.0,278073.0
+final_p50,h,12,29.22,0.61,299827.0
+final_p50,h,13,28.41,-0.2,297559.0
+final_p50,h,14,29.9,2.99,288284.0
+final_p50,h,15,29.29,-6.05,287209.0
+final_p50,h,16,29.85,-4.7,284551.0
+final_p50,h,17,28.73,-3.14,285912.0
+final_p50,h,18,28.09,-3.1,309442.0
+final_p50,h,19,27.58,-3.63,310262.0
+final_p50,fold,2023-10,28.49,-2.44,2659895.0
+final_p50,fold,2025-03,28.44,2.14,2680470.0
+final_p50,Intermittency_Class,erratic,36.77,-10.65,149398.0
+final_p50,Intermittency_Class,intermittent,30.26,0.84,1350474.0
+final_p50,Intermittency_Class,lumpy,43.18,-19.61,22756.0
+final_p50,Intermittency_Class,smooth,27.41,0.04,3817737.0

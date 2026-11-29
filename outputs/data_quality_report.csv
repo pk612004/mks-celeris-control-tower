@@ -1,0 +1,34 @@
+file,issue_type,rows_affected,action
+macro_indicators,Duplicate month,2,Averaged the duplicate rows into one
+macro_indicators,Unit error (fraction instead of percent),12,Multiplied by 100
+macro_indicators,Decimal shift in ISM_Manufacturing_PMI,1,Rescaled by 10x to match neighbours
+macro_indicators,Missing value,5,Linear interpolation between neighbouring months
+inventory_stockouts,Fill_Rate_Pct does not reconcile with units,4644,Recomputed Fill_Rate_Pct from units; units are trusted
+train,Inconsistent region labels,6199,Mapped to canonical label
+train,Inconsistent channel labels,3745,Mapped to canonical label
+train,"Malformed SKU_ID (case, spaces, separators, missing zero-padding)",3741,Rebuilt as FAM-NNN
+train,"Customer name variants (typos, case, spacing, 'Inc.')",2490,Fuzzy-matched to 12 canonical customers
+train,Non-standard date format,9967,Parsed to YYYY-MM
+train,Impossible year in Date (e.g. 2062 for 2026),30,Replaced year with the Year column (Load_Timestamp agrees)
+train,Year/Month columns disagree with Date,246,Date is authoritative; Year/Month rebuilt from Date
+train,Record loaded twice (duplicate Record_ID),3682,Kept the row with the latest Load_Timestamp
+train,Blank Product_Family,1228,Filled from sku_master
+train,Blank SKU_Description,982,Filled from sku_master
+train,Business_Unit contradicts sku_master,524,sku_master is trusted
+train,Negative units and revenue (sign error),491,Took absolute value
+train,Price x100 (cents recorded as dollars),614,Replaced with list price
+train,Price x10 (decimal shift),385,Replaced with list price
+train,Europe price recorded in EUR not USD (2022-Q1),495,Replaced with USD list price
+train,Zero price on a row with units,295,Replaced with list price
+train,Other price deviation >2%,3,Replaced with list price
+train,"Units x100 (e.g. '9,600' for 96)",75,Recovered units from revenue / price
+train,Units x10,293,Recovered units from revenue / price
+train,Revenue x10 (units and price agree),810,Recomputed revenue = units x price
+train,Missing units recoverable from revenue,2545,Units = revenue / price
+train,"Missing units, no revenue",999,"Left missing (treated like a missing month, not zero)"
+train,Revenue does not reconcile with units x price,1915,Recomputed revenue
+train,Blank region,737,Inferred 736 from SKU+customer and the region missing that month; rest dropped
+train,Sales before Launch_Date,16,Flagged; master data vs transactions conflict
+inventory_stockouts,Shipped_Units differs from train Units_Sold,62,Train value kept for history; Requested_Units used as demand
+train,Stockout months (listed) - shipments below demand,5804,Demand = Requested_Units
+train,Month after a stockout includes back-orders,1050,Demand = shipped - back-ordered units from previous month

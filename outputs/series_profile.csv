@@ -1,0 +1,3068 @@
+SKU_ID,Region,ADI,CV2,Intermittency_Class,Units_last36m,Order_Cycle,Lost_Account
+BSS-001,Asia Pacific,1.097,0.514,erratic,1704.0,yearly gap,False
+BSS-001,Europe,1.094,0.08,smooth,1818.0,yearly gap,False
+BSS-001,India,1.0,0.095,smooth,2216.0,monthly,False
+BSS-001,Latin America,1.094,0.13,smooth,373.0,yearly gap,False
+BSS-001,Middle East & Africa,1.094,0.123,smooth,1111.0,yearly gap,False
+BSS-001,North America,1.0,0.055,smooth,3941.0,monthly,False
+BSS-002,Asia Pacific,1.0,0.051,smooth,3290.0,monthly,False
+BSS-002,Europe,1.091,0.068,smooth,1750.0,yearly gap,False
+BSS-002,India,1.091,0.274,smooth,2845.0,yearly gap,False
+BSS-002,Latin America,1.091,0.235,smooth,2407.0,yearly gap,False
+BSS-002,Middle East & Africa,1.0,0.201,smooth,880.0,monthly,False
+BSS-002,North America,1.091,0.062,smooth,1477.0,yearly gap,False
+BSS-003,Asia Pacific,1.0,0.075,smooth,7129.0,monthly,False
+BSS-003,Europe,1.0,0.094,smooth,6744.0,monthly,False
+BSS-003,India,1.0,0.084,smooth,3530.0,monthly,False
+BSS-003,Latin America,1.5,0.185,intermittent,2144.0,quarterly / 2-of-3,False
+BSS-003,Middle East & Africa,1.0,0.139,smooth,2304.0,monthly,False
+BSS-003,North America,1.091,0.142,smooth,3343.0,yearly gap,False
+BSS-004,Asia Pacific,1.091,0.06,smooth,2557.0,yearly gap,False
+BSS-004,Europe,1.094,0.075,smooth,5665.0,yearly gap,False
+BSS-004,India,1.094,0.08,smooth,3294.0,every 2nd month,False
+BSS-004,Latin America,1.458,0.296,intermittent,1427.0,quarterly / 2-of-3,False
+BSS-004,Middle East & Africa,1.0,0.152,smooth,1253.0,monthly,False
+BSS-004,North America,1.091,0.033,smooth,3114.0,yearly gap,False
+BSS-005,Asia Pacific,1.062,0.112,smooth,3439.0,yearly gap,False
+BSS-005,Europe,1.0,0.091,smooth,1667.0,monthly,False
+BSS-005,India,1.094,0.118,smooth,1483.0,yearly gap,False
+BSS-005,Latin America,1.094,0.104,smooth,1058.0,every 2nd month,False
+BSS-005,Middle East & Africa,1.0,0.18,smooth,810.0,monthly,False
+BSS-005,North America,1.091,0.082,smooth,3851.0,yearly gap,False
+BSS-006,Asia Pacific,3.0,0.056,intermittent,1373.0,quarterly / 2-of-3,False
+BSS-006,Europe,1.0,0.075,smooth,2250.0,monthly,False
+BSS-006,India,1.0,0.094,smooth,1459.0,monthly,False
+BSS-006,Latin America,2.0,0.093,intermittent,470.0,every 2nd month,False
+BSS-006,Middle East & Africa,1.0,0.136,smooth,487.0,monthly,False
+BSS-006,North America,1.091,0.112,smooth,2207.0,yearly gap,False
+BSS-007,Asia Pacific,1.061,0.065,smooth,4064.0,monthly,False
+BSS-007,Europe,1.091,0.051,smooth,3961.0,yearly gap,False
+BSS-007,India,1.094,0.12,smooth,2544.0,yearly gap,False
+BSS-007,Latin America,1.889,0.174,intermittent,1935.0,every 2nd month,False
+BSS-007,Middle East & Africa,1.0,0.096,smooth,2323.0,monthly,False
+BSS-007,North America,1.094,0.035,smooth,6430.0,yearly gap,False
+BSS-008,Asia Pacific,1.091,0.305,smooth,3498.0,yearly gap,False
+BSS-008,Europe,1.091,0.102,smooth,4544.0,yearly gap,False
+BSS-008,India,2.0,0.073,intermittent,4629.0,every 2nd month,False
+BSS-008,Latin America,3.0,0.058,intermittent,1958.0,quarterly / 2-of-3,False
+BSS-008,Middle East & Africa,1.0,0.139,smooth,1285.0,monthly,False
+BSS-008,North America,2.059,0.888,lumpy,7398.0,every 2nd month,False
+BSS-009,Asia Pacific,3.0,0.062,intermittent,2398.0,quarterly / 2-of-3,False
+BSS-009,Europe,1.5,0.215,intermittent,1734.0,quarterly / 2-of-3,False
+BSS-009,India,1.944,0.067,intermittent,3626.0,every 2nd month,False
+BSS-009,Latin America,1.091,0.184,smooth,947.0,yearly gap,False
+BSS-009,Middle East & Africa,1.0,0.11,smooth,996.0,monthly,False
+BSS-009,North America,1.091,0.097,smooth,2061.0,yearly gap,False
+BSS-010,Asia Pacific,1.0,0.102,smooth,1351.0,monthly,False
+BSS-010,Europe,1.094,0.077,smooth,1839.0,yearly gap,False
+BSS-010,India,1.5,0.27,intermittent,1119.0,quarterly / 2-of-3,False
+BSS-010,Latin America,1.091,0.148,smooth,272.0,yearly gap,False
+BSS-010,Middle East & Africa,1.5,0.278,intermittent,300.0,quarterly / 2-of-3,False
+BSS-010,North America,1.094,0.179,smooth,519.0,yearly gap,False
+BSS-011,Asia Pacific,1.091,0.05,smooth,2717.0,yearly gap,False
+BSS-011,Europe,1.091,0.27,smooth,3479.0,yearly gap,False
+BSS-011,India,1.091,0.134,smooth,1741.0,yearly gap,False
+BSS-011,Latin America,2.0,0.112,intermittent,1650.0,every 2nd month,False
+BSS-011,Middle East & Africa,1.0,0.158,smooth,806.0,monthly,False
+BSS-011,North America,1.091,0.076,smooth,3499.0,yearly gap,False
+BSS-012,Asia Pacific,1.0,0.066,smooth,84.0,short,False
+BSS-012,Europe,1.0,0.403,smooth,104.0,short,False
+BSS-012,Latin America,1.0,0.14,smooth,131.0,short,False
+BSS-012,North America,1.0,0.117,smooth,194.0,short,False
+BSS-013,Asia Pacific,1.0,0.137,smooth,4022.0,monthly,False
+BSS-013,Europe,1.091,0.071,smooth,2244.0,yearly gap,False
+BSS-013,India,1.5,0.175,intermittent,2151.0,quarterly / 2-of-3,False
+BSS-013,Middle East & Africa,3.0,0.075,intermittent,2096.0,quarterly / 2-of-3,False
+BSS-013,North America,1.0,0.05,smooth,1437.0,monthly,False
+BSS-014,Asia Pacific,1.0,0.142,smooth,1199.0,monthly,False
+BSS-014,Europe,1.0,0.067,smooth,2529.0,monthly,False
+BSS-014,Middle East & Africa,1.0,0.161,smooth,1453.0,monthly,False
+BSS-014,North America,1.0,0.057,smooth,2725.0,monthly,False
+BSS-015,Europe,1.091,0.105,smooth,1052.0,yearly gap,False
+BSS-015,India,1.091,0.076,smooth,3709.0,yearly gap,False
+BSS-015,Middle East & Africa,1.091,0.113,smooth,948.0,yearly gap,False
+BSS-015,North America,1.0,0.065,smooth,4861.0,monthly,False
+BSS-016,Asia Pacific,1.091,0.276,smooth,2028.0,yearly gap,False
+BSS-016,Europe,1.091,0.125,smooth,1693.0,yearly gap,False
+BSS-016,India,1.0,0.077,smooth,919.0,monthly,False
+BSS-016,Latin America,1.0,0.107,smooth,3398.0,monthly,False
+BSS-016,Middle East & Africa,1.0,0.15,smooth,1040.0,monthly,False
+BSS-016,North America,1.0,0.488,smooth,3432.0,monthly,False
+BSS-017,Asia Pacific,1.0,0.07,smooth,1810.0,monthly,False
+BSS-017,Europe,1.0,0.083,smooth,1287.0,monthly,False
+BSS-017,India,1.091,0.165,smooth,5120.0,yearly gap,False
+BSS-017,Latin America,3.0,0.093,intermittent,1124.0,quarterly / 2-of-3,False
+BSS-017,Middle East & Africa,3.0,0.104,intermittent,1847.0,quarterly / 2-of-3,False
+BSS-017,North America,1.0,0.074,smooth,2365.0,monthly,False
+BSS-018,Asia Pacific,1.05,0.197,smooth,1511.0,monthly,False
+BSS-018,Latin America,1.0,0.305,smooth,1351.0,monthly,False
+BSS-018,Middle East & Africa,1.05,0.22,smooth,752.0,monthly,False
+BSS-018,North America,1.0,0.171,smooth,892.0,monthly,False
+BSS-019,Asia Pacific,1.0,0.107,smooth,1806.0,monthly,False
+BSS-019,Europe,1.0,0.047,smooth,2395.0,monthly,False
+BSS-019,India,1.0,0.061,smooth,2476.0,monthly,False
+BSS-019,Middle East & Africa,1.0,0.214,smooth,1819.0,monthly,False
+BSS-019,North America,1.0,0.042,smooth,3044.0,monthly,False
+BSS-020,Asia Pacific,1.0,0.085,smooth,736.0,monthly,False
+BSS-020,Europe,2.833,0.055,intermittent,2317.0,irregular,False
+BSS-020,India,1.091,0.08,smooth,3451.0,yearly gap,False
+BSS-020,Latin America,1.458,0.24,intermittent,2830.0,irregular,False
+BSS-020,Middle East & Africa,1.091,0.164,smooth,862.0,yearly gap,False
+BSS-020,North America,1.091,0.095,smooth,1157.0,yearly gap,False
+BSS-021,Asia Pacific,1.0,0.066,smooth,1649.0,monthly,False
+BSS-021,India,1.0,0.074,smooth,1961.0,monthly,False
+BSS-021,Latin America,1.0,0.115,smooth,1539.0,monthly,False
+BSS-021,Middle East & Africa,1.094,0.221,smooth,1043.0,yearly gap,False
+BSS-022,Asia Pacific,1.0,0.096,smooth,1606.0,monthly,False
+BSS-022,Europe,1.0,0.113,smooth,821.0,monthly,False
+BSS-022,India,1.0,0.089,smooth,1976.0,monthly,False
+BSS-022,Middle East & Africa,1.0,0.154,smooth,504.0,monthly,False
+BSS-022,North America,1.091,0.43,smooth,1774.0,yearly gap,False
+BSS-023,Asia Pacific,1.0,0.083,smooth,3396.0,monthly,False
+BSS-023,India,1.0,0.098,smooth,1500.0,monthly,False
+BSS-023,Latin America,1.0,0.128,smooth,5480.0,monthly,False
+BSS-023,Middle East & Africa,1.0,0.116,smooth,1799.0,monthly,False
+BSS-024,Asia Pacific,1.0,0.113,smooth,2880.0,monthly,False
+BSS-024,Europe,1.0,0.089,smooth,2362.0,monthly,False
+BSS-024,Middle East & Africa,1.0,0.143,smooth,1443.0,monthly,False
+BSS-024,North America,1.091,0.092,smooth,2055.0,yearly gap,False
+BSS-025,Asia Pacific,1.0,0.086,smooth,1491.0,monthly,False
+BSS-025,Europe,1.5,0.219,intermittent,2586.0,quarterly / 2-of-3,False
+BSS-025,India,1.091,0.084,smooth,3060.0,yearly gap,False
+BSS-025,Latin America,1.0,0.101,smooth,1197.0,monthly,False
+BSS-025,Middle East & Africa,1.0,0.261,smooth,1034.0,monthly,False
+BSS-025,North America,1.0,0.055,smooth,2178.0,monthly,False
+BSS-026,Asia Pacific,1.0,0.067,smooth,2336.0,monthly,False
+BSS-026,Europe,1.458,0.15,intermittent,1410.0,quarterly / 2-of-3,False
+BSS-026,India,1.5,0.199,intermittent,1762.0,quarterly / 2-of-3,False
+BSS-026,Latin America,1.0,0.946,erratic,2236.0,monthly,False
+BSS-026,Middle East & Africa,1.062,0.16,smooth,972.0,monthly,False
+BSS-026,North America,1.0,0.083,smooth,2866.0,monthly,False
+BSS-027,Europe,3.0,0.032,intermittent,2617.0,quarterly / 2-of-3,False
+BSS-027,India,1.091,0.414,smooth,2773.0,yearly gap,False
+BSS-027,Latin America,1.0,0.099,smooth,3420.0,monthly,False
+BSS-027,North America,1.0,0.066,smooth,2710.0,monthly,False
+BSS-028,Asia Pacific,1.091,0.083,smooth,1838.0,yearly gap,False
+BSS-028,Europe,2.833,0.041,intermittent,3262.0,quarterly / 2-of-3,False
+BSS-028,India,1.5,0.265,intermittent,2840.0,quarterly / 2-of-3,False
+BSS-028,Latin America,1.458,0.164,intermittent,1435.0,quarterly / 2-of-3,False
+BSS-028,Middle East & Africa,1.0,0.311,smooth,1111.0,monthly,False
+BSS-028,North America,1.0,0.074,smooth,1729.0,monthly,False
+BSS-029,India,1.061,0.232,smooth,2586.0,monthly,False
+BSS-029,Latin America,2.0,0.115,intermittent,3918.0,every 2nd month,False
+BSS-029,Middle East & Africa,1.0,0.136,smooth,1219.0,monthly,False
+BSS-029,North America,1.0,0.137,smooth,3979.0,monthly,False
+BSS-030,Asia Pacific,1.091,0.05,smooth,2516.0,yearly gap,False
+BSS-030,Europe,1.0,0.073,smooth,1996.0,monthly,False
+BSS-030,Middle East & Africa,1.091,0.126,smooth,670.0,yearly gap,False
+BSS-030,North America,1.0,0.05,smooth,2284.0,monthly,False
+BSS-031,Asia Pacific,1.091,0.107,smooth,1383.0,yearly gap,False
+BSS-031,Europe,1.0,0.106,smooth,2566.0,monthly,False
+BSS-031,India,1.0,0.102,smooth,2543.0,monthly,False
+BSS-031,Latin America,1.091,0.08,smooth,4503.0,yearly gap,False
+BSS-031,Middle East & Africa,1.0,0.2,smooth,823.0,monthly,False
+BSS-031,North America,1.0,0.082,smooth,6530.0,monthly,False
+BSS-032,Asia Pacific,1.061,0.109,smooth,1985.0,monthly,False
+BSS-032,Europe,1.5,0.203,intermittent,2892.0,quarterly / 2-of-3,False
+BSS-032,India,1.091,0.11,smooth,3023.0,yearly gap,False
+BSS-032,Latin America,2.0,0.07,intermittent,2675.0,every 2nd month,False
+BSS-032,Middle East & Africa,1.0,0.199,smooth,605.0,monthly,False
+BSS-032,North America,1.0,0.079,smooth,1391.0,monthly,False
+BSS-033,Asia Pacific,1.0,0.078,smooth,2318.0,monthly,False
+BSS-033,Europe,1.0,0.089,smooth,4142.0,monthly,False
+BSS-033,Latin America,1.0,0.161,smooth,2650.0,monthly,False
+BSS-033,Middle East & Africa,1.0,0.148,smooth,1618.0,monthly,False
+BSS-033,North America,1.0,0.05,smooth,3823.0,monthly,False
+BSS-034,Europe,1.0,0.114,smooth,1651.0,monthly,False
+BSS-034,Latin America,1.0,0.087,smooth,3285.0,monthly,False
+BSS-034,Middle East & Africa,1.5,0.302,intermittent,1150.0,quarterly / 2-of-3,False
+BSS-034,North America,1.522,0.068,intermittent,1716.0,irregular,True
+BSS-035,Asia Pacific,2.0,0.058,intermittent,2486.0,every 2nd month,False
+BSS-035,Europe,1.0,0.152,smooth,2484.0,monthly,False
+BSS-035,India,1.0,0.161,smooth,2211.0,monthly,False
+BSS-035,Latin America,1.0,0.11,smooth,2839.0,monthly,False
+BSS-035,North America,1.0,0.111,smooth,790.0,monthly,False
+BSS-036,Asia Pacific,1.0,0.074,smooth,2915.0,monthly,False
+BSS-036,Europe,1.0,0.11,smooth,1877.0,monthly,False
+BSS-036,India,2.833,0.112,intermittent,2087.0,quarterly / 2-of-3,False
+BSS-036,Latin America,1.091,0.122,smooth,1736.0,yearly gap,False
+BSS-036,Middle East & Africa,3.0,0.143,intermittent,779.0,quarterly / 2-of-3,False
+BSS-036,North America,1.0,0.084,smooth,3128.0,monthly,False
+BSS-037,Europe,1.0,0.158,smooth,912.0,monthly,False
+BSS-037,India,1.05,0.24,smooth,691.0,monthly,False
+BSS-037,Middle East & Africa,1.0,1.072,erratic,401.0,monthly,False
+BSS-037,North America,1.0,0.146,smooth,638.0,monthly,False
+BSS-038,Asia Pacific,1.0,0.093,smooth,1488.0,monthly,False
+BSS-038,Europe,1.0,0.083,smooth,2291.0,monthly,False
+BSS-038,Latin America,1.0,0.129,smooth,2244.0,monthly,False
+BSS-038,Middle East & Africa,1.0,0.21,smooth,1067.0,monthly,False
+BSS-038,North America,1.0,0.058,smooth,1835.0,monthly,False
+BSS-039,Europe,1.0,0.065,smooth,1181.0,monthly,False
+BSS-039,India,1.091,0.327,smooth,1699.0,yearly gap,False
+BSS-039,Latin America,1.091,0.118,smooth,1976.0,yearly gap,False
+BSS-039,Middle East & Africa,1.0,0.178,smooth,1214.0,monthly,False
+BSS-039,North America,1.0,0.058,smooth,1573.0,monthly,False
+BSS-040,Asia Pacific,1.091,0.094,smooth,3199.0,yearly gap,False
+BSS-040,Europe,1.0,0.735,erratic,2357.0,monthly,False
+BSS-040,India,1.0,0.056,smooth,2073.0,monthly,False
+BSS-040,Latin America,1.0,0.143,smooth,2447.0,monthly,False
+BSS-040,Middle East & Africa,1.094,0.151,smooth,920.0,yearly gap,False
+BSS-040,North America,1.0,0.05,smooth,1602.0,monthly,False
+BSS-041,Asia Pacific,1.0,0.11,smooth,1788.0,monthly,False
+BSS-041,India,1.0,0.11,smooth,3212.0,monthly,False
+BSS-041,Latin America,1.091,0.143,smooth,2001.0,yearly gap,False
+BSS-041,Middle East & Africa,1.0,0.143,smooth,1049.0,monthly,False
+BSS-042,Asia Pacific,3.0,0.059,intermittent,1723.0,quarterly / 2-of-3,False
+BSS-042,India,1.0,0.052,smooth,1743.0,monthly,False
+BSS-042,Latin America,1.091,0.091,smooth,1164.0,yearly gap,False
+BSS-042,Middle East & Africa,1.5,0.28,intermittent,413.0,quarterly / 2-of-3,False
+BSS-043,Asia Pacific,1.0,0.038,smooth,2706.0,monthly,False
+BSS-043,Europe,1.0,0.064,smooth,3203.0,monthly,False
+BSS-043,Middle East & Africa,1.0,0.179,smooth,641.0,monthly,False
+BSS-043,North America,1.097,0.099,smooth,2648.0,yearly gap,False
+BSS-044,Asia Pacific,3.0,0.024,intermittent,1593.0,quarterly / 2-of-3,False
+BSS-044,Europe,1.091,0.103,smooth,2101.0,yearly gap,False
+BSS-044,Latin America,2.917,0.057,intermittent,1362.0,quarterly / 2-of-3,False
+BSS-044,North America,2.917,0.025,intermittent,1333.0,quarterly / 2-of-3,False
+BSS-045,Asia Pacific,2.0,0.058,intermittent,3741.0,every 2nd month,False
+BSS-045,Europe,1.091,0.119,smooth,1658.0,yearly gap,False
+BSS-045,India,1.5,0.241,intermittent,1379.0,quarterly / 2-of-3,False
+BSS-045,Latin America,1.091,0.094,smooth,3858.0,yearly gap,False
+BSS-045,North America,1.0,0.084,smooth,1582.0,monthly,False
+BSS-046,Asia Pacific,1.091,0.361,smooth,2060.0,yearly gap,False
+BSS-046,Europe,1.0,0.176,smooth,4238.0,monthly,False
+BSS-046,Middle East & Africa,1.091,0.128,smooth,915.0,yearly gap,False
+BSS-046,North America,2.0,0.043,intermittent,1727.0,every 2nd month,False
+BSS-047,Asia Pacific,1.0,0.069,smooth,1657.0,monthly,False
+BSS-047,India,1.0,0.104,smooth,2986.0,monthly,False
+BSS-047,Latin America,3.0,0.106,intermittent,3854.0,quarterly / 2-of-3,False
+BSS-047,Middle East & Africa,1.091,0.173,smooth,1168.0,yearly gap,False
+BSS-047,North America,1.0,0.07,smooth,1384.0,monthly,False
+BSS-048,Asia Pacific,1.0,0.052,smooth,1632.0,monthly,False
+BSS-048,Europe,1.0,0.109,smooth,1648.0,monthly,False
+BSS-048,India,3.0,0.055,intermittent,2739.0,quarterly / 2-of-3,False
+BSS-048,Latin America,1.0,0.068,smooth,1572.0,monthly,False
+BSS-048,Middle East & Africa,2.833,0.078,intermittent,865.0,irregular,False
+BSS-048,North America,3.0,0.065,intermittent,3283.0,quarterly / 2-of-3,False
+BSS-049,India,1.091,0.124,smooth,2474.0,yearly gap,False
+BSS-049,Latin America,1.091,0.18,smooth,1974.0,yearly gap,False
+BSS-049,Middle East & Africa,1.091,0.317,smooth,1358.0,yearly gap,False
+BSS-049,North America,1.522,0.214,intermittent,1685.0,irregular,False
+BSS-050,Asia Pacific,1.0,0.058,smooth,2620.0,monthly,False
+BSS-050,India,1.458,0.176,intermittent,1835.0,quarterly / 2-of-3,False
+BSS-050,Middle East & Africa,1.0,0.219,smooth,1552.0,monthly,False
+BSS-050,North America,1.0,0.077,smooth,2065.0,monthly,False
+BSS-051,Asia Pacific,1.091,0.135,smooth,1146.0,yearly gap,False
+BSS-051,Europe,1.0,0.089,smooth,2366.0,monthly,False
+BSS-051,India,3.0,0.081,intermittent,1580.0,quarterly / 2-of-3,False
+BSS-051,Latin America,1.091,0.124,smooth,5566.0,yearly gap,False
+BSS-051,North America,1.0,0.054,smooth,2544.0,monthly,False
+BSS-052,Asia Pacific,1.091,0.168,smooth,640.0,yearly gap,False
+BSS-052,Latin America,1.094,0.099,smooth,1299.0,yearly gap,False
+BSS-052,Middle East & Africa,1.0,0.167,smooth,1195.0,monthly,False
+BSS-052,North America,1.091,0.107,smooth,1604.0,yearly gap,False
+BSS-053,Asia Pacific,1.091,0.048,smooth,1663.0,yearly gap,False
+BSS-053,Europe,1.0,0.085,smooth,2653.0,monthly,False
+BSS-053,Latin America,1.0,0.14,smooth,2932.0,monthly,False
+BSS-053,Middle East & Africa,1.091,0.205,smooth,706.0,yearly gap,False
+BSS-053,North America,1.0,0.08,smooth,2226.0,monthly,False
+BSS-054,India,1.0,0.062,smooth,2213.0,monthly,False
+BSS-054,Latin America,1.0,0.13,smooth,1301.0,monthly,False
+BSS-054,Middle East & Africa,2.0,0.147,intermittent,498.0,every 2nd month,False
+BSS-054,North America,1.0,0.063,smooth,3142.0,monthly,False
+BSS-055,Asia Pacific,1.091,0.112,smooth,1593.0,yearly gap,False
+BSS-055,Europe,1.091,0.024,smooth,1949.0,yearly gap,False
+BSS-055,India,1.5,0.173,intermittent,2644.0,quarterly / 2-of-3,False
+BSS-055,Latin America,1.0,0.774,erratic,2654.0,monthly,False
+BSS-055,Middle East & Africa,1.0,0.139,smooth,1033.0,monthly,False
+BSS-055,North America,1.458,0.182,intermittent,3906.0,irregular,False
+BSS-056,Asia Pacific,1.0,0.547,erratic,2768.0,monthly,False
+BSS-056,Europe,2.917,0.064,intermittent,1351.0,quarterly / 2-of-3,False
+BSS-056,India,1.0,0.113,smooth,1561.0,monthly,False
+BSS-056,Latin America,1.0,0.073,smooth,2372.0,monthly,False
+BSS-056,Middle East & Africa,2.0,0.075,intermittent,2726.0,every 2nd month,False
+BSS-056,North America,1.0,0.586,erratic,2609.0,monthly,False
+BSS-057,Europe,2.0,0.066,intermittent,1301.0,every 2nd month,False
+BSS-057,India,1.091,0.101,smooth,2490.0,yearly gap,False
+BSS-057,Latin America,3.182,0.073,intermittent,2748.0,irregular,False
+BSS-057,Middle East & Africa,1.0,0.08,smooth,2141.0,monthly,False
+BSS-057,North America,1.0,0.092,smooth,1626.0,monthly,False
+BSS-058,Asia Pacific,1.0,0.104,smooth,3283.0,monthly,False
+BSS-058,Europe,1.0,0.121,smooth,1873.0,monthly,False
+BSS-058,India,1.0,0.084,smooth,4827.0,monthly,False
+BSS-058,Latin America,1.0,0.093,smooth,1710.0,monthly,False
+BSS-058,Middle East & Africa,1.0,0.11,smooth,693.0,monthly,False
+BSS-058,North America,1.0,0.056,smooth,1641.0,monthly,False
+BSS-059,Asia Pacific,2.0,0.093,intermittent,2790.0,every 2nd month,False
+BSS-059,Europe,1.0,0.113,smooth,1878.0,monthly,False
+BSS-059,India,2.0,0.07,intermittent,3289.0,every 2nd month,False
+BSS-059,Latin America,1.0,0.092,smooth,2758.0,monthly,False
+BSS-059,Middle East & Africa,1.094,0.138,smooth,1360.0,yearly gap,False
+BSS-059,North America,1.091,0.08,smooth,2634.0,yearly gap,False
+BSS-060,Asia Pacific,1.0,0.071,smooth,1612.0,monthly,False
+BSS-060,Europe,1.0,0.116,smooth,1883.0,monthly,False
+BSS-060,India,1.944,0.121,intermittent,3525.0,irregular,False
+BSS-060,Latin America,1.944,0.097,intermittent,986.0,every 2nd month,False
+BSS-060,Middle East & Africa,3.0,0.084,intermittent,583.0,quarterly / 2-of-3,False
+BSS-060,North America,1.0,0.075,smooth,2428.0,monthly,False
+BSS-061,Asia Pacific,1.091,0.14,smooth,5951.0,yearly gap,False
+BSS-061,India,1.0,0.14,smooth,1236.0,monthly,False
+BSS-061,Latin America,2.833,0.149,intermittent,3825.0,quarterly / 2-of-3,False
+BSS-061,Middle East & Africa,1.0,0.178,smooth,1255.0,monthly,False
+BSS-061,North America,1.0,0.079,smooth,1402.0,monthly,False
+BSS-062,Europe,3.0,0.084,intermittent,2365.0,quarterly / 2-of-3,False
+BSS-062,India,1.0,0.088,smooth,4868.0,monthly,False
+BSS-062,Latin America,2.0,0.21,intermittent,1820.0,every 2nd month,False
+BSS-062,Middle East & Africa,1.0,0.174,smooth,2294.0,monthly,False
+BSS-062,North America,1.0,0.049,smooth,2551.0,monthly,False
+BSS-063,Asia Pacific,1.0,0.279,smooth,2297.0,monthly,False
+BSS-063,Europe,1.0,0.076,smooth,5059.0,monthly,False
+BSS-063,Latin America,1.0,0.137,smooth,1780.0,monthly,False
+BSS-063,Middle East & Africa,1.0,0.681,erratic,896.0,monthly,False
+BSS-064,Europe,1.0,0.075,smooth,1859.0,monthly,False
+BSS-064,India,1.0,0.076,smooth,1137.0,monthly,False
+BSS-064,Middle East & Africa,1.0,0.126,smooth,792.0,monthly,False
+BSS-064,North America,1.091,0.099,smooth,1609.0,yearly gap,False
+BSS-065,Asia Pacific,1.0,0.1,smooth,3891.0,monthly,False
+BSS-065,Europe,1.0,0.09,smooth,1390.0,monthly,False
+BSS-065,India,1.0,0.059,smooth,2587.0,monthly,False
+BSS-065,Latin America,3.0,0.094,intermittent,2674.0,quarterly / 2-of-3,False
+BSS-065,Middle East & Africa,3.0,0.185,intermittent,1511.0,quarterly / 2-of-3,False
+BSS-066,Europe,1.0,0.404,smooth,3219.0,monthly,False
+BSS-066,India,1.0,0.133,smooth,3461.0,monthly,False
+BSS-066,Latin America,1.0,0.408,smooth,2676.0,monthly,False
+BSS-066,North America,1.091,0.051,smooth,3059.0,yearly gap,False
+BSS-067,Asia Pacific,1.061,0.108,smooth,2784.0,monthly,False
+BSS-067,India,3.0,0.083,intermittent,2509.0,quarterly / 2-of-3,False
+BSS-067,Latin America,1.0,0.119,smooth,2220.0,monthly,False
+BSS-067,Middle East & Africa,2.917,0.358,intermittent,839.0,quarterly / 2-of-3,False
+BSS-068,Asia Pacific,1.094,0.086,smooth,2996.0,yearly gap,False
+BSS-068,India,1.0,0.176,smooth,1282.0,monthly,False
+BSS-068,Latin America,1.061,0.178,smooth,2251.0,yearly gap,False
+BSS-068,Middle East & Africa,1.091,0.15,smooth,1260.0,yearly gap,False
+BSS-068,North America,1.091,0.129,smooth,1250.0,yearly gap,False
+BSS-069,Asia Pacific,1.0,0.077,smooth,2255.0,monthly,False
+BSS-069,Europe,2.833,0.064,intermittent,3778.0,irregular,False
+BSS-069,India,1.0,0.094,smooth,5145.0,monthly,False
+BSS-069,Latin America,1.0,0.151,smooth,3030.0,monthly,False
+BSS-069,Middle East & Africa,1.0,0.129,smooth,1337.0,monthly,False
+BSS-070,Europe,1.0,0.081,smooth,2560.0,monthly,False
+BSS-070,Latin America,1.0,0.092,smooth,2414.0,monthly,False
+BSS-070,Middle East & Africa,1.0,0.201,smooth,762.0,monthly,False
+BSS-070,North America,1.0,0.232,smooth,2821.0,monthly,False
+BSS-071,Europe,1.0,0.161,smooth,2147.0,monthly,False
+BSS-071,India,1.895,0.147,intermittent,1677.0,every 2nd month,False
+BSS-071,Latin America,1.0,0.154,smooth,2700.0,monthly,False
+BSS-071,Middle East & Africa,1.0,0.207,smooth,1572.0,monthly,False
+BSS-071,North America,1.5,0.234,intermittent,1761.0,quarterly / 2-of-3,False
+BSS-072,Asia Pacific,1.091,0.137,smooth,2121.0,yearly gap,False
+BSS-072,Europe,1.0,0.075,smooth,1893.0,monthly,False
+BSS-072,India,1.0,0.117,smooth,771.0,monthly,False
+BSS-072,Latin America,1.091,0.142,smooth,2004.0,yearly gap,False
+BSS-072,Middle East & Africa,1.5,0.634,lumpy,1150.0,quarterly / 2-of-3,False
+BSS-072,North America,1.0,0.048,smooth,2420.0,monthly,False
+BSS-073,Asia Pacific,1.091,0.059,smooth,2985.0,yearly gap,False
+BSS-073,Latin America,2.0,0.074,intermittent,1752.0,every 2nd month,False
+BSS-073,Middle East & Africa,1.0,0.146,smooth,1373.0,monthly,False
+BSS-073,North America,1.944,0.059,intermittent,2960.0,every 2nd month,False
+BSS-074,Asia Pacific,2.0,0.055,intermittent,1828.0,every 2nd month,False
+BSS-074,Europe,1.0,0.668,erratic,2228.0,monthly,False
+BSS-074,India,1.5,0.201,intermittent,2336.0,quarterly / 2-of-3,False
+BSS-074,Latin America,1.091,0.135,smooth,1136.0,yearly gap,False
+BSS-074,Middle East & Africa,1.458,0.31,intermittent,1435.0,quarterly / 2-of-3,False
+BSS-074,North America,1.522,0.147,intermittent,3458.0,quarterly / 2-of-3,False
+BSS-075,Asia Pacific,1.0,0.106,smooth,3417.0,monthly,False
+BSS-075,Europe,1.0,0.05,smooth,2807.0,monthly,False
+BSS-075,India,2.0,0.071,intermittent,3300.0,every 2nd month,False
+BSS-075,Middle East & Africa,1.0,0.191,smooth,1382.0,monthly,False
+BSS-075,North America,1.0,0.061,smooth,1715.0,monthly,False
+BSS-076,Asia Pacific,1.0,0.113,smooth,2348.0,monthly,False
+BSS-076,Europe,2.0,0.104,intermittent,1629.0,every 2nd month,False
+BSS-076,India,1.0,0.101,smooth,1605.0,monthly,False
+BSS-076,Latin America,1.0,0.08,smooth,1567.0,monthly,False
+BSS-076,Middle East & Africa,1.944,0.11,intermittent,1213.0,irregular,False
+BSS-076,North America,1.0,0.095,smooth,1181.0,monthly,False
+BSS-077,Asia Pacific,3.0,0.066,intermittent,666.0,quarterly / 2-of-3,False
+BSS-077,Europe,1.5,0.136,intermittent,1848.0,quarterly / 2-of-3,False
+BSS-077,India,1.091,0.101,smooth,1459.0,yearly gap,False
+BSS-077,Latin America,1.0,0.109,smooth,2774.0,monthly,False
+BSS-077,Middle East & Africa,1.091,0.143,smooth,1240.0,yearly gap,False
+BSS-077,North America,1.091,0.153,smooth,1251.0,yearly gap,False
+BSS-078,Asia Pacific,2.0,0.087,intermittent,1656.0,every 2nd month,False
+BSS-078,Europe,1.0,0.136,smooth,1179.0,monthly,False
+BSS-078,India,1.091,0.128,smooth,1684.0,yearly gap,False
+BSS-078,Latin America,1.094,0.113,smooth,1054.0,yearly gap,False
+BSS-078,Middle East & Africa,1.0,0.121,smooth,1487.0,monthly,False
+BSS-079,Asia Pacific,1.0,0.088,smooth,1842.0,monthly,False
+BSS-079,Europe,1.091,0.109,smooth,2231.0,yearly gap,False
+BSS-079,India,1.5,0.174,intermittent,1276.0,quarterly / 2-of-3,False
+BSS-079,Latin America,2.0,0.047,intermittent,1969.0,every 2nd month,False
+BSS-079,Middle East & Africa,1.0,0.215,smooth,730.0,monthly,False
+BSS-079,North America,2.917,0.101,intermittent,2625.0,quarterly / 2-of-3,False
+BSS-080,Asia Pacific,1.944,0.056,intermittent,1918.0,irregular,False
+BSS-080,Europe,1.0,0.053,smooth,2445.0,monthly,False
+BSS-080,Latin America,1.091,0.099,smooth,3024.0,yearly gap,False
+BSS-080,Middle East & Africa,1.0,0.086,smooth,1099.0,monthly,False
+BSS-080,North America,1.0,0.065,smooth,2374.0,monthly,False
+BSS-081,Asia Pacific,1.0,0.083,smooth,1952.0,monthly,False
+BSS-081,Europe,2.917,0.038,intermittent,1050.0,quarterly / 2-of-3,False
+BSS-081,India,3.0,0.091,intermittent,3732.0,quarterly / 2-of-3,False
+BSS-081,Latin America,1.0,0.109,smooth,1490.0,monthly,False
+BSS-081,Middle East & Africa,1.0,0.125,smooth,952.0,monthly,False
+BSS-081,North America,1.0,0.167,smooth,1454.0,monthly,False
+BSS-082,Asia Pacific,3.0,0.041,intermittent,2923.0,quarterly / 2-of-3,False
+BSS-082,Europe,1.0,0.073,smooth,3202.0,monthly,False
+BSS-082,India,1.385,0.073,intermittent,2270.0,irregular,True
+BSS-082,Latin America,1.0,0.134,smooth,2684.0,monthly,False
+BSS-082,Middle East & Africa,3.091,0.096,intermittent,1315.0,irregular,False
+BSS-082,North America,1.091,0.072,smooth,2855.0,yearly gap,False
+BSS-083,Asia Pacific,1.0,0.064,smooth,5317.0,monthly,False
+BSS-083,Europe,1.0,0.061,smooth,4925.0,monthly,False
+BSS-083,India,1.0,0.099,smooth,3042.0,monthly,False
+BSS-083,Middle East & Africa,1.0,0.106,smooth,1276.0,monthly,False
+BSS-083,North America,1.0,0.082,smooth,4045.0,monthly,False
+BSS-084,Asia Pacific,2.75,0.037,intermittent,6574.0,irregular,False
+BSS-084,Europe,1.0,0.107,smooth,2152.0,monthly,False
+BSS-084,India,1.5,0.145,intermittent,2788.0,quarterly / 2-of-3,False
+BSS-084,Latin America,1.061,0.136,smooth,2029.0,monthly,False
+BSS-084,Middle East & Africa,1.0,0.207,smooth,774.0,monthly,False
+BSS-084,North America,1.091,0.087,smooth,2245.0,yearly gap,False
+CSS-001,Asia Pacific,1.091,0.143,smooth,2886.0,yearly gap,False
+CSS-001,Europe,1.061,0.061,smooth,6265.0,monthly,False
+CSS-001,India,1.091,0.123,smooth,3535.0,yearly gap,False
+CSS-001,Latin America,1.091,0.147,smooth,2000.0,yearly gap,False
+CSS-001,Middle East & Africa,1.0,0.421,smooth,2025.0,monthly,False
+CSS-001,North America,1.091,0.193,smooth,4321.0,yearly gap,False
+CSS-002,Asia Pacific,1.091,0.07,smooth,2317.0,yearly gap,False
+CSS-002,Europe,1.944,0.066,intermittent,1507.0,irregular,False
+CSS-002,India,1.0,0.107,smooth,1230.0,monthly,False
+CSS-002,Latin America,1.091,0.187,smooth,767.0,yearly gap,False
+CSS-002,Middle East & Africa,1.0,0.108,smooth,702.0,monthly,False
+CSS-002,North America,1.0,0.057,smooth,3710.0,monthly,False
+CSS-003,Asia Pacific,1.944,0.076,intermittent,804.0,irregular,False
+CSS-003,Europe,2.0,0.066,intermittent,2025.0,every 2nd month,False
+CSS-003,India,3.0,0.051,intermittent,1780.0,quarterly / 2-of-3,False
+CSS-003,Latin America,1.944,0.121,intermittent,1892.0,every 2nd month,False
+CSS-003,Middle East & Africa,1.0,0.116,smooth,1056.0,monthly,False
+CSS-003,North America,1.091,0.076,smooth,1556.0,yearly gap,False
+CSS-004,Asia Pacific,1.944,0.127,intermittent,2034.0,every 2nd month,False
+CSS-004,Europe,1.091,0.09,smooth,1405.0,yearly gap,False
+CSS-004,India,2.0,0.087,intermittent,1409.0,every 2nd month,False
+CSS-004,Latin America,2.0,0.086,intermittent,317.0,every 2nd month,False
+CSS-004,Middle East & Africa,1.0,0.116,smooth,626.0,monthly,False
+CSS-004,North America,1.0,0.087,smooth,1196.0,monthly,False
+CSS-005,Asia Pacific,1.0,0.087,smooth,2195.0,monthly,False
+CSS-005,Europe,2.0,0.072,intermittent,1805.0,every 2nd month,False
+CSS-005,India,1.091,0.123,smooth,716.0,yearly gap,False
+CSS-005,Latin America,1.091,0.196,smooth,731.0,yearly gap,False
+CSS-005,Middle East & Africa,1.0,0.207,smooth,770.0,monthly,False
+CSS-005,North America,1.091,0.072,smooth,1117.0,yearly gap,False
+CSS-006,Asia Pacific,1.091,0.08,smooth,8031.0,yearly gap,False
+CSS-006,Europe,1.0,0.071,smooth,6739.0,monthly,False
+CSS-006,India,1.0,0.248,smooth,4602.0,monthly,False
+CSS-006,Latin America,1.091,0.127,smooth,4304.0,yearly gap,False
+CSS-006,Middle East & Africa,1.091,0.143,smooth,3502.0,yearly gap,False
+CSS-006,North America,1.091,0.059,smooth,11218.0,yearly gap,False
+CSS-007,Asia Pacific,1.091,0.067,smooth,1844.0,yearly gap,False
+CSS-007,Europe,1.5,0.175,intermittent,5798.0,quarterly / 2-of-3,False
+CSS-007,India,1.091,0.902,erratic,3005.0,yearly gap,False
+CSS-007,Latin America,2.917,0.051,intermittent,963.0,quarterly / 2-of-3,False
+CSS-007,Middle East & Africa,1.061,0.149,smooth,2166.0,monthly,False
+CSS-007,North America,1.0,0.061,smooth,3903.0,monthly,False
+CSS-008,Asia Pacific,1.0,0.092,smooth,2151.0,monthly,False
+CSS-008,Europe,1.091,0.11,smooth,1554.0,yearly gap,False
+CSS-008,India,1.0,0.144,smooth,996.0,monthly,False
+CSS-008,Latin America,3.0,0.097,intermittent,1688.0,quarterly / 2-of-3,False
+CSS-008,Middle East & Africa,1.091,0.155,smooth,606.0,yearly gap,False
+CSS-008,North America,1.091,0.104,smooth,942.0,yearly gap,False
+CSS-009,Asia Pacific,1.5,0.219,intermittent,1137.0,quarterly / 2-of-3,False
+CSS-009,Europe,1.944,0.021,intermittent,1004.0,every 2nd month,False
+CSS-009,India,1.0,0.106,smooth,1218.0,monthly,False
+CSS-009,Latin America,1.895,0.222,intermittent,414.0,every 2nd month,False
+CSS-009,Middle East & Africa,1.0,0.107,smooth,767.0,monthly,False
+CSS-009,North America,1.0,0.101,smooth,993.0,monthly,False
+CSS-010,Asia Pacific,1.0,0.18,smooth,684.0,monthly,False
+CSS-010,Europe,1.118,0.198,smooth,328.0,yearly gap,False
+CSS-010,India,3.167,0.443,intermittent,583.0,quarterly / 2-of-3,False
+CSS-010,Latin America,1.462,0.197,intermittent,462.0,quarterly / 2-of-3,False
+CSS-010,Middle East & Africa,1.0,0.278,smooth,1097.0,monthly,False
+CSS-010,North America,1.0,0.152,smooth,495.0,monthly,False
+CSS-011,Europe,3.0,0.096,intermittent,3671.0,quarterly / 2-of-3,False
+CSS-011,India,2.917,0.064,intermittent,1399.0,quarterly / 2-of-3,False
+CSS-011,Latin America,1.0,0.105,smooth,1587.0,monthly,False
+CSS-011,Middle East & Africa,1.895,0.244,intermittent,763.0,every 2nd month,False
+CSS-011,North America,2.0,0.089,intermittent,1512.0,every 2nd month,False
+CSS-012,Asia Pacific,3.0,0.065,intermittent,1298.0,quarterly / 2-of-3,False
+CSS-012,Europe,1.0,0.065,smooth,2606.0,monthly,False
+CSS-012,India,1.0,0.09,smooth,1424.0,monthly,False
+CSS-012,Latin America,1.0,0.117,smooth,1012.0,monthly,False
+CSS-012,Middle East & Africa,1.0,0.183,smooth,828.0,monthly,False
+CSS-012,North America,1.0,0.113,smooth,1163.0,monthly,False
+CSS-013,Europe,1.061,0.102,smooth,2981.0,monthly,False
+CSS-013,India,1.0,0.166,smooth,1710.0,monthly,False
+CSS-013,Latin America,1.0,0.157,smooth,2274.0,monthly,False
+CSS-013,Middle East & Africa,2.917,0.062,intermittent,1154.0,irregular,False
+CSS-013,North America,1.0,0.072,smooth,3951.0,monthly,False
+CSS-014,Europe,1.0,0.358,smooth,1801.0,monthly,False
+CSS-014,India,2.0,0.079,intermittent,2549.0,every 2nd month,False
+CSS-014,Latin America,1.091,0.044,smooth,1540.0,yearly gap,False
+CSS-014,North America,1.0,0.087,smooth,1711.0,monthly,False
+CSS-015,Asia Pacific,3.0,0.022,intermittent,1536.0,quarterly / 2-of-3,False
+CSS-015,Europe,1.0,0.095,smooth,1319.0,monthly,False
+CSS-015,India,1.0,0.713,erratic,2033.0,monthly,False
+CSS-015,Latin America,1.0,0.13,smooth,1594.0,monthly,False
+CSS-015,Middle East & Africa,1.0,0.129,smooth,972.0,monthly,False
+CSS-015,North America,2.917,0.084,intermittent,3224.0,irregular,False
+CSS-016,Asia Pacific,1.0,0.079,smooth,768.0,monthly,False
+CSS-016,Europe,1.5,0.185,intermittent,1266.0,quarterly / 2-of-3,False
+CSS-016,India,1.0,0.084,smooth,1712.0,monthly,False
+CSS-016,Middle East & Africa,1.889,0.133,intermittent,848.0,irregular,False
+CSS-016,North America,1.0,0.096,smooth,2213.0,monthly,False
+CSS-017,Asia Pacific,1.458,0.187,intermittent,1511.0,quarterly / 2-of-3,False
+CSS-017,Europe,1.458,0.165,intermittent,2458.0,quarterly / 2-of-3,False
+CSS-017,India,1.0,0.124,smooth,3254.0,monthly,False
+CSS-017,Latin America,1.091,0.138,smooth,1360.0,yearly gap,False
+CSS-017,Middle East & Africa,1.522,0.27,intermittent,873.0,quarterly / 2-of-3,False
+CSS-017,North America,1.0,0.06,smooth,1639.0,monthly,False
+CSS-018,Asia Pacific,1.0,0.13,smooth,2146.0,monthly,False
+CSS-018,India,1.0,0.093,smooth,1297.0,monthly,False
+CSS-018,Latin America,1.5,0.245,intermittent,851.0,quarterly / 2-of-3,False
+CSS-018,Middle East & Africa,1.0,1.08,erratic,881.0,monthly,False
+CSS-019,Asia Pacific,1.5,0.182,intermittent,973.0,quarterly / 2-of-3,False
+CSS-019,India,1.0,0.093,smooth,1890.0,monthly,False
+CSS-019,Latin America,1.0,0.127,smooth,1596.0,monthly,False
+CSS-019,Middle East & Africa,1.0,0.124,smooth,824.0,monthly,False
+CSS-019,North America,1.091,0.078,smooth,1248.0,yearly gap,False
+CSS-020,Asia Pacific,1.0,0.053,smooth,4003.0,monthly,False
+CSS-020,Europe,1.458,0.169,intermittent,1836.0,quarterly / 2-of-3,False
+CSS-020,Latin America,1.0,0.323,smooth,882.0,monthly,False
+CSS-020,Middle East & Africa,1.0,0.179,smooth,310.0,monthly,False
+CSS-020,North America,2.0,0.056,intermittent,1455.0,every 2nd month,False
+CSS-021,India,1.091,0.072,smooth,2775.0,yearly gap,False
+CSS-021,Latin America,1.0,0.25,smooth,3298.0,monthly,False
+CSS-021,Middle East & Africa,1.0,0.105,smooth,701.0,monthly,False
+CSS-021,North America,1.0,0.057,smooth,1278.0,monthly,False
+CSS-022,Asia Pacific,1.5,0.196,intermittent,1159.0,quarterly / 2-of-3,False
+CSS-022,Europe,1.091,0.088,smooth,1009.0,yearly gap,False
+CSS-022,India,1.0,0.164,smooth,2188.0,monthly,False
+CSS-022,Latin America,1.0,0.164,smooth,1234.0,monthly,False
+CSS-022,Middle East & Africa,2.0,0.224,intermittent,581.0,every 2nd month,False
+CSS-023,Asia Pacific,1.0,0.093,smooth,1709.0,monthly,False
+CSS-023,Europe,1.091,0.082,smooth,829.0,yearly gap,False
+CSS-023,India,1.522,0.181,intermittent,1985.0,quarterly / 2-of-3,False
+CSS-023,Latin America,1.0,0.054,smooth,2402.0,monthly,False
+CSS-023,North America,1.0,1.064,erratic,1989.0,monthly,False
+CSS-024,Asia Pacific,1.0,0.136,smooth,1029.0,monthly,False
+CSS-024,India,1.0,0.246,smooth,302.0,monthly,False
+CSS-024,Latin America,1.0,0.124,smooth,1033.0,monthly,False
+CSS-024,North America,1.111,0.127,smooth,1196.0,yearly gap,False
+CSS-025,Asia Pacific,1.091,0.118,smooth,1518.0,yearly gap,False
+CSS-025,India,1.0,0.101,smooth,1320.0,monthly,False
+CSS-025,Latin America,1.0,0.07,smooth,1477.0,monthly,False
+CSS-025,North America,2.0,0.08,intermittent,1565.0,every 2nd month,False
+CSS-026,Europe,1.0,0.368,smooth,2589.0,monthly,False
+CSS-026,India,2.0,0.054,intermittent,2703.0,every 2nd month,False
+CSS-026,Latin America,1.0,0.067,smooth,2478.0,monthly,False
+CSS-026,Middle East & Africa,3.0,0.219,intermittent,1158.0,quarterly / 2-of-3,False
+CSS-026,North America,1.0,0.068,smooth,2064.0,monthly,False
+CSS-027,Europe,3.0,0.05,intermittent,2177.0,quarterly / 2-of-3,False
+CSS-027,India,1.0,0.078,smooth,2669.0,monthly,False
+CSS-027,Latin America,1.0,0.113,smooth,1652.0,monthly,False
+CSS-027,Middle East & Africa,1.0,0.175,smooth,1480.0,monthly,False
+CSS-027,North America,2.833,0.074,intermittent,1311.0,irregular,False
+CSS-028,Asia Pacific,2.833,0.027,intermittent,1702.0,quarterly / 2-of-3,False
+CSS-028,Europe,1.0,0.108,smooth,3300.0,monthly,False
+CSS-028,India,1.522,0.23,intermittent,1503.0,irregular,False
+CSS-028,Middle East & Africa,1.0,0.186,smooth,1059.0,monthly,False
+CSS-028,North America,1.895,0.157,intermittent,977.0,every 2nd month,False
+CSS-029,Europe,1.0,0.176,smooth,2249.0,monthly,False
+CSS-029,India,1.067,0.173,smooth,1369.0,yearly gap,False
+CSS-029,Latin America,1.0,0.248,smooth,973.0,monthly,False
+CSS-029,Middle East & Africa,2.0,0.173,intermittent,562.0,every 2nd month,False
+CSS-029,North America,2.909,0.185,intermittent,1133.0,quarterly / 2-of-3,False
+CSS-030,Asia Pacific,1.0,0.084,smooth,2532.0,monthly,False
+CSS-030,Europe,1.5,0.113,intermittent,2056.0,quarterly / 2-of-3,False
+CSS-030,India,1.091,0.07,smooth,1619.0,yearly gap,False
+CSS-030,Middle East & Africa,1.458,0.186,intermittent,831.0,irregular,False
+CSS-030,North America,2.0,0.043,intermittent,2158.0,every 2nd month,False
+CSS-031,Asia Pacific,1.0,0.139,smooth,877.0,monthly,False
+CSS-031,Europe,1.0,0.086,smooth,1698.0,monthly,False
+CSS-031,India,1.059,0.201,smooth,1681.0,monthly,False
+CSS-031,Latin America,3.0,0.177,intermittent,1743.0,quarterly / 2-of-3,False
+CSS-031,Middle East & Africa,1.522,0.273,intermittent,805.0,quarterly / 2-of-3,False
+CSS-032,Asia Pacific,3.0,0.054,intermittent,1640.0,quarterly / 2-of-3,False
+CSS-032,India,1.097,0.059,smooth,1576.0,every 2nd month,False
+CSS-032,Latin America,1.0,0.1,smooth,3210.0,monthly,False
+CSS-032,Middle East & Africa,1.0,0.212,smooth,682.0,monthly,False
+CSS-032,North America,1.0,0.084,smooth,1767.0,monthly,False
+CSS-033,Asia Pacific,3.0,0.551,lumpy,1196.0,quarterly / 2-of-3,False
+CSS-033,Europe,1.944,0.153,intermittent,1300.0,irregular,False
+CSS-033,India,1.0,0.154,smooth,1490.0,monthly,False
+CSS-033,Latin America,1.091,0.097,smooth,7209.0,yearly gap,False
+CSS-033,Middle East & Africa,1.0,0.223,smooth,816.0,monthly,False
+CSS-033,North America,3.0,0.119,intermittent,3308.0,quarterly / 2-of-3,False
+CSS-034,Asia Pacific,1.0,0.088,smooth,786.0,monthly,False
+CSS-034,Europe,3.0,0.092,intermittent,1975.0,quarterly / 2-of-3,False
+CSS-034,India,1.0,0.104,smooth,1065.0,monthly,False
+CSS-034,Latin America,1.091,0.111,smooth,1688.0,yearly gap,False
+CSS-034,Middle East & Africa,1.0,0.122,smooth,1228.0,monthly,False
+CSS-035,Asia Pacific,1.091,0.184,smooth,2168.0,yearly gap,False
+CSS-035,Europe,1.0,0.135,smooth,838.0,monthly,False
+CSS-035,India,1.0,0.269,smooth,1503.0,monthly,False
+CSS-035,Latin America,1.0,0.239,smooth,1471.0,monthly,False
+CSS-035,Middle East & Africa,1.0,0.192,smooth,483.0,monthly,False
+CSS-035,North America,1.091,0.067,smooth,2371.0,yearly gap,False
+CSS-036,Europe,1.5,0.176,intermittent,2934.0,quarterly / 2-of-3,False
+CSS-036,India,1.0,0.112,smooth,755.0,monthly,False
+CSS-036,Middle East & Africa,1.458,0.265,intermittent,1310.0,quarterly / 2-of-3,False
+CSS-036,North America,1.091,1.28,erratic,1149.0,yearly gap,False
+CSS-037,Asia Pacific,1.1,0.276,smooth,757.0,yearly gap,False
+CSS-037,Europe,1.1,0.156,smooth,1631.0,yearly gap,False
+CSS-037,India,3.143,0.242,intermittent,814.0,quarterly / 2-of-3,False
+CSS-037,Middle East & Africa,1.105,0.137,smooth,375.0,every 2nd month,False
+CSS-038,Asia Pacific,1.0,0.091,smooth,1072.0,monthly,False
+CSS-038,Europe,2.0,0.083,intermittent,2142.0,every 2nd month,False
+CSS-038,India,1.0,0.111,smooth,3532.0,monthly,False
+CSS-038,Latin America,1.0,0.126,smooth,719.0,monthly,False
+CSS-038,Middle East & Africa,1.0,0.192,smooth,1229.0,monthly,False
+CSS-039,Asia Pacific,1.0,0.088,smooth,1425.0,monthly,False
+CSS-039,Europe,2.917,0.057,intermittent,2822.0,quarterly / 2-of-3,False
+CSS-039,Latin America,1.0,0.189,smooth,1487.0,monthly,False
+CSS-039,Middle East & Africa,1.0,0.235,smooth,767.0,monthly,False
+CSS-039,North America,1.0,0.088,smooth,1611.0,monthly,False
+CSS-040,Asia Pacific,1.0,0.071,smooth,3049.0,monthly,False
+CSS-040,Europe,1.091,0.082,smooth,1860.0,yearly gap,False
+CSS-040,India,1.0,0.091,smooth,1035.0,monthly,False
+CSS-040,Latin America,1.0,0.083,smooth,1259.0,monthly,False
+CSS-040,Middle East & Africa,1.0,0.134,smooth,1168.0,monthly,False
+CSS-040,North America,1.0,0.061,smooth,1302.0,monthly,False
+CSS-041,Europe,1.061,0.073,smooth,2249.0,monthly,False
+CSS-041,India,1.091,0.168,smooth,1423.0,yearly gap,False
+CSS-041,Middle East & Africa,1.5,0.359,intermittent,440.0,quarterly / 2-of-3,False
+CSS-041,North America,1.44,0.236,intermittent,2195.0,quarterly / 2-of-3,False
+CSS-042,Asia Pacific,2.0,0.054,intermittent,3603.0,every 2nd month,False
+CSS-042,Europe,1.5,0.209,intermittent,1870.0,quarterly / 2-of-3,False
+CSS-042,India,1.0,0.727,erratic,1741.0,monthly,False
+CSS-042,Latin America,1.094,0.083,smooth,2046.0,every 2nd month,False
+CSS-042,Middle East & Africa,1.5,0.246,intermittent,914.0,quarterly / 2-of-3,False
+CSS-042,North America,1.091,0.076,smooth,1380.0,yearly gap,False
+CSS-043,Asia Pacific,1.0,0.103,smooth,1494.0,monthly,False
+CSS-043,Europe,1.0,0.095,smooth,2901.0,monthly,False
+CSS-043,India,1.091,0.109,smooth,2629.0,yearly gap,False
+CSS-043,Latin America,1.944,0.092,intermittent,1265.0,irregular,False
+CSS-043,North America,1.0,0.07,smooth,3251.0,monthly,False
+CSS-044,Asia Pacific,1.0,0.83,erratic,1198.0,monthly,False
+CSS-044,Europe,2.917,0.445,intermittent,1117.0,quarterly / 2-of-3,False
+CSS-044,India,1.0,0.12,smooth,1581.0,monthly,False
+CSS-044,Latin America,1.0,0.213,smooth,678.0,monthly,False
+CSS-044,Middle East & Africa,1.0,0.189,smooth,862.0,monthly,False
+CSS-044,North America,1.0,0.126,smooth,496.0,monthly,False
+CSS-045,Asia Pacific,2.0,0.048,intermittent,1447.0,every 2nd month,False
+CSS-045,Europe,1.0,0.158,smooth,1148.0,monthly,False
+CSS-045,India,1.591,0.165,intermittent,1708.0,irregular,True
+CSS-045,Latin America,1.094,0.123,smooth,816.0,every 2nd month,False
+CSS-045,Middle East & Africa,1.091,0.18,smooth,809.0,yearly gap,False
+CSS-045,North America,1.0,0.609,erratic,1907.0,monthly,False
+CSS-046,Asia Pacific,1.0,0.075,smooth,1074.0,monthly,False
+CSS-046,Europe,1.091,0.068,smooth,1934.0,yearly gap,False
+CSS-046,India,1.0,0.117,smooth,2417.0,monthly,False
+CSS-046,Middle East & Africa,1.094,0.178,smooth,1486.0,yearly gap,False
+CSS-046,North America,1.0,0.086,smooth,1563.0,monthly,False
+CSS-047,Asia Pacific,1.091,0.08,smooth,1289.0,yearly gap,False
+CSS-047,Europe,1.0,0.096,smooth,1696.0,monthly,False
+CSS-047,India,1.0,0.102,smooth,2758.0,monthly,False
+CSS-047,Latin America,1.0,0.091,smooth,5481.0,monthly,False
+CSS-047,Middle East & Africa,1.0,0.127,smooth,1167.0,monthly,False
+CSS-047,North America,1.0,0.089,smooth,1257.0,monthly,False
+CSS-048,Asia Pacific,1.0,0.068,smooth,2797.0,monthly,False
+CSS-048,Europe,1.0,0.114,smooth,889.0,monthly,False
+CSS-048,India,1.0,0.112,smooth,977.0,monthly,False
+CSS-048,Latin America,1.0,0.133,smooth,1234.0,monthly,False
+CSS-048,Middle East & Africa,1.0,0.118,smooth,822.0,monthly,False
+CSS-048,North America,2.059,0.058,intermittent,498.0,irregular,False
+CSS-049,Asia Pacific,1.5,0.249,intermittent,826.0,quarterly / 2-of-3,False
+CSS-049,Latin America,1.0,0.151,smooth,1079.0,monthly,False
+CSS-049,Middle East & Africa,2.917,0.261,intermittent,567.0,quarterly / 2-of-3,False
+CSS-049,North America,1.0,0.275,smooth,1986.0,monthly,False
+CSS-050,Asia Pacific,1.091,0.127,smooth,1564.0,yearly gap,False
+CSS-050,Europe,1.0,0.085,smooth,1556.0,monthly,False
+CSS-050,India,1.5,0.142,intermittent,1162.0,quarterly / 2-of-3,False
+CSS-050,Latin America,1.091,0.114,smooth,2714.0,yearly gap,False
+CSS-050,Middle East & Africa,1.0,0.161,smooth,1185.0,monthly,False
+CSS-050,North America,1.0,0.076,smooth,1679.0,monthly,False
+CSS-051,Asia Pacific,1.944,0.081,intermittent,1479.0,irregular,False
+CSS-051,Europe,1.091,0.073,smooth,2860.0,yearly gap,False
+CSS-051,India,1.0,0.155,smooth,973.0,monthly,False
+CSS-051,Latin America,1.091,0.196,smooth,1627.0,yearly gap,False
+CSS-051,Middle East & Africa,1.0,0.101,smooth,1225.0,monthly,False
+CSS-052,Asia Pacific,1.091,0.104,smooth,2404.0,yearly gap,False
+CSS-052,Europe,1.0,0.233,smooth,1996.0,monthly,False
+CSS-052,India,2.917,0.089,intermittent,1691.0,irregular,False
+CSS-052,Latin America,1.091,0.132,smooth,1196.0,yearly gap,False
+CSS-052,Middle East & Africa,1.091,0.128,smooth,1054.0,yearly gap,False
+CSS-052,North America,1.0,0.504,erratic,1976.0,monthly,False
+CSS-053,Asia Pacific,1.0,0.077,smooth,1631.0,monthly,False
+CSS-053,Europe,1.0,0.076,smooth,3014.0,monthly,False
+CSS-053,India,1.0,0.064,smooth,1844.0,monthly,False
+CSS-053,Middle East & Africa,1.091,0.267,smooth,1018.0,yearly gap,False
+CSS-054,Europe,1.0,0.12,smooth,1011.0,monthly,False
+CSS-054,India,2.0,0.275,intermittent,700.0,every 2nd month,False
+CSS-054,Middle East & Africa,1.091,0.304,smooth,376.0,yearly gap,False
+CSS-054,North America,1.0,0.115,smooth,1291.0,monthly,False
+CSS-055,Asia Pacific,1.0,0.126,smooth,1515.0,monthly,False
+CSS-055,Europe,1.0,0.09,smooth,1339.0,monthly,False
+CSS-055,India,1.0,1.33,erratic,996.0,monthly,False
+CSS-055,Middle East & Africa,1.0,0.242,smooth,936.0,monthly,False
+CSS-055,North America,1.5,0.128,intermittent,1656.0,quarterly / 2-of-3,False
+CSS-056,Asia Pacific,1.5,0.192,intermittent,3902.0,quarterly / 2-of-3,False
+CSS-056,Europe,1.0,0.096,smooth,1218.0,monthly,False
+CSS-056,India,1.0,0.081,smooth,1222.0,monthly,False
+CSS-056,Middle East & Africa,1.0,0.164,smooth,932.0,monthly,False
+CSS-056,North America,1.091,0.082,smooth,2286.0,yearly gap,False
+CSS-057,Asia Pacific,2.857,0.887,lumpy,1195.0,irregular,False
+CSS-057,Europe,1.0,0.123,smooth,391.0,monthly,False
+CSS-057,India,1.0,0.208,smooth,612.0,monthly,False
+CSS-057,Latin America,1.0,0.117,smooth,758.0,monthly,False
+CSS-057,Middle East & Africa,1.0,0.197,smooth,373.0,monthly,False
+CSS-057,North America,1.0,0.129,smooth,783.0,monthly,False
+CSS-058,Asia Pacific,3.0,0.078,intermittent,1603.0,quarterly / 2-of-3,False
+CSS-058,Europe,2.917,0.054,intermittent,2399.0,irregular,False
+CSS-058,Middle East & Africa,1.0,0.2,smooth,1152.0,monthly,False
+CSS-058,North America,1.0,0.081,smooth,2117.0,monthly,False
+CSS-059,Asia Pacific,1.0,0.079,smooth,1270.0,monthly,False
+CSS-059,Europe,1.094,0.075,smooth,2068.0,every 2nd month,False
+CSS-059,India,1.5,0.191,intermittent,1423.0,quarterly / 2-of-3,False
+CSS-059,Latin America,1.0,0.127,smooth,1500.0,monthly,False
+CSS-059,North America,1.0,0.062,smooth,1918.0,monthly,False
+CSS-060,Europe,1.061,0.073,smooth,4798.0,yearly gap,False
+CSS-060,India,1.091,0.098,smooth,2399.0,yearly gap,False
+CSS-060,Latin America,1.0,0.071,smooth,3096.0,monthly,False
+CSS-060,Middle East & Africa,1.0,0.219,smooth,535.0,monthly,False
+CSS-061,Asia Pacific,1.0,0.155,smooth,826.0,monthly,False
+CSS-061,Europe,1.091,0.079,smooth,758.0,yearly gap,False
+CSS-061,Latin America,1.944,0.098,intermittent,1631.0,every 2nd month,False
+CSS-061,North America,1.0,0.054,smooth,2304.0,monthly,False
+CSS-062,Asia Pacific,1.565,0.086,intermittent,1012.0,irregular,True
+CSS-062,Europe,1.091,0.065,smooth,3105.0,yearly gap,False
+CSS-062,India,1.0,0.093,smooth,2539.0,monthly,False
+CSS-062,Latin America,1.5,0.262,intermittent,1180.0,quarterly / 2-of-3,False
+CSS-062,Middle East & Africa,1.0,0.161,smooth,628.0,monthly,False
+CSS-062,North America,1.0,0.072,smooth,1760.0,monthly,False
+CSS-063,Asia Pacific,1.0,0.088,smooth,1430.0,monthly,False
+CSS-063,Europe,1.091,0.064,smooth,2027.0,yearly gap,False
+CSS-063,India,1.091,0.123,smooth,2072.0,yearly gap,False
+CSS-063,Latin America,1.0,0.109,smooth,2502.0,monthly,False
+CSS-063,Middle East & Africa,1.522,0.32,intermittent,686.0,quarterly / 2-of-3,False
+CSS-063,North America,1.0,0.044,smooth,2019.0,monthly,False
+CSS-064,Asia Pacific,1.0,0.058,smooth,3072.0,monthly,False
+CSS-064,Europe,2.917,0.12,intermittent,586.0,quarterly / 2-of-3,False
+CSS-064,India,1.091,0.089,smooth,1019.0,yearly gap,False
+CSS-064,Latin America,1.0,0.136,smooth,1135.0,monthly,False
+CSS-064,Middle East & Africa,1.0,0.103,smooth,1253.0,monthly,False
+CSS-065,Asia Pacific,1.0,0.1,smooth,2187.0,monthly,False
+CSS-065,Europe,1.091,0.042,smooth,1626.0,yearly gap,False
+CSS-065,India,1.0,0.146,smooth,1556.0,monthly,False
+CSS-065,Latin America,1.0,0.136,smooth,2571.0,monthly,False
+CSS-065,North America,1.889,0.049,intermittent,1035.0,irregular,False
+CSS-066,Asia Pacific,1.944,0.048,intermittent,1600.0,every 2nd month,False
+CSS-066,Europe,1.5,0.257,intermittent,2591.0,quarterly / 2-of-3,False
+CSS-066,India,1.0,0.086,smooth,1595.0,monthly,False
+CSS-066,Latin America,2.0,0.153,intermittent,1436.0,every 2nd month,False
+CSS-067,Asia Pacific,1.0,0.128,smooth,1162.0,monthly,False
+CSS-067,Europe,1.0,0.109,smooth,2772.0,monthly,False
+CSS-067,India,1.0,0.06,smooth,1903.0,monthly,False
+CSS-067,Middle East & Africa,2.0,0.123,intermittent,1695.0,every 2nd month,False
+CSS-067,North America,1.0,0.055,smooth,1442.0,monthly,False
+CSS-068,Asia Pacific,1.0,0.09,smooth,1409.0,monthly,False
+CSS-068,Europe,1.091,0.092,smooth,891.0,yearly gap,False
+CSS-068,India,1.0,0.08,smooth,3185.0,monthly,False
+CSS-068,Latin America,1.5,0.299,intermittent,2091.0,quarterly / 2-of-3,False
+CSS-068,North America,1.0,0.071,smooth,2761.0,monthly,False
+CSS-069,Asia Pacific,1.0,0.093,smooth,706.0,monthly,False
+CSS-069,Latin America,1.0,0.101,smooth,2671.0,monthly,False
+CSS-069,Middle East & Africa,1.0,0.111,smooth,821.0,monthly,False
+CSS-069,North America,1.094,0.135,smooth,818.0,yearly gap,False
+CSS-070,Asia Pacific,1.0,0.111,smooth,2015.0,monthly,False
+CSS-070,Europe,1.0,0.074,smooth,2541.0,monthly,False
+CSS-070,India,1.0,0.109,smooth,1923.0,monthly,False
+CSS-070,Latin America,2.0,0.166,intermittent,2776.0,every 2nd month,False
+CSS-070,Middle East & Africa,1.944,0.126,intermittent,1281.0,irregular,False
+CSS-070,North America,1.0,0.054,smooth,2619.0,monthly,False
+CSS-071,Asia Pacific,1.0,0.046,smooth,1404.0,monthly,False
+CSS-071,Europe,1.0,0.345,smooth,2922.0,monthly,False
+CSS-071,India,1.0,0.09,smooth,1982.0,monthly,False
+CSS-071,Latin America,2.0,0.152,intermittent,1574.0,every 2nd month,False
+CSS-071,Middle East & Africa,1.061,0.14,smooth,468.0,monthly,False
+CSS-071,North America,1.0,0.082,smooth,938.0,monthly,False
+CSS-072,Asia Pacific,1.029,0.305,smooth,2103.0,monthly,False
+CSS-072,Europe,1.0,0.06,smooth,4109.0,monthly,False
+CSS-072,India,1.0,0.352,smooth,1987.0,monthly,False
+CSS-072,Latin America,3.0,0.192,intermittent,1417.0,quarterly / 2-of-3,False
+CSS-072,Middle East & Africa,2.0,0.116,intermittent,734.0,every 2nd month,False
+CSS-072,North America,3.0,0.056,intermittent,728.0,quarterly / 2-of-3,False
+CSS-073,Asia Pacific,1.5,0.234,intermittent,1422.0,quarterly / 2-of-3,False
+CSS-073,Europe,1.0,0.097,smooth,1182.0,monthly,False
+CSS-073,India,3.0,0.151,intermittent,1504.0,quarterly / 2-of-3,False
+CSS-073,Middle East & Africa,1.0,0.168,smooth,697.0,monthly,False
+CSS-074,Asia Pacific,1.0,0.1,smooth,1297.0,monthly,False
+CSS-074,Europe,1.0,0.066,smooth,3096.0,monthly,False
+CSS-074,India,1.0,0.078,smooth,2296.0,monthly,False
+CSS-074,Latin America,1.091,0.089,smooth,1286.0,yearly gap,False
+CSS-074,Middle East & Africa,1.091,0.143,smooth,734.0,yearly gap,False
+CSS-074,North America,1.0,0.084,smooth,987.0,monthly,False
+CSS-075,Asia Pacific,1.0,0.046,smooth,3495.0,monthly,False
+CSS-075,Europe,2.917,0.046,intermittent,2531.0,irregular,False
+CSS-075,Latin America,2.917,0.071,intermittent,1775.0,quarterly / 2-of-3,False
+CSS-075,Middle East & Africa,1.458,0.229,intermittent,603.0,quarterly / 2-of-3,False
+CSS-075,North America,1.5,0.247,intermittent,1533.0,quarterly / 2-of-3,False
+CSS-076,Asia Pacific,2.0,0.09,intermittent,2374.0,every 2nd month,False
+CSS-076,Europe,1.458,0.156,intermittent,2221.0,quarterly / 2-of-3,False
+CSS-076,India,2.0,0.059,intermittent,1540.0,every 2nd month,False
+CSS-076,Latin America,1.091,0.112,smooth,1590.0,yearly gap,False
+CSS-076,Middle East & Africa,1.0,0.243,smooth,668.0,monthly,False
+CSS-076,North America,1.091,0.616,erratic,1480.0,yearly gap,False
+CSS-077,Asia Pacific,1.0,0.17,smooth,905.0,monthly,False
+CSS-077,Europe,3.0,0.138,intermittent,741.0,quarterly / 2-of-3,False
+CSS-077,India,3.0,0.175,intermittent,1236.0,quarterly / 2-of-3,False
+CSS-077,Latin America,1.0,0.229,smooth,421.0,monthly,False
+CSS-077,Middle East & Africa,1.0,0.159,smooth,514.0,monthly,False
+CSS-077,North America,1.0,0.143,smooth,615.0,monthly,False
+CSS-078,Asia Pacific,1.091,0.12,smooth,738.0,yearly gap,False
+CSS-078,Europe,1.0,0.082,smooth,1297.0,monthly,False
+CSS-078,India,1.0,0.115,smooth,2332.0,monthly,False
+CSS-078,Latin America,1.091,0.19,smooth,1114.0,yearly gap,False
+CSS-078,Middle East & Africa,3.0,0.076,intermittent,506.0,quarterly / 2-of-3,False
+CSS-078,North America,1.091,0.096,smooth,2897.0,yearly gap,False
+CSS-079,Asia Pacific,1.091,0.106,smooth,1579.0,yearly gap,False
+CSS-079,Europe,1.0,0.132,smooth,1017.0,monthly,False
+CSS-079,India,1.0,0.089,smooth,3128.0,monthly,False
+CSS-079,Latin America,1.0,0.085,smooth,2103.0,monthly,False
+CSS-079,Middle East & Africa,1.0,0.179,smooth,1149.0,monthly,False
+CSS-079,North America,1.0,0.09,smooth,1111.0,monthly,False
+CSS-080,Asia Pacific,1.091,0.083,smooth,1585.0,yearly gap,False
+CSS-080,Europe,1.0,0.097,smooth,1508.0,monthly,False
+CSS-080,India,1.091,0.093,smooth,1764.0,yearly gap,False
+CSS-080,Latin America,1.0,0.167,smooth,2215.0,monthly,False
+CSS-080,North America,1.0,0.045,smooth,3229.0,monthly,False
+CSS-081,Asia Pacific,1.0,0.079,smooth,1714.0,monthly,False
+CSS-081,Europe,1.522,0.207,intermittent,1149.0,irregular,False
+CSS-081,India,1.0,0.098,smooth,2081.0,monthly,False
+CSS-081,Middle East & Africa,1.0,1.027,erratic,1014.0,monthly,False
+CSS-082,Europe,1.0,0.139,smooth,1968.0,monthly,False
+CSS-082,India,2.917,0.042,intermittent,2511.0,irregular,False
+CSS-082,Latin America,1.0,0.1,smooth,2780.0,monthly,False
+CSS-082,Middle East & Africa,1.0,0.176,smooth,508.0,monthly,False
+CSS-083,Asia Pacific,1.091,0.047,smooth,818.0,yearly gap,False
+CSS-083,Europe,1.0,0.107,smooth,1112.0,monthly,False
+CSS-083,Latin America,1.097,0.094,smooth,1766.0,yearly gap,False
+CSS-083,Middle East & Africa,2.917,0.074,intermittent,663.0,quarterly / 2-of-3,False
+CSS-084,Asia Pacific,1.061,1.05,erratic,2397.0,monthly,False
+CSS-084,Europe,1.0,0.065,smooth,1703.0,monthly,False
+CSS-084,India,1.0,0.099,smooth,1416.0,monthly,False
+CSS-084,North America,1.091,0.115,smooth,1215.0,yearly gap,False
+CSS-085,Asia Pacific,1.522,0.274,intermittent,2392.0,quarterly / 2-of-3,False
+CSS-085,Europe,1.44,0.063,intermittent,1307.0,irregular,True
+CSS-085,India,1.091,0.11,smooth,873.0,yearly gap,False
+CSS-085,Latin America,1.478,0.206,intermittent,2573.0,irregular,False
+CSS-085,Middle East & Africa,1.0,0.163,smooth,892.0,monthly,False
+CSS-085,North America,1.0,0.081,smooth,994.0,monthly,False
+CSS-086,Asia Pacific,1.0,0.077,smooth,2062.0,monthly,False
+CSS-086,Europe,1.0,0.109,smooth,1732.0,monthly,False
+CSS-086,India,1.0,0.09,smooth,1684.0,monthly,False
+CSS-086,Latin America,1.091,0.091,smooth,2176.0,yearly gap,False
+CSS-086,Middle East & Africa,1.091,0.275,smooth,1364.0,yearly gap,False
+CSS-086,North America,1.0,0.057,smooth,1482.0,monthly,False
+CSS-087,Asia Pacific,1.0,0.077,smooth,1427.0,monthly,False
+CSS-087,India,1.0,0.14,smooth,2378.0,monthly,False
+CSS-087,Latin America,1.0,0.099,smooth,3954.0,monthly,False
+CSS-087,Middle East & Africa,1.0,0.182,smooth,1407.0,monthly,False
+ELA-001,Asia Pacific,1.091,0.143,smooth,514.0,yearly gap,False
+ELA-001,Europe,1.091,0.14,smooth,493.0,yearly gap,False
+ELA-001,India,1.0,0.114,smooth,969.0,monthly,False
+ELA-001,Latin America,1.091,0.107,smooth,923.0,yearly gap,False
+ELA-001,Middle East & Africa,1.0,0.203,smooth,315.0,monthly,False
+ELA-001,North America,1.0,0.607,erratic,731.0,monthly,False
+ELA-002,Asia Pacific,1.0,0.096,smooth,2065.0,monthly,False
+ELA-002,Europe,3.0,0.117,intermittent,585.0,quarterly / 2-of-3,False
+ELA-002,India,1.0,0.175,smooth,991.0,monthly,False
+ELA-002,Latin America,1.458,0.366,intermittent,517.0,quarterly / 2-of-3,False
+ELA-002,Middle East & Africa,3.0,0.166,intermittent,435.0,quarterly / 2-of-3,False
+ELA-002,North America,1.061,0.122,smooth,1880.0,yearly gap,False
+ELA-003,Asia Pacific,1.5,0.301,intermittent,3872.0,quarterly / 2-of-3,False
+ELA-003,Europe,3.0,0.032,intermittent,4595.0,quarterly / 2-of-3,False
+ELA-003,India,1.091,0.084,smooth,3699.0,yearly gap,False
+ELA-003,Latin America,1.094,0.161,smooth,2338.0,yearly gap,False
+ELA-003,Middle East & Africa,1.5,0.383,intermittent,3332.0,quarterly / 2-of-3,False
+ELA-003,North America,1.0,0.069,smooth,5742.0,monthly,False
+ELA-004,Asia Pacific,1.091,0.064,smooth,1285.0,yearly gap,False
+ELA-004,Europe,1.091,0.116,smooth,2726.0,yearly gap,False
+ELA-004,India,1.091,0.103,smooth,847.0,yearly gap,False
+ELA-004,Latin America,1.0,0.145,smooth,1328.0,monthly,False
+ELA-004,Middle East & Africa,1.0,0.242,smooth,1593.0,monthly,False
+ELA-004,North America,1.091,0.111,smooth,2373.0,yearly gap,False
+ELA-005,Asia Pacific,3.0,0.091,intermittent,1432.0,quarterly / 2-of-3,False
+ELA-005,Europe,1.091,0.104,smooth,1150.0,yearly gap,False
+ELA-005,India,2.0,0.177,intermittent,1238.0,every 2nd month,False
+ELA-005,Latin America,1.091,0.123,smooth,606.0,yearly gap,False
+ELA-005,Middle East & Africa,1.0,0.275,smooth,753.0,monthly,False
+ELA-005,North America,1.5,0.171,intermittent,1370.0,quarterly / 2-of-3,False
+ELA-006,Asia Pacific,1.0,0.12,smooth,1207.0,monthly,False
+ELA-006,Europe,1.0,0.101,smooth,1749.0,monthly,False
+ELA-006,India,3.0,0.093,intermittent,736.0,quarterly / 2-of-3,False
+ELA-006,Latin America,1.0,0.753,erratic,1125.0,monthly,False
+ELA-006,Middle East & Africa,1.0,0.192,smooth,690.0,monthly,False
+ELA-006,North America,1.0,0.092,smooth,1799.0,monthly,False
+ELA-007,Asia Pacific,1.091,0.213,smooth,568.0,yearly gap,False
+ELA-007,Europe,1.091,0.148,smooth,880.0,yearly gap,False
+ELA-007,India,1.0,0.596,erratic,841.0,monthly,False
+ELA-007,Latin America,1.0,0.143,smooth,860.0,monthly,False
+ELA-007,Middle East & Africa,1.0,0.215,smooth,523.0,monthly,False
+ELA-007,North America,1.091,0.102,smooth,1015.0,yearly gap,False
+ELA-008,Asia Pacific,2.0,0.063,intermittent,5593.0,every 2nd month,False
+ELA-008,Europe,1.091,0.564,erratic,5240.0,yearly gap,False
+ELA-008,India,1.0,0.083,smooth,6251.0,monthly,False
+ELA-008,Latin America,1.091,0.105,smooth,2863.0,yearly gap,False
+ELA-008,Middle East & Africa,1.094,0.152,smooth,2291.0,yearly gap,False
+ELA-008,North America,1.091,0.092,smooth,3835.0,yearly gap,False
+ELA-009,Asia Pacific,3.0,0.064,intermittent,685.0,quarterly / 2-of-3,False
+ELA-009,Europe,1.094,0.091,smooth,839.0,yearly gap,False
+ELA-009,India,2.0,0.114,intermittent,784.0,every 2nd month,False
+ELA-009,Latin America,1.091,0.201,smooth,408.0,yearly gap,False
+ELA-009,Middle East & Africa,1.091,0.268,smooth,416.0,yearly gap,False
+ELA-009,North America,1.091,0.224,smooth,814.0,yearly gap,False
+ELA-010,Asia Pacific,1.094,0.062,smooth,2575.0,every 2nd month,False
+ELA-010,Europe,1.091,0.064,smooth,2380.0,yearly gap,False
+ELA-010,India,1.091,0.122,smooth,1918.0,yearly gap,False
+ELA-010,Latin America,1.0,0.115,smooth,1196.0,monthly,False
+ELA-010,Middle East & Africa,1.0,0.174,smooth,860.0,monthly,False
+ELA-010,North America,1.091,0.098,smooth,1941.0,yearly gap,False
+ELA-011,Asia Pacific,1.5,0.228,intermittent,856.0,quarterly / 2-of-3,False
+ELA-011,Europe,2.0,0.06,intermittent,1316.0,every 2nd month,False
+ELA-011,India,1.061,0.075,smooth,1147.0,yearly gap,False
+ELA-011,Latin America,1.094,0.136,smooth,346.0,yearly gap,False
+ELA-011,Middle East & Africa,1.0,0.185,smooth,361.0,monthly,False
+ELA-011,North America,2.833,0.098,intermittent,999.0,quarterly / 2-of-3,False
+ELA-012,Asia Pacific,1.091,0.166,smooth,209.0,yearly gap,False
+ELA-012,Europe,1.0,0.329,smooth,241.0,monthly,False
+ELA-012,India,1.094,0.322,smooth,207.0,yearly gap,False
+ELA-012,Latin America,1.944,0.11,intermittent,140.0,every 2nd month,False
+ELA-012,Middle East & Africa,1.0,0.51,erratic,139.0,monthly,False
+ELA-012,North America,1.091,0.098,smooth,467.0,yearly gap,False
+ELA-013,Asia Pacific,1.091,0.102,smooth,3369.0,yearly gap,False
+ELA-013,Europe,1.0,0.05,smooth,3234.0,monthly,False
+ELA-013,India,1.094,0.229,smooth,1542.0,yearly gap,False
+ELA-013,Latin America,1.091,0.184,smooth,1040.0,yearly gap,False
+ELA-013,Middle East & Africa,1.0,0.185,smooth,2013.0,monthly,False
+ELA-013,North America,1.0,0.05,smooth,3282.0,monthly,False
+ELA-015,Asia Pacific,1.0,0.11,smooth,1327.0,monthly,False
+ELA-015,India,1.0,0.092,smooth,1181.0,monthly,False
+ELA-015,Latin America,1.0,0.174,smooth,1005.0,monthly,False
+ELA-015,Middle East & Africa,1.5,0.287,intermittent,477.0,quarterly / 2-of-3,False
+ELA-015,North America,1.0,0.083,smooth,1333.0,monthly,False
+ELA-016,Asia Pacific,1.1,0.165,smooth,1759.0,yearly gap,False
+ELA-016,Europe,1.941,0.133,intermittent,726.0,every 2nd month,False
+ELA-016,India,1.0,0.168,smooth,1084.0,monthly,False
+ELA-016,North America,1.0,0.172,smooth,1130.0,monthly,False
+ELA-017,Asia Pacific,1.0,0.56,erratic,138.0,short,False
+ELA-017,Europe,1.75,0.456,intermittent,181.0,short,False
+ELA-017,India,1.167,0.338,smooth,61.0,short,False
+ELA-017,Latin America,1.4,0.421,intermittent,94.0,short,False
+ELA-017,Middle East & Africa,1.75,0.721,lumpy,49.0,short,False
+ELA-017,North America,1.0,0.212,smooth,130.0,short,False
+ELA-018,Asia Pacific,1.0,0.093,smooth,1113.0,monthly,False
+ELA-018,Europe,1.0,0.544,erratic,931.0,monthly,False
+ELA-018,India,1.0,0.115,smooth,661.0,monthly,False
+ELA-018,North America,1.0,0.526,erratic,1920.0,monthly,False
+ELA-019,Europe,1.944,0.096,intermittent,2205.0,every 2nd month,False
+ELA-019,India,1.0,0.123,smooth,850.0,monthly,False
+ELA-019,Latin America,2.0,0.065,intermittent,1910.0,every 2nd month,False
+ELA-019,Middle East & Africa,1.091,0.228,smooth,498.0,yearly gap,False
+ELA-020,Asia Pacific,1.0,0.141,smooth,610.0,monthly,False
+ELA-020,Europe,3.0,0.026,intermittent,782.0,quarterly / 2-of-3,False
+ELA-020,Latin America,1.0,0.117,smooth,1350.0,monthly,False
+ELA-020,Middle East & Africa,1.0,0.192,smooth,467.0,monthly,False
+ELA-020,North America,1.0,0.068,smooth,1332.0,monthly,False
+ELA-021,Asia Pacific,1.0,0.027,smooth,886.0,monthly,False
+ELA-021,Latin America,2.0,0.11,intermittent,1317.0,every 2nd month,False
+ELA-021,Middle East & Africa,2.0,0.191,intermittent,1540.0,every 2nd month,False
+ELA-021,North America,1.091,0.099,smooth,632.0,yearly gap,False
+ELA-022,Asia Pacific,1.0,0.095,smooth,666.0,monthly,False
+ELA-022,India,1.0,0.125,smooth,1290.0,monthly,False
+ELA-022,Latin America,1.0,0.198,smooth,526.0,monthly,False
+ELA-022,North America,3.0,0.125,intermittent,1042.0,quarterly / 2-of-3,False
+ELA-023,Asia Pacific,1.0,0.552,erratic,475.0,monthly,False
+ELA-023,Europe,1.0,0.351,smooth,1194.0,monthly,False
+ELA-023,India,2.0,0.027,intermittent,1664.0,every 2nd month,False
+ELA-023,Latin America,1.091,0.127,smooth,544.0,yearly gap,False
+ELA-023,Middle East & Africa,1.0,0.298,smooth,388.0,monthly,False
+ELA-023,North America,1.091,0.437,smooth,1207.0,yearly gap,False
+ELA-024,Asia Pacific,2.0,0.07,intermittent,638.0,every 2nd month,False
+ELA-024,Europe,1.0,0.114,smooth,1036.0,monthly,False
+ELA-024,India,1.944,0.105,intermittent,951.0,every 2nd month,False
+ELA-024,Latin America,1.0,0.189,smooth,1578.0,monthly,False
+ELA-024,Middle East & Africa,1.0,0.172,smooth,427.0,monthly,False
+ELA-024,North America,1.0,0.076,smooth,881.0,monthly,False
+ELA-025,Asia Pacific,1.0,0.199,smooth,816.0,monthly,False
+ELA-025,Europe,2.917,0.189,intermittent,1288.0,irregular,False
+ELA-025,India,1.094,0.178,smooth,1113.0,yearly gap,False
+ELA-025,Latin America,1.944,0.113,intermittent,956.0,every 2nd month,False
+ELA-025,Middle East & Africa,1.091,0.169,smooth,521.0,yearly gap,False
+ELA-025,North America,1.0,0.241,smooth,412.0,monthly,False
+ELA-026,Asia Pacific,1.0,0.138,smooth,1473.0,monthly,False
+ELA-026,Europe,1.0,0.115,smooth,2160.0,monthly,False
+ELA-026,India,1.0,0.108,smooth,718.0,monthly,False
+ELA-026,Latin America,1.0,0.156,smooth,985.0,monthly,False
+ELA-026,Middle East & Africa,1.0,0.13,smooth,351.0,monthly,False
+ELA-026,North America,1.0,0.065,smooth,1634.0,monthly,False
+ELA-027,Asia Pacific,1.0,0.098,smooth,1874.0,monthly,False
+ELA-027,Europe,1.061,0.144,smooth,1043.0,monthly,False
+ELA-027,India,3.0,0.11,intermittent,3123.0,quarterly / 2-of-3,False
+ELA-027,Middle East & Africa,1.091,0.338,smooth,682.0,yearly gap,False
+ELA-027,North America,2.917,0.239,intermittent,941.0,quarterly / 2-of-3,False
+ELA-028,Asia Pacific,1.0,0.222,smooth,1035.0,monthly,False
+ELA-028,Europe,1.0,0.131,smooth,1032.0,monthly,False
+ELA-028,India,1.091,0.185,smooth,927.0,yearly gap,False
+ELA-028,Latin America,1.0,0.129,smooth,2176.0,monthly,False
+ELA-028,Middle East & Africa,1.944,0.196,intermittent,503.0,every 2nd month,False
+ELA-028,North America,1.0,0.132,smooth,1045.0,monthly,False
+ELA-029,Asia Pacific,1.522,0.145,intermittent,738.0,irregular,False
+ELA-029,Europe,1.0,0.142,smooth,713.0,monthly,False
+ELA-029,India,1.0,0.164,smooth,1409.0,monthly,False
+ELA-029,Latin America,2.0,0.1,intermittent,980.0,every 2nd month,False
+ELA-029,Middle East & Africa,1.091,0.158,smooth,629.0,yearly gap,False
+ELA-029,North America,1.0,0.535,erratic,1414.0,monthly,False
+ELA-030,Asia Pacific,1.0,0.848,erratic,1195.0,monthly,False
+ELA-030,Europe,2.571,0.35,intermittent,977.0,quarterly / 2-of-3,False
+ELA-030,India,1.0,0.137,smooth,1486.0,monthly,False
+ELA-030,Latin America,1.091,0.257,smooth,1311.0,yearly gap,False
+ELA-030,North America,1.0,0.082,smooth,1177.0,monthly,False
+ELA-031,Asia Pacific,1.091,0.112,smooth,1749.0,yearly gap,False
+ELA-031,Europe,1.091,0.538,erratic,1527.0,yearly gap,False
+ELA-031,Latin America,1.5,0.197,intermittent,866.0,quarterly / 2-of-3,False
+ELA-031,Middle East & Africa,1.0,0.253,smooth,659.0,monthly,False
+ELA-031,North America,1.522,0.231,intermittent,1031.0,irregular,False
+ELA-032,Asia Pacific,1.5,0.144,intermittent,1432.0,quarterly / 2-of-3,False
+ELA-032,Europe,1.0,0.095,smooth,1728.0,monthly,False
+ELA-032,India,1.0,0.088,smooth,2319.0,monthly,False
+ELA-032,Latin America,2.0,0.12,intermittent,819.0,every 2nd month,False
+ELA-033,Asia Pacific,3.0,0.039,intermittent,3497.0,quarterly / 2-of-3,False
+ELA-033,Europe,1.0,0.134,smooth,1844.0,monthly,False
+ELA-033,Middle East & Africa,1.5,0.307,intermittent,656.0,quarterly / 2-of-3,False
+ELA-033,North America,1.091,0.091,smooth,2042.0,yearly gap,False
+ELA-034,Asia Pacific,1.0,0.101,smooth,1193.0,monthly,False
+ELA-034,Europe,1.0,0.1,smooth,675.0,monthly,False
+ELA-034,India,1.0,0.173,smooth,776.0,monthly,False
+ELA-034,Latin America,2.917,0.216,intermittent,1017.0,quarterly / 2-of-3,False
+ELA-034,Middle East & Africa,1.0,1.151,erratic,526.0,monthly,False
+ELA-034,North America,1.0,0.103,smooth,1360.0,monthly,False
+ELA-035,Asia Pacific,1.0,0.103,smooth,598.0,monthly,False
+ELA-035,Europe,1.0,0.102,smooth,1487.0,monthly,False
+ELA-035,India,2.0,0.057,intermittent,1818.0,every 2nd month,False
+ELA-035,Latin America,1.0,0.115,smooth,1237.0,monthly,False
+ELA-035,Middle East & Africa,1.5,0.392,intermittent,257.0,quarterly / 2-of-3,False
+ELA-035,North America,1.0,0.081,smooth,1425.0,monthly,False
+ELA-036,Asia Pacific,1.0,0.112,smooth,1434.0,monthly,False
+ELA-036,Europe,1.0,0.12,smooth,1218.0,monthly,False
+ELA-036,Latin America,1.0,0.144,smooth,1065.0,monthly,False
+ELA-036,Middle East & Africa,3.0,0.086,intermittent,645.0,quarterly / 2-of-3,False
+ELA-036,North America,1.0,0.162,smooth,708.0,monthly,False
+ELA-037,Asia Pacific,1.5,0.21,intermittent,1824.0,quarterly / 2-of-3,False
+ELA-037,Europe,1.094,0.137,smooth,1055.0,every 2nd month,False
+ELA-037,India,1.0,0.162,smooth,631.0,monthly,False
+ELA-037,Latin America,1.0,0.126,smooth,1467.0,monthly,False
+ELA-037,Middle East & Africa,1.0,0.241,smooth,362.0,monthly,False
+ELA-037,North America,1.0,0.081,smooth,1136.0,monthly,False
+ELA-038,India,1.0,0.09,smooth,1540.0,monthly,False
+ELA-038,Latin America,1.944,0.158,intermittent,1169.0,every 2nd month,False
+ELA-038,Middle East & Africa,1.091,0.159,smooth,364.0,yearly gap,False
+ELA-038,North America,1.0,0.082,smooth,741.0,monthly,False
+ELA-039,Europe,1.0,0.163,smooth,941.0,monthly,False
+ELA-039,Latin America,1.0,0.348,smooth,2164.0,monthly,False
+ELA-039,Middle East & Africa,1.5,0.244,intermittent,1618.0,quarterly / 2-of-3,False
+ELA-039,North America,1.0,0.107,smooth,1129.0,monthly,False
+ELA-040,Asia Pacific,1.478,0.224,intermittent,1213.0,irregular,False
+ELA-040,Europe,1.091,0.051,smooth,1786.0,yearly gap,False
+ELA-040,India,1.0,0.528,erratic,1530.0,monthly,False
+ELA-040,Latin America,1.061,0.102,smooth,2258.0,yearly gap,False
+ELA-040,Middle East & Africa,1.0,0.177,smooth,591.0,monthly,False
+ELA-040,North America,1.714,0.085,intermittent,946.0,irregular,True
+ELA-041,Asia Pacific,1.522,0.187,intermittent,922.0,irregular,False
+ELA-041,Europe,1.0,0.093,smooth,2159.0,monthly,False
+ELA-041,India,1.0,0.129,smooth,888.0,monthly,False
+ELA-041,Latin America,1.091,0.203,smooth,710.0,yearly gap,False
+ELA-041,North America,1.0,0.069,smooth,880.0,monthly,False
+ELA-042,Asia Pacific,1.0,0.072,smooth,1306.0,monthly,False
+ELA-042,Europe,1.0,0.101,smooth,1821.0,monthly,False
+ELA-042,Latin America,1.0,0.127,smooth,2332.0,monthly,False
+ELA-042,Middle East & Africa,1.091,0.319,smooth,378.0,yearly gap,False
+ELA-042,North America,3.0,0.101,intermittent,722.0,quarterly / 2-of-3,False
+ELA-043,Asia Pacific,1.5,0.196,intermittent,1300.0,quarterly / 2-of-3,False
+ELA-043,Europe,1.091,0.093,smooth,801.0,yearly gap,False
+ELA-043,India,1.0,0.083,smooth,1461.0,monthly,False
+ELA-043,Latin America,1.091,0.124,smooth,1436.0,yearly gap,False
+ELA-044,Asia Pacific,1.091,0.146,smooth,680.0,yearly gap,False
+ELA-044,Europe,1.0,0.081,smooth,1330.0,monthly,False
+ELA-044,India,1.091,0.135,smooth,1568.0,yearly gap,False
+ELA-044,Latin America,2.917,0.11,intermittent,370.0,quarterly / 2-of-3,False
+ELA-044,Middle East & Africa,1.091,0.135,smooth,767.0,yearly gap,False
+ELA-044,North America,1.417,0.174,intermittent,978.0,irregular,False
+ELA-045,Asia Pacific,1.0,0.135,smooth,660.0,monthly,False
+ELA-045,Europe,2.917,0.102,intermittent,452.0,quarterly / 2-of-3,False
+ELA-045,India,1.0,0.46,smooth,1362.0,monthly,False
+ELA-045,Latin America,1.0,0.145,smooth,687.0,monthly,False
+ELA-045,Middle East & Africa,1.5,0.285,intermittent,455.0,quarterly / 2-of-3,False
+ELA-045,North America,1.0,0.67,erratic,1049.0,monthly,False
+ELA-046,Europe,1.0,0.416,smooth,1007.0,monthly,False
+ELA-046,India,1.522,1.219,lumpy,875.0,quarterly / 2-of-3,False
+ELA-046,Latin America,1.094,0.264,smooth,575.0,every 2nd month,False
+ELA-046,Middle East & Africa,2.0,0.118,intermittent,555.0,every 2nd month,False
+ELA-046,North America,2.0,0.062,intermittent,1516.0,every 2nd month,False
+ELA-047,Asia Pacific,1.5,0.218,intermittent,996.0,quarterly / 2-of-3,False
+ELA-047,Europe,1.0,0.091,smooth,1022.0,monthly,False
+ELA-047,India,1.094,0.473,smooth,1961.0,every 2nd month,False
+ELA-047,Middle East & Africa,1.0,0.225,smooth,499.0,monthly,False
+ELA-048,Europe,1.0,0.133,smooth,1024.0,monthly,False
+ELA-048,India,1.0,0.091,smooth,653.0,monthly,False
+ELA-048,Latin America,1.0,0.192,smooth,465.0,monthly,False
+ELA-048,North America,1.0,0.67,erratic,935.0,monthly,False
+ELA-049,Asia Pacific,1.091,0.098,smooth,997.0,yearly gap,False
+ELA-049,Europe,1.091,0.966,erratic,813.0,yearly gap,False
+ELA-049,Middle East & Africa,1.094,0.141,smooth,501.0,yearly gap,False
+ELA-049,North America,2.059,0.07,intermittent,573.0,irregular,False
+ELA-050,Asia Pacific,1.094,0.077,smooth,1715.0,yearly gap,False
+ELA-050,Europe,1.094,0.158,smooth,873.0,yearly gap,False
+ELA-050,India,1.094,0.228,smooth,729.0,yearly gap,False
+ELA-050,Latin America,2.059,0.143,intermittent,1788.0,every 2nd month,False
+ELA-050,Middle East & Africa,1.0,0.201,smooth,709.0,monthly,False
+ELA-051,Asia Pacific,1.0,0.091,smooth,1057.0,monthly,False
+ELA-051,Europe,1.0,0.109,smooth,1293.0,monthly,False
+ELA-051,India,1.0,0.107,smooth,1096.0,monthly,False
+ELA-051,Latin America,1.091,0.078,smooth,1493.0,yearly gap,False
+ELA-051,Middle East & Africa,1.5,0.299,intermittent,474.0,quarterly / 2-of-3,False
+ELA-051,North America,1.0,0.075,smooth,1116.0,monthly,False
+ELA-052,Asia Pacific,1.0,0.059,smooth,1747.0,monthly,False
+ELA-052,India,3.0,0.071,intermittent,635.0,quarterly / 2-of-3,False
+ELA-052,Latin America,1.091,0.117,smooth,1054.0,yearly gap,False
+ELA-052,Middle East & Africa,1.091,0.283,smooth,477.0,yearly gap,False
+ELA-052,North America,2.0,0.059,intermittent,2266.0,every 2nd month,False
+ELA-053,Asia Pacific,1.5,0.213,intermittent,1119.0,quarterly / 2-of-3,False
+ELA-053,Europe,1.0,0.08,smooth,1158.0,monthly,False
+ELA-053,India,1.0,0.091,smooth,1682.0,monthly,False
+ELA-053,Middle East & Africa,1.0,0.222,smooth,620.0,monthly,False
+ELA-054,Asia Pacific,2.0,0.061,intermittent,1187.0,every 2nd month,False
+ELA-054,India,1.1,0.082,smooth,1011.0,yearly gap,False
+ELA-054,Latin America,1.0,0.148,smooth,2131.0,monthly,False
+ELA-054,Middle East & Africa,1.0,0.242,smooth,308.0,monthly,False
+ELA-054,North America,1.0,0.061,smooth,2091.0,monthly,False
+ELA-055,Asia Pacific,1.0,0.095,smooth,1298.0,monthly,False
+ELA-055,Europe,2.917,0.067,intermittent,1847.0,irregular,False
+ELA-055,India,1.0,0.175,smooth,345.0,monthly,False
+ELA-055,Latin America,1.385,0.182,intermittent,1039.0,irregular,True
+ELA-055,Middle East & Africa,1.0,0.281,smooth,432.0,monthly,False
+ELA-056,Europe,1.0,0.089,smooth,1590.0,monthly,False
+ELA-056,India,1.091,0.134,smooth,1462.0,yearly gap,False
+ELA-056,Latin America,1.091,0.078,smooth,1394.0,yearly gap,False
+ELA-056,Middle East & Africa,2.0,0.121,intermittent,805.0,every 2nd month,False
+ELA-057,Asia Pacific,1.0,0.107,smooth,1788.0,monthly,False
+ELA-057,Europe,3.0,0.051,intermittent,2783.0,quarterly / 2-of-3,False
+ELA-057,Middle East & Africa,1.0,0.814,erratic,769.0,monthly,False
+ELA-057,North America,1.091,0.098,smooth,971.0,yearly gap,False
+ELA-058,Asia Pacific,1.091,0.096,smooth,956.0,yearly gap,False
+ELA-058,Europe,1.0,0.065,smooth,1427.0,monthly,False
+ELA-058,India,1.0,0.576,erratic,955.0,monthly,False
+ELA-058,Latin America,3.0,0.116,intermittent,1413.0,quarterly / 2-of-3,False
+ELA-058,Middle East & Africa,2.917,0.125,intermittent,562.0,quarterly / 2-of-3,False
+ELA-059,Europe,1.091,0.065,smooth,1379.0,yearly gap,False
+ELA-059,Latin America,1.091,0.141,smooth,1070.0,yearly gap,False
+ELA-059,Middle East & Africa,1.5,0.232,intermittent,706.0,quarterly / 2-of-3,False
+ELA-059,North America,1.0,0.095,smooth,863.0,monthly,False
+ELA-060,Asia Pacific,1.091,0.073,smooth,1245.0,yearly gap,False
+ELA-060,Europe,1.0,0.612,erratic,1564.0,monthly,False
+ELA-060,India,1.091,0.093,smooth,1324.0,yearly gap,False
+ELA-060,Latin America,1.0,0.103,smooth,901.0,monthly,False
+ELA-060,North America,1.0,0.085,smooth,1623.0,monthly,False
+ELA-061,Asia Pacific,1.545,0.731,lumpy,156.0,quarterly / 2-of-3,False
+ELA-061,Europe,1.133,0.189,smooth,250.0,yearly gap,False
+ELA-061,India,1.0,0.278,smooth,465.0,monthly,False
+ELA-061,Latin America,1.889,0.131,intermittent,364.0,every 2nd month,False
+ELA-061,Middle East & Africa,1.0,0.189,smooth,211.0,monthly,False
+ELA-062,Asia Pacific,1.0,0.078,smooth,2141.0,monthly,False
+ELA-062,Europe,1.0,0.334,smooth,1474.0,monthly,False
+ELA-062,India,1.091,0.098,smooth,1342.0,yearly gap,False
+ELA-062,Middle East & Africa,1.0,0.211,smooth,828.0,monthly,False
+ELA-062,North America,3.0,0.03,intermittent,1883.0,quarterly / 2-of-3,False
+ELA-063,Europe,1.944,0.075,intermittent,1239.0,every 2nd month,False
+ELA-063,India,2.0,0.115,intermittent,360.0,every 2nd month,False
+ELA-063,Latin America,1.0,0.111,smooth,758.0,monthly,False
+ELA-063,Middle East & Africa,1.0,0.832,erratic,1121.0,monthly,False
+ELA-064,Asia Pacific,1.0,0.137,smooth,720.0,monthly,False
+ELA-064,Europe,1.091,0.129,smooth,1330.0,yearly gap,False
+ELA-064,India,1.091,0.128,smooth,1111.0,yearly gap,False
+ELA-064,Latin America,1.0,0.138,smooth,1494.0,monthly,False
+ELA-064,Middle East & Africa,1.091,0.271,smooth,316.0,yearly gap,False
+ELA-065,Asia Pacific,1.0,0.147,smooth,682.0,monthly,False
+ELA-065,India,3.0,0.081,intermittent,599.0,quarterly / 2-of-3,False
+ELA-065,Middle East & Africa,1.0,0.185,smooth,937.0,monthly,False
+ELA-065,North America,1.0,0.107,smooth,544.0,monthly,False
+ELA-066,Asia Pacific,1.0,0.093,smooth,1233.0,monthly,False
+ELA-066,Europe,1.0,0.099,smooth,1104.0,monthly,False
+ELA-066,India,2.0,0.063,intermittent,788.0,every 2nd month,False
+ELA-066,Latin America,2.917,0.108,intermittent,709.0,irregular,False
+ELA-066,Middle East & Africa,1.0,0.133,smooth,695.0,monthly,False
+ELA-066,North America,1.091,0.083,smooth,1687.0,yearly gap,False
+ELA-067,Asia Pacific,1.0,0.078,smooth,1610.0,monthly,False
+ELA-067,Europe,1.091,0.169,smooth,1727.0,yearly gap,False
+ELA-067,India,1.0,0.17,smooth,499.0,monthly,False
+ELA-067,Latin America,1.0,0.258,smooth,850.0,monthly,False
+ELA-067,Middle East & Africa,1.0,0.312,smooth,268.0,monthly,False
+ELA-067,North America,1.0,0.092,smooth,1009.0,monthly,False
+ELA-068,Asia Pacific,2.0,0.109,intermittent,818.0,every 2nd month,False
+ELA-068,Europe,1.5,0.277,intermittent,814.0,quarterly / 2-of-3,False
+ELA-068,Latin America,1.091,0.194,smooth,470.0,yearly gap,False
+ELA-068,Middle East & Africa,1.0,0.341,smooth,504.0,monthly,False
+ELA-069,Asia Pacific,1.0,0.078,smooth,2156.0,monthly,False
+ELA-069,Europe,1.0,0.087,smooth,2123.0,monthly,False
+ELA-069,India,1.0,0.124,smooth,1873.0,monthly,False
+ELA-069,North America,1.0,0.092,smooth,1081.0,monthly,False
+ELA-070,Asia Pacific,1.091,0.171,smooth,1146.0,yearly gap,False
+ELA-070,Europe,2.0,0.086,intermittent,806.0,every 2nd month,False
+ELA-070,India,1.0,0.121,smooth,1039.0,monthly,False
+ELA-070,Latin America,1.0,0.165,smooth,952.0,monthly,False
+ELA-070,Middle East & Africa,1.091,0.212,smooth,645.0,yearly gap,False
+ELA-070,North America,2.917,0.043,intermittent,1312.0,quarterly / 2-of-3,False
+ELA-071,Europe,1.0,0.114,smooth,1362.0,monthly,False
+ELA-071,India,1.0,0.171,smooth,1361.0,monthly,False
+ELA-071,Latin America,1.0,0.187,smooth,815.0,monthly,False
+ELA-071,Middle East & Africa,1.0,1.118,erratic,1251.0,monthly,False
+ELA-071,North America,1.0,0.14,smooth,1216.0,monthly,False
+ELA-072,Asia Pacific,1.0,0.111,smooth,2152.0,monthly,False
+ELA-072,Europe,2.0,0.111,intermittent,2219.0,every 2nd month,False
+ELA-072,India,1.0,0.14,smooth,760.0,monthly,False
+ELA-072,Latin America,1.0,0.212,smooth,1519.0,monthly,False
+ELA-072,Middle East & Africa,1.091,0.231,smooth,452.0,yearly gap,False
+ELA-073,Asia Pacific,3.0,0.12,intermittent,678.0,quarterly / 2-of-3,False
+ELA-073,Europe,1.0,0.103,smooth,964.0,monthly,False
+ELA-073,India,1.0,0.24,smooth,1541.0,monthly,False
+ELA-073,Latin America,1.0,0.125,smooth,487.0,monthly,False
+ELA-073,Middle East & Africa,1.0,0.279,smooth,401.0,monthly,False
+ELA-073,North America,1.0,0.092,smooth,1279.0,monthly,False
+ELA-074,Asia Pacific,1.409,0.247,intermittent,414.0,irregular,False
+ELA-074,Europe,1.944,0.279,intermittent,621.0,every 2nd month,False
+ELA-074,India,1.029,0.215,smooth,811.0,monthly,False
+ELA-074,Middle East & Africa,1.0,0.254,smooth,531.0,monthly,False
+ELA-074,North America,1.0,0.169,smooth,588.0,monthly,False
+ELA-075,Asia Pacific,2.0,0.059,intermittent,2246.0,every 2nd month,False
+ELA-075,Europe,2.917,0.044,intermittent,1711.0,irregular,False
+ELA-075,India,1.0,0.15,smooth,910.0,monthly,False
+ELA-075,Latin America,1.091,0.112,smooth,1561.0,yearly gap,False
+ELA-075,North America,1.944,0.047,intermittent,1115.0,irregular,False
+ELA-076,India,1.091,0.149,smooth,768.0,yearly gap,False
+ELA-076,Latin America,1.091,0.303,smooth,273.0,yearly gap,False
+ELA-076,Middle East & Africa,1.0,0.228,smooth,725.0,monthly,False
+ELA-076,North America,1.0,0.094,smooth,1206.0,monthly,False
+ELA-077,Europe,1.0,0.096,smooth,1074.0,monthly,False
+ELA-077,India,1.091,0.112,smooth,732.0,yearly gap,False
+ELA-077,Latin America,1.0,0.187,smooth,1021.0,monthly,False
+ELA-077,Middle East & Africa,1.0,0.173,smooth,918.0,monthly,False
+ELA-078,Asia Pacific,1.091,0.117,smooth,666.0,yearly gap,False
+ELA-078,Europe,1.091,0.075,smooth,669.0,yearly gap,False
+ELA-078,India,1.091,0.164,smooth,1165.0,yearly gap,False
+ELA-078,Latin America,1.0,0.156,smooth,537.0,monthly,False
+ELA-079,Asia Pacific,1.0,0.109,smooth,1130.0,monthly,False
+ELA-079,Europe,1.0,0.364,smooth,1375.0,monthly,False
+ELA-079,India,1.0,0.081,smooth,976.0,monthly,False
+ELA-079,Latin America,1.0,0.206,smooth,1119.0,monthly,False
+ELA-079,North America,1.091,0.107,smooth,709.0,yearly gap,False
+ELA-080,Asia Pacific,1.5,0.165,intermittent,1182.0,quarterly / 2-of-3,False
+ELA-080,Europe,1.0,0.08,smooth,1064.0,monthly,False
+ELA-080,India,2.0,0.14,intermittent,1082.0,every 2nd month,False
+ELA-080,Latin America,1.0,0.126,smooth,1995.0,monthly,False
+ELA-080,Middle East & Africa,1.944,0.177,intermittent,735.0,every 2nd month,False
+ELA-081,Europe,1.0,0.129,smooth,443.0,monthly,False
+ELA-081,India,1.0,0.117,smooth,1559.0,monthly,False
+ELA-081,Latin America,1.091,0.125,smooth,713.0,yearly gap,False
+ELA-081,Middle East & Africa,1.0,0.241,smooth,415.0,monthly,False
+ELA-081,North America,1.5,0.198,intermittent,1746.0,quarterly / 2-of-3,False
+ELA-082,Asia Pacific,1.0,0.128,smooth,635.0,monthly,False
+ELA-082,Europe,1.0,0.122,smooth,688.0,monthly,False
+ELA-082,India,1.0,0.425,smooth,735.0,monthly,False
+ELA-082,Latin America,1.091,0.097,smooth,686.0,yearly gap,False
+ELA-082,Middle East & Africa,1.944,0.257,intermittent,491.0,every 2nd month,False
+ELA-082,North America,1.091,0.057,smooth,2161.0,yearly gap,False
+ELA-083,Asia Pacific,1.944,0.045,intermittent,2025.0,every 2nd month,False
+ELA-083,Europe,1.0,0.063,smooth,1123.0,monthly,False
+ELA-083,India,1.0,0.12,smooth,802.0,monthly,False
+ELA-083,Middle East & Africa,1.094,0.151,smooth,392.0,yearly gap,False
+ELA-084,Asia Pacific,1.0,0.103,smooth,1132.0,monthly,False
+ELA-084,Europe,1.0,0.1,smooth,729.0,monthly,False
+ELA-084,India,1.5,0.099,intermittent,641.0,irregular,True
+ELA-084,Latin America,1.091,0.144,smooth,862.0,yearly gap,False
+ELA-084,Middle East & Africa,1.0,0.177,smooth,517.0,monthly,False
+ELA-085,Europe,1.0,0.094,smooth,709.0,monthly,False
+ELA-085,India,1.0,0.068,smooth,658.0,monthly,False
+ELA-085,Latin America,1.5,0.196,intermittent,1054.0,quarterly / 2-of-3,False
+ELA-085,Middle East & Africa,1.091,0.219,smooth,608.0,yearly gap,False
+ELA-085,North America,1.0,0.08,smooth,1251.0,monthly,False
+ELA-086,Asia Pacific,1.0,0.091,smooth,866.0,monthly,False
+ELA-086,Europe,1.0,0.068,smooth,1687.0,monthly,False
+ELA-086,India,1.0,0.115,smooth,1049.0,monthly,False
+ELA-086,Latin America,1.0,0.087,smooth,1213.0,monthly,False
+ELA-086,Middle East & Africa,1.0,0.256,smooth,389.0,monthly,False
+ELA-086,North America,2.059,0.07,intermittent,1332.0,every 2nd month,False
+ELA-087,Asia Pacific,1.458,0.211,intermittent,849.0,quarterly / 2-of-3,False
+ELA-087,Europe,1.0,0.088,smooth,1429.0,monthly,False
+ELA-087,India,1.062,0.128,smooth,1267.0,yearly gap,False
+ELA-087,Latin America,1.0,0.157,smooth,781.0,monthly,False
+ELA-087,Middle East & Africa,1.091,0.238,smooth,585.0,yearly gap,False
+ELA-087,North America,2.0,0.029,intermittent,1257.0,every 2nd month,False
+HYD-001,Asia Pacific,1.0,0.141,smooth,824.0,monthly,False
+HYD-001,Europe,1.091,2.556,erratic,320.0,yearly gap,False
+HYD-001,India,1.094,0.125,smooth,242.0,every 2nd month,False
+HYD-001,Latin America,1.0,0.271,smooth,170.0,monthly,False
+HYD-001,Middle East & Africa,1.059,0.203,smooth,99.0,monthly,False
+HYD-001,North America,2.0,0.065,intermittent,322.0,every 2nd month,False
+HYD-002,Asia Pacific,1.091,0.119,smooth,673.0,yearly gap,False
+HYD-002,Europe,3.182,0.027,intermittent,1461.0,irregular,False
+HYD-002,India,1.091,0.084,smooth,706.0,yearly gap,False
+HYD-002,Latin America,1.0,0.307,smooth,894.0,monthly,False
+HYD-002,Middle East & Africa,1.0,0.182,smooth,261.0,monthly,False
+HYD-002,North America,2.0,0.034,intermittent,953.0,every 2nd month,False
+HYD-003,Asia Pacific,1.094,0.084,smooth,1647.0,yearly gap,False
+HYD-003,Europe,1.458,0.147,intermittent,1554.0,irregular,False
+HYD-003,India,1.0,0.058,smooth,1214.0,monthly,False
+HYD-003,Latin America,1.091,0.124,smooth,865.0,yearly gap,False
+HYD-003,Middle East & Africa,2.0,0.147,intermittent,522.0,every 2nd month,False
+HYD-003,North America,2.0,0.08,intermittent,1716.0,every 2nd month,False
+HYD-004,Asia Pacific,1.091,0.175,smooth,1339.0,yearly gap,False
+HYD-004,Europe,1.417,0.224,intermittent,1039.0,irregular,False
+HYD-004,India,1.091,0.143,smooth,409.0,yearly gap,False
+HYD-004,Latin America,1.0,0.159,smooth,1001.0,monthly,False
+HYD-004,Middle East & Africa,1.0,0.294,smooth,337.0,monthly,False
+HYD-004,North America,1.094,0.113,smooth,1024.0,every 2nd month,False
+HYD-005,Asia Pacific,1.091,0.116,smooth,1227.0,yearly gap,False
+HYD-005,Europe,1.44,0.291,intermittent,5587.0,quarterly / 2-of-3,False
+HYD-005,India,2.917,0.081,intermittent,1923.0,quarterly / 2-of-3,False
+HYD-005,Latin America,1.091,0.226,smooth,1227.0,yearly gap,False
+HYD-005,Middle East & Africa,1.0,0.5,erratic,1896.0,monthly,False
+HYD-005,North America,1.091,0.114,smooth,3103.0,yearly gap,False
+HYD-006,Asia Pacific,1.0,0.063,smooth,3212.0,monthly,False
+HYD-006,Europe,1.944,0.098,intermittent,2551.0,every 2nd month,False
+HYD-006,India,1.091,0.165,smooth,1298.0,yearly gap,False
+HYD-006,Latin America,1.094,0.114,smooth,1917.0,every 2nd month,False
+HYD-006,Middle East & Africa,1.0,0.188,smooth,920.0,monthly,False
+HYD-006,North America,1.091,0.106,smooth,1357.0,yearly gap,False
+HYD-007,Asia Pacific,1.091,0.114,smooth,2081.0,yearly gap,False
+HYD-007,Europe,1.091,0.111,smooth,1947.0,yearly gap,False
+HYD-007,India,1.091,0.102,smooth,2224.0,yearly gap,False
+HYD-007,Latin America,3.0,0.182,intermittent,738.0,quarterly / 2-of-3,False
+HYD-007,Middle East & Africa,3.0,0.075,intermittent,1062.0,quarterly / 2-of-3,False
+HYD-007,North America,1.091,0.062,smooth,2275.0,yearly gap,False
+HYD-008,Asia Pacific,1.059,0.177,smooth,1094.0,monthly,False
+HYD-008,Europe,1.091,0.104,smooth,1637.0,yearly gap,False
+HYD-008,India,1.091,0.242,smooth,810.0,yearly gap,False
+HYD-008,Latin America,1.0,0.185,smooth,544.0,monthly,False
+HYD-008,Middle East & Africa,1.091,0.191,smooth,634.0,yearly gap,False
+HYD-008,North America,1.0,0.056,smooth,2407.0,monthly,False
+HYD-009,Asia Pacific,1.0,0.16,smooth,589.0,monthly,False
+HYD-009,Europe,1.091,0.146,smooth,1236.0,yearly gap,False
+HYD-009,India,1.091,0.14,smooth,561.0,yearly gap,False
+HYD-009,Latin America,1.125,0.294,smooth,193.0,irregular,False
+HYD-009,Middle East & Africa,1.0,0.26,smooth,347.0,monthly,False
+HYD-009,North America,1.094,0.11,smooth,708.0,yearly gap,False
+HYD-010,Asia Pacific,1.0,0.094,smooth,1794.0,monthly,False
+HYD-010,Europe,2.0,0.046,intermittent,1906.0,every 2nd month,False
+HYD-010,India,1.091,0.155,smooth,4369.0,yearly gap,False
+HYD-010,Latin America,2.0,0.104,intermittent,2474.0,every 2nd month,False
+HYD-010,Middle East & Africa,1.0,0.197,smooth,821.0,monthly,False
+HYD-010,North America,1.0,0.083,smooth,5566.0,monthly,False
+HYD-011,Asia Pacific,1.091,0.077,smooth,1766.0,yearly gap,False
+HYD-011,Europe,1.091,0.064,smooth,1453.0,yearly gap,False
+HYD-011,India,1.091,0.122,smooth,2003.0,yearly gap,False
+HYD-011,Latin America,1.094,0.111,smooth,1356.0,yearly gap,False
+HYD-011,Middle East & Africa,1.0,0.312,smooth,873.0,monthly,False
+HYD-011,North America,1.091,0.091,smooth,1915.0,yearly gap,False
+HYD-012,Asia Pacific,1.091,0.094,smooth,2163.0,yearly gap,False
+HYD-012,Europe,2.0,0.049,intermittent,1665.0,every 2nd month,False
+HYD-012,India,1.091,0.138,smooth,2215.0,yearly gap,False
+HYD-012,Latin America,1.5,0.199,intermittent,875.0,quarterly / 2-of-3,False
+HYD-012,Middle East & Africa,1.0,0.126,smooth,987.0,monthly,False
+HYD-012,North America,1.5,0.149,intermittent,3218.0,quarterly / 2-of-3,False
+HYD-013,Asia Pacific,1.5,0.232,intermittent,838.0,quarterly / 2-of-3,False
+HYD-013,Europe,1.091,0.121,smooth,582.0,yearly gap,False
+HYD-013,India,2.0,0.102,intermittent,615.0,every 2nd month,False
+HYD-013,Latin America,1.5,0.262,intermittent,492.0,quarterly / 2-of-3,False
+HYD-013,Middle East & Africa,1.0,0.175,smooth,537.0,monthly,False
+HYD-013,North America,1.091,0.093,smooth,925.0,yearly gap,False
+HYD-014,Asia Pacific,1.0,0.228,smooth,513.0,monthly,False
+HYD-014,Europe,1.458,0.262,intermittent,317.0,irregular,False
+HYD-014,India,1.091,0.178,smooth,413.0,yearly gap,False
+HYD-014,Latin America,1.091,0.257,smooth,438.0,yearly gap,False
+HYD-014,Middle East & Africa,1.125,0.247,smooth,210.0,irregular,False
+HYD-014,North America,1.091,0.523,erratic,767.0,yearly gap,False
+HYD-015,Asia Pacific,2.0,0.053,intermittent,4187.0,every 2nd month,False
+HYD-015,Europe,1.944,0.079,intermittent,5567.0,irregular,False
+HYD-015,India,1.0,0.382,smooth,3439.0,monthly,False
+HYD-015,Latin America,1.091,0.11,smooth,1556.0,yearly gap,False
+HYD-015,Middle East & Africa,1.0,1.819,erratic,2525.0,monthly,False
+HYD-015,North America,1.091,0.103,smooth,3178.0,yearly gap,False
+HYD-016,Asia Pacific,2.917,0.066,intermittent,2193.0,quarterly / 2-of-3,False
+HYD-016,Europe,1.091,0.095,smooth,1217.0,yearly gap,False
+HYD-016,India,3.0,0.053,intermittent,1676.0,quarterly / 2-of-3,False
+HYD-016,Latin America,3.0,0.111,intermittent,1459.0,quarterly / 2-of-3,False
+HYD-016,Middle East & Africa,1.0,0.162,smooth,1549.0,monthly,False
+HYD-016,North America,1.091,0.042,smooth,1905.0,yearly gap,False
+HYD-017,Asia Pacific,1.0,0.077,smooth,2093.0,monthly,False
+HYD-017,Europe,1.0,0.088,smooth,2438.0,monthly,False
+HYD-017,India,1.0,0.099,smooth,987.0,monthly,False
+HYD-017,Latin America,1.091,0.177,smooth,592.0,yearly gap,False
+HYD-017,Middle East & Africa,1.522,0.346,intermittent,576.0,irregular,False
+HYD-017,North America,2.0,0.081,intermittent,1114.0,every 2nd month,False
+HYD-018,Asia Pacific,1.061,0.09,smooth,1838.0,monthly,False
+HYD-018,Europe,1.091,0.07,smooth,1667.0,yearly gap,False
+HYD-018,India,1.091,0.176,smooth,2763.0,yearly gap,False
+HYD-018,Latin America,1.091,0.172,smooth,708.0,yearly gap,False
+HYD-018,Middle East & Africa,1.0,0.17,smooth,951.0,monthly,False
+HYD-018,North America,2.0,0.047,intermittent,1547.0,every 2nd month,False
+HYD-019,Asia Pacific,1.091,0.131,smooth,1006.0,yearly gap,False
+HYD-019,Europe,1.091,0.106,smooth,1025.0,yearly gap,False
+HYD-019,India,1.5,0.294,intermittent,1150.0,quarterly / 2-of-3,False
+HYD-019,Latin America,1.5,0.213,intermittent,375.0,quarterly / 2-of-3,False
+HYD-019,Middle East & Africa,1.0,0.19,smooth,428.0,monthly,False
+HYD-019,North America,2.0,0.103,intermittent,705.0,every 2nd month,False
+HYD-020,Asia Pacific,1.0,0.095,smooth,325.0,,False
+HYD-020,Europe,1.0,0.213,smooth,268.0,,False
+HYD-020,India,1.0,0.393,smooth,380.0,,False
+HYD-020,Latin America,1.1,0.2,smooth,182.0,,False
+HYD-020,Middle East & Africa,1.0,0.328,smooth,93.0,,False
+HYD-020,North America,1.0,0.135,smooth,180.0,,False
+HYD-021,Europe,1.077,0.2,smooth,1007.0,monthly,False
+HYD-021,India,1.0,0.155,smooth,1056.0,monthly,False
+HYD-021,Middle East & Africa,1.074,0.202,smooth,345.0,yearly gap,False
+HYD-021,North America,1.0,0.13,smooth,736.0,monthly,False
+HYD-022,Asia Pacific,1.0,0.157,smooth,1933.0,monthly,False
+HYD-022,Europe,1.091,0.074,smooth,1711.0,yearly gap,False
+HYD-022,India,1.0,0.085,smooth,1640.0,monthly,False
+HYD-022,Latin America,1.0,0.655,erratic,1271.0,monthly,False
+HYD-022,Middle East & Africa,1.0,0.243,smooth,364.0,monthly,False
+HYD-022,North America,1.0,0.056,smooth,1611.0,monthly,False
+HYD-023,Europe,1.0,0.154,smooth,1168.0,monthly,False
+HYD-023,India,1.095,0.162,smooth,392.0,yearly gap,False
+HYD-023,Latin America,1.917,0.302,intermittent,885.0,every 2nd month,False
+HYD-023,North America,1.0,0.109,smooth,700.0,monthly,False
+HYD-024,Asia Pacific,1.0,0.117,smooth,808.0,monthly,False
+HYD-024,India,1.0,0.123,smooth,1469.0,monthly,False
+HYD-024,Latin America,1.0,0.137,smooth,702.0,monthly,False
+HYD-024,Middle East & Africa,1.0,0.185,smooth,503.0,monthly,False
+HYD-024,North America,3.0,0.111,intermittent,962.0,quarterly / 2-of-3,False
+HYD-025,Europe,2.0,0.034,intermittent,817.0,every 2nd month,False
+HYD-025,India,3.0,0.064,intermittent,848.0,quarterly / 2-of-3,False
+HYD-025,Latin America,1.0,0.123,smooth,1612.0,monthly,False
+HYD-025,Middle East & Africa,1.0,0.172,smooth,455.0,monthly,False
+HYD-025,North America,1.094,0.121,smooth,877.0,yearly gap,False
+HYD-026,Asia Pacific,1.0,0.735,erratic,1727.0,monthly,False
+HYD-026,Europe,2.917,0.089,intermittent,1413.0,irregular,False
+HYD-026,India,1.091,0.125,smooth,1081.0,yearly gap,False
+HYD-026,Latin America,1.0,0.47,smooth,1382.0,monthly,False
+HYD-026,Middle East & Africa,1.0,0.181,smooth,501.0,monthly,False
+HYD-026,North America,1.091,0.097,smooth,1227.0,yearly gap,False
+HYD-027,Asia Pacific,1.0,0.147,smooth,518.0,monthly,False
+HYD-027,India,1.0,0.181,smooth,1467.0,monthly,False
+HYD-027,Latin America,1.0,0.163,smooth,1221.0,monthly,False
+HYD-027,Middle East & Africa,1.0,0.154,smooth,717.0,monthly,False
+HYD-027,North America,1.0,0.086,smooth,903.0,monthly,False
+HYD-028,Asia Pacific,1.061,0.15,smooth,1387.0,yearly gap,False
+HYD-028,Europe,2.0,0.422,intermittent,1181.0,every 2nd month,False
+HYD-028,India,2.0,0.095,intermittent,908.0,every 2nd month,False
+HYD-028,Latin America,1.0,0.15,smooth,1581.0,monthly,False
+HYD-029,Asia Pacific,1.0,0.119,smooth,1352.0,monthly,False
+HYD-029,Europe,3.0,0.052,intermittent,1761.0,quarterly / 2-of-3,False
+HYD-029,India,2.917,0.06,intermittent,837.0,quarterly / 2-of-3,False
+HYD-029,Latin America,1.091,0.177,smooth,769.0,yearly gap,False
+HYD-029,Middle East & Africa,1.091,0.243,smooth,407.0,yearly gap,False
+HYD-029,North America,1.0,0.086,smooth,1850.0,monthly,False
+HYD-030,Asia Pacific,1.091,0.073,smooth,1895.0,yearly gap,False
+HYD-030,Europe,1.5,0.194,intermittent,828.0,quarterly / 2-of-3,False
+HYD-030,India,1.091,0.119,smooth,1828.0,yearly gap,False
+HYD-030,Latin America,1.0,0.104,smooth,1583.0,monthly,False
+HYD-030,North America,3.0,0.053,intermittent,1171.0,quarterly / 2-of-3,False
+HYD-031,Asia Pacific,1.55,0.348,intermittent,646.0,quarterly / 2-of-3,False
+HYD-031,Europe,1.0,0.201,smooth,732.0,monthly,False
+HYD-031,Latin America,1.0,0.216,smooth,801.0,monthly,False
+HYD-031,Middle East & Africa,1.069,0.177,smooth,801.0,yearly gap,False
+HYD-031,North America,1.0,0.995,erratic,863.0,monthly,False
+HYD-032,Asia Pacific,1.0,0.078,smooth,1238.0,monthly,False
+HYD-032,Europe,1.0,0.106,smooth,1529.0,monthly,False
+HYD-032,India,1.0,0.117,smooth,1203.0,monthly,False
+HYD-032,Latin America,1.0,0.125,smooth,1716.0,monthly,False
+HYD-032,Middle East & Africa,1.0,0.427,smooth,1211.0,monthly,False
+HYD-032,North America,1.0,0.072,smooth,1578.0,monthly,False
+HYD-033,Asia Pacific,1.0,0.084,smooth,2185.0,monthly,False
+HYD-033,India,3.0,0.055,intermittent,992.0,quarterly / 2-of-3,False
+HYD-033,Latin America,1.5,0.23,intermittent,1118.0,quarterly / 2-of-3,False
+HYD-033,Middle East & Africa,1.0,0.205,smooth,719.0,monthly,False
+HYD-034,Asia Pacific,1.0,0.083,smooth,1283.0,monthly,False
+HYD-034,India,2.0,0.056,intermittent,1190.0,every 2nd month,False
+HYD-034,Latin America,1.0,0.14,smooth,1224.0,monthly,False
+HYD-034,North America,1.0,0.093,smooth,711.0,monthly,False
+HYD-035,Asia Pacific,1.0,0.087,smooth,1163.0,monthly,False
+HYD-035,Europe,1.522,0.297,intermittent,1141.0,irregular,False
+HYD-035,India,1.0,0.087,smooth,1139.0,monthly,False
+HYD-035,Latin America,1.061,0.145,smooth,813.0,monthly,False
+HYD-035,Middle East & Africa,1.091,0.196,smooth,1053.0,yearly gap,False
+HYD-035,North America,1.0,0.081,smooth,1690.0,monthly,False
+HYD-036,Asia Pacific,1.0,0.137,smooth,1418.0,monthly,False
+HYD-036,Europe,1.0,0.687,erratic,801.0,monthly,False
+HYD-036,India,1.5,0.238,intermittent,1263.0,quarterly / 2-of-3,False
+HYD-036,North America,1.0,0.056,smooth,2245.0,monthly,False
+HYD-037,Asia Pacific,1.0,0.092,smooth,1226.0,monthly,False
+HYD-037,Europe,2.0,0.35,intermittent,1289.0,every 2nd month,False
+HYD-037,India,2.0,0.13,intermittent,1062.0,every 2nd month,False
+HYD-037,Latin America,1.5,0.255,intermittent,668.0,quarterly / 2-of-3,False
+HYD-037,North America,1.0,0.079,smooth,968.0,monthly,False
+HYD-038,Asia Pacific,1.0,0.103,smooth,811.0,monthly,False
+HYD-038,Europe,1.0,0.076,smooth,1833.0,monthly,False
+HYD-038,India,2.0,0.093,intermittent,1301.0,every 2nd month,False
+HYD-038,Middle East & Africa,1.0,0.149,smooth,664.0,monthly,False
+HYD-038,North America,1.0,0.054,smooth,1349.0,monthly,False
+HYD-039,Asia Pacific,1.091,0.344,smooth,2234.0,yearly gap,False
+HYD-039,Europe,1.0,0.066,smooth,1632.0,monthly,False
+HYD-039,India,1.0,0.104,smooth,1461.0,monthly,False
+HYD-039,Latin America,1.0,0.103,smooth,1193.0,monthly,False
+HYD-039,Middle East & Africa,1.0,0.207,smooth,633.0,monthly,False
+HYD-039,North America,1.0,0.298,smooth,2456.0,monthly,False
+HYD-040,Asia Pacific,2.0,0.041,intermittent,1862.0,every 2nd month,False
+HYD-040,India,1.091,0.093,smooth,2808.0,yearly gap,False
+HYD-040,Middle East & Africa,1.091,0.154,smooth,970.0,yearly gap,False
+HYD-040,North America,1.0,0.076,smooth,1015.0,monthly,False
+HYD-041,Asia Pacific,1.0,0.404,smooth,1362.0,monthly,False
+HYD-041,Europe,1.522,0.176,intermittent,1195.0,irregular,False
+HYD-041,India,1.0,0.177,smooth,1119.0,monthly,False
+HYD-041,Latin America,1.091,0.091,smooth,2110.0,yearly gap,False
+HYD-041,Middle East & Africa,1.0,0.258,smooth,591.0,monthly,False
+HYD-042,Asia Pacific,1.0,0.156,smooth,968.0,monthly,False
+HYD-042,Europe,1.0,0.096,smooth,1416.0,monthly,False
+HYD-042,India,1.0,0.098,smooth,1907.0,monthly,False
+HYD-042,Latin America,1.0,0.12,smooth,2065.0,monthly,False
+HYD-042,Middle East & Africa,1.0,0.197,smooth,446.0,monthly,False
+HYD-042,North America,1.0,0.085,smooth,1649.0,monthly,False
+HYD-043,Asia Pacific,1.091,0.168,smooth,1268.0,yearly gap,False
+HYD-043,Europe,1.091,0.083,smooth,1063.0,yearly gap,False
+HYD-043,Latin America,1.0,0.117,smooth,1155.0,monthly,False
+HYD-043,Middle East & Africa,1.0,0.184,smooth,497.0,monthly,False
+HYD-043,North America,1.0,0.074,smooth,3214.0,monthly,False
+HYD-044,Asia Pacific,1.0,0.117,smooth,1310.0,monthly,False
+HYD-044,India,1.091,0.159,smooth,673.0,yearly gap,False
+HYD-044,Latin America,3.0,0.159,intermittent,1049.0,quarterly / 2-of-3,False
+HYD-044,Middle East & Africa,1.0,0.118,smooth,980.0,monthly,False
+HYD-044,North America,1.944,0.059,intermittent,870.0,every 2nd month,False
+HYD-045,Asia Pacific,1.44,0.421,intermittent,1984.0,quarterly / 2-of-3,False
+HYD-045,India,1.0,0.133,smooth,1094.0,monthly,False
+HYD-045,Latin America,1.0,0.081,smooth,1377.0,monthly,False
+HYD-045,North America,1.0,0.121,smooth,1281.0,monthly,False
+HYD-046,Asia Pacific,3.0,0.07,intermittent,1868.0,quarterly / 2-of-3,False
+HYD-046,Europe,2.0,0.064,intermittent,2601.0,every 2nd month,False
+HYD-046,India,1.091,0.093,smooth,1768.0,yearly gap,False
+HYD-046,Latin America,1.0,0.13,smooth,1221.0,monthly,False
+HYD-046,Middle East & Africa,1.0,0.278,smooth,543.0,monthly,False
+HYD-046,North America,2.917,0.085,intermittent,3951.0,quarterly / 2-of-3,False
+HYD-047,Asia Pacific,1.0,0.113,smooth,1561.0,monthly,False
+HYD-047,Europe,1.0,0.103,smooth,747.0,monthly,False
+HYD-047,India,1.5,0.281,intermittent,1773.0,quarterly / 2-of-3,False
+HYD-047,Latin America,1.0,0.127,smooth,1088.0,monthly,False
+HYD-047,Middle East & Africa,1.0,0.24,smooth,417.0,monthly,False
+HYD-047,North America,1.091,0.074,smooth,742.0,yearly gap,False
+HYD-048,Asia Pacific,1.0,0.146,smooth,656.0,monthly,False
+HYD-048,Europe,1.0,0.433,smooth,1832.0,monthly,False
+HYD-048,Latin America,1.5,0.197,intermittent,994.0,quarterly / 2-of-3,False
+HYD-048,Middle East & Africa,2.0,0.132,intermittent,1525.0,every 2nd month,False
+HYD-049,Asia Pacific,1.0,0.106,smooth,738.0,monthly,False
+HYD-049,India,1.0,0.138,smooth,2552.0,monthly,False
+HYD-049,Latin America,1.0,0.168,smooth,1449.0,monthly,False
+HYD-049,Middle East & Africa,1.0,0.149,smooth,819.0,monthly,False
+HYD-049,North America,1.0,0.09,smooth,692.0,monthly,False
+HYD-050,Asia Pacific,3.125,0.181,intermittent,524.0,irregular,False
+HYD-050,Europe,1.0,0.177,smooth,972.0,monthly,False
+HYD-050,India,1.087,0.269,smooth,291.0,yearly gap,False
+HYD-050,Middle East & Africa,2.0,0.164,intermittent,292.0,every 2nd month,False
+HYD-050,North America,1.923,0.076,intermittent,905.0,every 2nd month,False
+HYD-051,Asia Pacific,1.0,0.117,smooth,1561.0,monthly,False
+HYD-051,Europe,1.5,0.217,intermittent,1619.0,quarterly / 2-of-3,False
+HYD-051,India,1.0,0.066,smooth,1872.0,monthly,False
+HYD-051,Latin America,1.0,0.097,smooth,1420.0,monthly,False
+HYD-051,Middle East & Africa,1.0,0.252,smooth,522.0,monthly,False
+HYD-051,North America,3.0,0.065,intermittent,1780.0,quarterly / 2-of-3,False
+HYD-052,Asia Pacific,1.091,0.136,smooth,797.0,yearly gap,False
+HYD-052,India,1.0,0.064,smooth,1099.0,monthly,False
+HYD-052,Latin America,1.091,0.121,smooth,1123.0,yearly gap,False
+HYD-052,Middle East & Africa,1.0,0.135,smooth,605.0,monthly,False
+HYD-052,North America,2.0,0.058,intermittent,2106.0,every 2nd month,False
+HYD-053,Asia Pacific,1.0,0.1,smooth,1401.0,monthly,False
+HYD-053,Europe,1.0,0.138,smooth,685.0,monthly,False
+HYD-053,India,1.0,0.214,smooth,1200.0,monthly,False
+HYD-053,Latin America,1.0,0.155,smooth,1097.0,monthly,False
+HYD-053,Middle East & Africa,2.917,0.122,intermittent,1548.0,quarterly / 2-of-3,False
+HYD-053,North America,2.917,0.089,intermittent,2227.0,quarterly / 2-of-3,False
+HYD-054,Asia Pacific,1.5,0.175,intermittent,1617.0,quarterly / 2-of-3,False
+HYD-054,Europe,1.091,0.098,smooth,2370.0,yearly gap,False
+HYD-054,Latin America,1.0,1.683,erratic,795.0,monthly,False
+HYD-054,Middle East & Africa,1.0,0.147,smooth,1904.0,monthly,False
+HYD-054,North America,1.0,0.106,smooth,941.0,monthly,False
+HYD-055,Asia Pacific,1.0,0.41,smooth,1247.0,monthly,False
+HYD-055,Europe,1.0,0.079,smooth,1282.0,monthly,False
+HYD-055,India,1.0,0.086,smooth,2616.0,monthly,False
+HYD-055,Latin America,1.0,0.082,smooth,2478.0,monthly,False
+HYD-055,Middle East & Africa,1.091,0.166,smooth,710.0,yearly gap,False
+HYD-056,Asia Pacific,1.0,0.113,smooth,1195.0,monthly,False
+HYD-056,Europe,1.0,0.128,smooth,1091.0,monthly,False
+HYD-056,Latin America,1.0,0.233,smooth,743.0,monthly,False
+HYD-056,North America,1.0,0.103,smooth,2450.0,monthly,False
+HYD-057,Asia Pacific,1.0,0.098,smooth,779.0,monthly,False
+HYD-057,Europe,1.0,0.116,smooth,1671.0,monthly,False
+HYD-057,Latin America,1.0,0.511,erratic,1136.0,monthly,False
+HYD-057,North America,2.0,0.029,intermittent,3351.0,every 2nd month,False
+HYD-058,Asia Pacific,1.0,0.145,smooth,1015.0,monthly,False
+HYD-058,Europe,2.0,0.132,intermittent,850.0,every 2nd month,False
+HYD-058,India,1.0,0.135,smooth,1615.0,monthly,False
+HYD-058,Latin America,1.0,0.155,smooth,1699.0,monthly,False
+HYD-058,Middle East & Africa,1.0,0.199,smooth,733.0,monthly,False
+HYD-058,North America,1.0,0.08,smooth,843.0,monthly,False
+HYD-059,Asia Pacific,1.944,0.101,intermittent,1233.0,irregular,False
+HYD-059,Europe,1.0,0.124,smooth,480.0,monthly,False
+HYD-059,India,1.0,0.227,smooth,878.0,monthly,False
+HYD-059,Middle East & Africa,1.944,0.452,intermittent,499.0,every 2nd month,False
+HYD-059,North America,1.458,0.131,intermittent,1461.0,irregular,False
+HYD-060,Asia Pacific,1.091,0.104,smooth,1028.0,yearly gap,False
+HYD-060,Europe,1.091,0.098,smooth,2660.0,yearly gap,False
+HYD-060,India,1.0,0.12,smooth,975.0,monthly,False
+HYD-060,Latin America,2.0,0.192,intermittent,626.0,every 2nd month,False
+HYD-060,Middle East & Africa,1.091,0.189,smooth,447.0,yearly gap,False
+HYD-061,Asia Pacific,1.0,0.124,smooth,1106.0,monthly,False
+HYD-061,Europe,1.5,0.152,intermittent,1839.0,irregular,True
+HYD-061,India,1.0,0.261,smooth,1142.0,monthly,False
+HYD-061,Latin America,1.0,0.103,smooth,2878.0,monthly,False
+HYD-061,Middle East & Africa,1.0,0.082,smooth,511.0,monthly,False
+HYD-061,North America,1.0,0.076,smooth,1384.0,monthly,False
+HYD-062,Asia Pacific,1.0,0.099,smooth,2175.0,monthly,False
+HYD-062,Europe,3.0,0.096,intermittent,2396.0,quarterly / 2-of-3,False
+HYD-062,India,1.0,0.107,smooth,785.0,monthly,False
+HYD-062,Latin America,1.5,0.408,intermittent,1329.0,quarterly / 2-of-3,False
+HYD-062,Middle East & Africa,1.0,0.183,smooth,541.0,monthly,False
+HYD-062,North America,1.0,0.106,smooth,1286.0,monthly,False
+HYD-063,Asia Pacific,1.9,0.43,intermittent,471.0,irregular,False
+HYD-063,Europe,1.0,0.207,smooth,755.0,monthly,False
+HYD-063,India,1.0,0.164,smooth,827.0,monthly,False
+HYD-063,Latin America,1.0,0.208,smooth,654.0,monthly,False
+HYD-063,North America,2.857,0.405,intermittent,1034.0,quarterly / 2-of-3,False
+HYD-064,Asia Pacific,1.091,0.071,smooth,1473.0,yearly gap,False
+HYD-064,Europe,1.0,0.089,smooth,2054.0,monthly,False
+HYD-064,India,1.0,0.075,smooth,1275.0,monthly,False
+HYD-064,Latin America,3.0,0.037,intermittent,1236.0,quarterly / 2-of-3,False
+HYD-064,Middle East & Africa,3.0,0.112,intermittent,631.0,quarterly / 2-of-3,False
+HYD-064,North America,1.0,0.064,smooth,2586.0,monthly,False
+HYD-065,Asia Pacific,1.091,0.163,smooth,941.0,yearly gap,False
+HYD-065,Europe,1.0,0.064,smooth,1877.0,monthly,False
+HYD-065,India,1.094,0.182,smooth,476.0,yearly gap,False
+HYD-065,Middle East & Africa,1.5,0.211,intermittent,761.0,quarterly / 2-of-3,False
+HYD-065,North America,1.061,0.098,smooth,2285.0,yearly gap,False
+HYD-066,Asia Pacific,1.0,0.177,smooth,1499.0,monthly,False
+HYD-066,Europe,1.029,0.096,smooth,1180.0,monthly,False
+HYD-066,India,1.0,0.209,smooth,1007.0,monthly,False
+HYD-066,Latin America,1.0,0.175,smooth,1524.0,monthly,False
+HYD-066,Middle East & Africa,1.0,0.149,smooth,785.0,monthly,False
+HYD-066,North America,1.091,0.507,erratic,2397.0,yearly gap,False
+HYD-067,Asia Pacific,1.0,0.104,smooth,827.0,monthly,False
+HYD-067,Europe,1.091,0.085,smooth,1223.0,yearly gap,False
+HYD-067,India,1.0,0.074,smooth,2271.0,monthly,False
+HYD-067,Latin America,1.091,0.618,erratic,1260.0,yearly gap,False
+HYD-067,Middle East & Africa,1.0,0.13,smooth,378.0,monthly,False
+HYD-067,North America,1.0,0.087,smooth,1873.0,monthly,False
+HYD-068,Asia Pacific,1.458,0.261,intermittent,1903.0,quarterly / 2-of-3,False
+HYD-068,Europe,1.0,0.462,smooth,4012.0,monthly,False
+HYD-068,India,1.061,0.097,smooth,1178.0,yearly gap,False
+HYD-068,Latin America,3.0,0.072,intermittent,1668.0,quarterly / 2-of-3,False
+HYD-068,Middle East & Africa,2.0,0.134,intermittent,1179.0,every 2nd month,False
+HYD-069,Asia Pacific,1.0,0.107,smooth,1313.0,monthly,False
+HYD-069,Europe,1.0,0.108,smooth,761.0,monthly,False
+HYD-069,India,1.0,0.114,smooth,965.0,monthly,False
+HYD-069,Latin America,1.0,0.666,erratic,3274.0,monthly,False
+HYD-069,Middle East & Africa,1.0,0.216,smooth,558.0,monthly,False
+HYD-069,North America,1.091,0.071,smooth,1272.0,yearly gap,False
+HYD-070,Asia Pacific,1.091,0.088,smooth,1339.0,yearly gap,False
+HYD-070,Europe,1.0,0.115,smooth,1163.0,monthly,False
+HYD-070,India,1.091,0.081,smooth,2226.0,yearly gap,False
+HYD-070,Latin America,1.5,0.349,intermittent,1214.0,quarterly / 2-of-3,False
+HYD-070,Middle East & Africa,1.0,0.157,smooth,757.0,monthly,False
+HYD-070,North America,1.091,0.09,smooth,1587.0,yearly gap,False
+HYD-071,Asia Pacific,1.091,0.121,smooth,2049.0,yearly gap,False
+HYD-071,Europe,1.0,0.095,smooth,566.0,monthly,False
+HYD-071,India,1.0,0.135,smooth,1301.0,monthly,False
+HYD-071,Middle East & Africa,1.0,0.282,smooth,651.0,monthly,False
+HYD-072,Asia Pacific,1.0,0.077,smooth,3278.0,monthly,False
+HYD-072,Europe,1.0,0.139,smooth,1050.0,monthly,False
+HYD-072,India,1.0,0.126,smooth,2159.0,monthly,False
+HYD-072,Latin America,1.0,0.165,smooth,805.0,monthly,False
+HYD-073,Europe,1.0,0.073,smooth,1736.0,monthly,False
+HYD-073,Latin America,1.091,0.125,smooth,1493.0,yearly gap,False
+HYD-073,Middle East & Africa,2.0,0.158,intermittent,419.0,every 2nd month,False
+HYD-073,North America,1.0,0.064,smooth,1112.0,monthly,False
+HYD-074,Asia Pacific,1.091,0.122,smooth,1285.0,yearly gap,False
+HYD-074,Europe,1.0,0.116,smooth,1640.0,monthly,False
+HYD-074,India,2.0,0.12,intermittent,2844.0,every 2nd month,False
+HYD-074,Middle East & Africa,1.0,0.22,smooth,649.0,monthly,False
+HYD-074,North America,1.522,0.608,lumpy,2570.0,irregular,False
+HYD-075,Asia Pacific,1.091,0.068,smooth,793.0,yearly gap,False
+HYD-075,Europe,1.091,0.113,smooth,1377.0,yearly gap,False
+HYD-075,India,1.091,0.078,smooth,1411.0,yearly gap,False
+HYD-075,Latin America,1.091,0.466,smooth,1361.0,yearly gap,False
+HYD-075,North America,2.0,0.079,intermittent,518.0,every 2nd month,False
+HYD-076,Asia Pacific,1.0,0.071,smooth,1255.0,monthly,False
+HYD-076,Europe,1.0,0.094,smooth,977.0,monthly,False
+HYD-076,India,2.0,0.134,intermittent,1028.0,every 2nd month,False
+HYD-076,Latin America,1.0,0.145,smooth,779.0,monthly,False
+HYD-076,Middle East & Africa,1.091,0.173,smooth,346.0,yearly gap,False
+HYD-076,North America,1.0,0.074,smooth,1166.0,monthly,False
+HYD-077,Asia Pacific,1.0,0.089,smooth,1047.0,monthly,False
+HYD-077,Europe,2.059,0.089,intermittent,1048.0,irregular,False
+HYD-077,India,1.0,0.072,smooth,1178.0,monthly,False
+HYD-077,Latin America,1.0,0.061,smooth,1518.0,monthly,False
+HYD-077,Middle East & Africa,1.944,0.214,intermittent,1139.0,every 2nd month,False
+HYD-077,North America,1.091,0.099,smooth,1296.0,yearly gap,False
+HYD-078,Europe,2.917,0.052,intermittent,802.0,irregular,False
+HYD-078,India,1.091,0.136,smooth,925.0,yearly gap,False
+HYD-078,Latin America,2.0,0.118,intermittent,1764.0,every 2nd month,False
+HYD-078,Middle East & Africa,1.0,0.209,smooth,617.0,monthly,False
+HYD-078,North America,1.0,0.057,smooth,993.0,monthly,False
+HYD-079,Asia Pacific,1.0,0.05,smooth,2156.0,monthly,False
+HYD-079,India,1.0,0.105,smooth,2186.0,monthly,False
+HYD-079,Latin America,1.091,0.234,smooth,1317.0,yearly gap,False
+HYD-079,Middle East & Africa,3.0,0.109,intermittent,834.0,quarterly / 2-of-3,False
+HYD-080,Asia Pacific,1.5,0.276,intermittent,1126.0,quarterly / 2-of-3,False
+HYD-080,Europe,1.0,0.072,smooth,993.0,monthly,False
+HYD-080,India,2.0,0.118,intermittent,830.0,every 2nd month,False
+HYD-080,Latin America,1.458,0.17,intermittent,866.0,irregular,False
+HYD-080,Middle East & Africa,1.0,2.326,erratic,529.0,monthly,False
+HYD-080,North America,2.917,0.057,intermittent,3175.0,irregular,False
+HYD-081,Asia Pacific,2.0,0.121,intermittent,3617.0,every 2nd month,False
+HYD-081,Europe,1.0,0.091,smooth,2124.0,monthly,False
+HYD-081,Latin America,1.0,0.233,smooth,600.0,monthly,False
+HYD-081,Middle East & Africa,2.0,0.275,intermittent,963.0,irregular,False
+HYD-081,North America,2.118,0.05,intermittent,1325.0,irregular,True
+HYD-082,Asia Pacific,1.944,0.075,intermittent,1806.0,every 2nd month,False
+HYD-082,Europe,1.0,1.469,erratic,1963.0,monthly,False
+HYD-082,India,2.059,0.049,intermittent,2782.0,every 2nd month,False
+HYD-082,Latin America,1.0,0.136,smooth,1461.0,monthly,False
+HYD-082,Middle East & Africa,1.091,0.302,smooth,509.0,yearly gap,False
+HYD-083,Asia Pacific,1.0,0.106,smooth,1098.0,monthly,False
+HYD-083,Europe,1.091,0.087,smooth,2060.0,yearly gap,False
+HYD-083,India,1.5,0.121,intermittent,1283.0,quarterly / 2-of-3,False
+HYD-083,Latin America,1.0,0.169,smooth,2642.0,monthly,False
+HYD-083,Middle East & Africa,1.944,0.196,intermittent,287.0,every 2nd month,False
+HYD-083,North America,2.692,0.163,intermittent,1069.0,irregular,False
+HYD-084,Asia Pacific,1.0,0.08,smooth,775.0,monthly,False
+HYD-084,Europe,1.091,0.082,smooth,637.0,yearly gap,False
+HYD-084,India,1.944,0.075,intermittent,1833.0,every 2nd month,False
+HYD-084,Middle East & Africa,1.0,0.223,smooth,608.0,monthly,False
+HYD-085,Asia Pacific,2.0,0.083,intermittent,1782.0,every 2nd month,False
+HYD-085,Europe,1.091,0.111,smooth,697.0,yearly gap,False
+HYD-085,India,1.0,0.144,smooth,1369.0,monthly,False
+HYD-085,Middle East & Africa,1.5,0.284,intermittent,975.0,quarterly / 2-of-3,False
+HYD-086,Asia Pacific,1.0,0.248,smooth,439.0,monthly,False
+HYD-086,India,1.0,0.143,smooth,1166.0,monthly,False
+HYD-086,Latin America,1.0,0.282,smooth,444.0,monthly,False
+HYD-086,Middle East & Africa,1.0,0.248,smooth,329.0,monthly,False
+HYD-086,North America,1.0,0.206,smooth,378.0,monthly,False
+HYD-087,Asia Pacific,2.0,0.096,intermittent,738.0,every 2nd month,False
+HYD-087,Europe,1.0,0.591,erratic,1595.0,monthly,False
+HYD-087,India,1.0,0.189,smooth,830.0,monthly,False
+HYD-087,Latin America,1.944,0.085,intermittent,1538.0,irregular,False
+HYD-087,Middle East & Africa,1.889,0.121,intermittent,307.0,irregular,False
+HYD-087,North America,3.0,0.085,intermittent,861.0,quarterly / 2-of-3,False
+HYD-088,Europe,1.5,0.189,intermittent,1591.0,quarterly / 2-of-3,False
+HYD-088,India,2.917,0.071,intermittent,649.0,irregular,False
+HYD-088,Latin America,1.091,0.198,smooth,2897.0,yearly gap,False
+HYD-088,Middle East & Africa,1.5,0.378,intermittent,390.0,quarterly / 2-of-3,False
+HYD-088,North America,2.833,0.066,intermittent,3448.0,irregular,False
+HYD-089,Asia Pacific,1.0,0.148,smooth,630.0,monthly,False
+HYD-089,Europe,1.0,0.111,smooth,544.0,monthly,False
+HYD-089,India,2.091,0.123,intermittent,913.0,every 2nd month,False
+HYD-089,Latin America,1.095,0.192,smooth,215.0,yearly gap,False
+HYD-089,Middle East & Africa,1.0,0.217,smooth,555.0,monthly,False
+HYD-089,North America,1.095,0.131,smooth,542.0,yearly gap,False
+PMP-001,Asia Pacific,1.0,0.116,smooth,1039.0,monthly,False
+PMP-001,Europe,1.091,0.085,smooth,776.0,yearly gap,False
+PMP-001,India,1.522,0.253,intermittent,283.0,quarterly / 2-of-3,False
+PMP-001,Latin America,2.0,0.087,intermittent,402.0,every 2nd month,False
+PMP-001,Middle East & Africa,1.0,0.226,smooth,444.0,monthly,False
+PMP-001,North America,1.0,0.658,erratic,1419.0,monthly,False
+PMP-002,Asia Pacific,1.091,0.115,smooth,1321.0,yearly gap,False
+PMP-002,Europe,1.091,0.149,smooth,676.0,yearly gap,False
+PMP-002,India,1.091,0.101,smooth,2590.0,yearly gap,False
+PMP-002,Latin America,1.091,0.251,smooth,995.0,yearly gap,False
+PMP-002,Middle East & Africa,1.5,0.237,intermittent,299.0,quarterly / 2-of-3,False
+PMP-002,North America,1.0,0.046,smooth,1963.0,monthly,False
+PMP-003,Asia Pacific,1.091,0.105,smooth,2856.0,yearly gap,False
+PMP-003,Europe,1.0,0.106,smooth,1970.0,monthly,False
+PMP-003,India,1.091,0.096,smooth,3438.0,yearly gap,False
+PMP-003,Latin America,1.0,0.141,smooth,1185.0,monthly,False
+PMP-003,Middle East & Africa,1.091,0.124,smooth,952.0,yearly gap,False
+PMP-003,North America,1.094,0.133,smooth,1373.0,every 2nd month,False
+PMP-004,Asia Pacific,1.0,0.077,smooth,2617.0,monthly,False
+PMP-004,Europe,1.091,0.222,smooth,6365.0,yearly gap,False
+PMP-004,India,1.0,0.081,smooth,3911.0,monthly,False
+PMP-004,Latin America,1.091,0.324,smooth,3359.0,yearly gap,False
+PMP-004,Middle East & Africa,1.458,0.207,intermittent,1692.0,quarterly / 2-of-3,False
+PMP-004,North America,1.091,0.131,smooth,2949.0,yearly gap,False
+PMP-005,Asia Pacific,1.0,0.103,smooth,2023.0,monthly,False
+PMP-005,Europe,1.091,0.097,smooth,1747.0,yearly gap,False
+PMP-005,India,1.0,0.084,smooth,2524.0,monthly,False
+PMP-005,Latin America,2.0,0.125,intermittent,1684.0,every 2nd month,False
+PMP-005,Middle East & Africa,1.458,0.627,lumpy,1535.0,irregular,False
+PMP-005,North America,2.0,0.034,intermittent,10194.0,every 2nd month,False
+PMP-006,Asia Pacific,1.091,0.113,smooth,1027.0,yearly gap,False
+PMP-006,Europe,2.0,0.044,intermittent,2558.0,every 2nd month,False
+PMP-006,India,1.944,0.141,intermittent,893.0,every 2nd month,False
+PMP-006,Latin America,1.091,0.12,smooth,1052.0,yearly gap,False
+PMP-006,Middle East & Africa,1.0,0.246,smooth,762.0,monthly,False
+PMP-006,North America,1.458,0.184,intermittent,2012.0,quarterly / 2-of-3,False
+PMP-007,Asia Pacific,1.0,0.075,smooth,2517.0,monthly,False
+PMP-007,Europe,1.091,0.127,smooth,1608.0,yearly gap,False
+PMP-007,India,1.0,0.053,smooth,5102.0,monthly,False
+PMP-007,Latin America,1.091,0.125,smooth,1960.0,yearly gap,False
+PMP-007,Middle East & Africa,1.0,0.191,smooth,1348.0,monthly,False
+PMP-007,North America,1.0,0.056,smooth,2150.0,monthly,False
+PMP-008,Asia Pacific,2.0,0.063,intermittent,1930.0,every 2nd month,False
+PMP-008,Europe,1.061,0.163,smooth,1404.0,monthly,False
+PMP-008,India,1.842,0.197,intermittent,803.0,irregular,False
+PMP-008,Latin America,1.0,0.13,smooth,698.0,monthly,False
+PMP-008,Middle East & Africa,1.0,0.231,smooth,549.0,monthly,False
+PMP-008,North America,1.091,0.217,smooth,1307.0,yearly gap,False
+PMP-009,Asia Pacific,1.0,0.056,smooth,6016.0,monthly,False
+PMP-009,Europe,2.0,0.111,intermittent,9140.0,every 2nd month,False
+PMP-009,India,1.0,0.123,smooth,6833.0,monthly,False
+PMP-009,Latin America,1.091,0.068,smooth,3869.0,yearly gap,False
+PMP-009,Middle East & Africa,1.091,0.155,smooth,5991.0,yearly gap,False
+PMP-009,North America,1.091,0.056,smooth,9201.0,yearly gap,False
+PMP-010,Asia Pacific,1.091,0.098,smooth,1840.0,yearly gap,False
+PMP-010,Europe,1.091,0.093,smooth,3510.0,yearly gap,False
+PMP-010,India,1.091,0.101,smooth,3502.0,yearly gap,False
+PMP-010,Latin America,1.091,0.088,smooth,1737.0,yearly gap,False
+PMP-010,Middle East & Africa,2.0,0.621,lumpy,1113.0,every 2nd month,False
+PMP-010,North America,1.091,0.073,smooth,1472.0,yearly gap,False
+PMP-011,Asia Pacific,1.094,0.133,smooth,1494.0,every 2nd month,False
+PMP-011,Europe,1.0,0.064,smooth,2580.0,monthly,False
+PMP-011,India,1.0,0.106,smooth,810.0,monthly,False
+PMP-011,Latin America,1.895,0.148,intermittent,802.0,every 2nd month,False
+PMP-011,Middle East & Africa,1.0,0.244,smooth,487.0,monthly,False
+PMP-011,North America,1.061,0.095,smooth,4466.0,yearly gap,False
+PMP-012,Asia Pacific,3.0,0.076,intermittent,1786.0,quarterly / 2-of-3,False
+PMP-012,Europe,1.091,0.05,smooth,3531.0,yearly gap,False
+PMP-012,India,1.091,0.122,smooth,1859.0,yearly gap,False
+PMP-012,Latin America,1.091,0.133,smooth,1366.0,yearly gap,False
+PMP-012,Middle East & Africa,3.0,0.039,intermittent,830.0,quarterly / 2-of-3,False
+PMP-012,North America,2.0,0.049,intermittent,4703.0,every 2nd month,False
+PMP-013,Asia Pacific,1.0,0.136,smooth,1954.0,monthly,False
+PMP-013,Europe,1.0,0.058,smooth,1306.0,monthly,False
+PMP-013,India,1.0,0.113,smooth,1087.0,monthly,False
+PMP-013,Latin America,1.091,0.142,smooth,531.0,yearly gap,False
+PMP-013,Middle East & Africa,1.0,0.134,smooth,545.0,monthly,False
+PMP-013,North America,1.091,0.113,smooth,1672.0,yearly gap,False
+PMP-014,Asia Pacific,1.0,0.073,smooth,1524.0,monthly,False
+PMP-014,Europe,1.944,0.058,intermittent,1302.0,irregular,False
+PMP-014,India,1.0,0.144,smooth,823.0,monthly,False
+PMP-014,Latin America,1.091,0.173,smooth,1559.0,yearly gap,False
+PMP-014,Middle East & Africa,1.0,0.184,smooth,1082.0,monthly,False
+PMP-014,North America,1.091,0.068,smooth,1797.0,yearly gap,False
+PMP-015,Asia Pacific,3.0,0.031,intermittent,6302.0,quarterly / 2-of-3,False
+PMP-015,Europe,1.094,0.108,smooth,2497.0,every 2nd month,False
+PMP-015,India,1.0,0.076,smooth,7330.0,monthly,False
+PMP-015,Latin America,1.091,0.116,smooth,1568.0,yearly gap,False
+PMP-015,Middle East & Africa,1.0,0.142,smooth,1487.0,monthly,False
+PMP-015,North America,1.094,0.063,smooth,6022.0,yearly gap,False
+PMP-016,Asia Pacific,1.5,0.263,intermittent,2933.0,quarterly / 2-of-3,False
+PMP-016,Europe,1.0,0.065,smooth,2731.0,monthly,False
+PMP-016,India,1.458,0.417,intermittent,1469.0,quarterly / 2-of-3,False
+PMP-016,Latin America,1.091,0.105,smooth,1360.0,yearly gap,False
+PMP-016,Middle East & Africa,1.0,0.14,smooth,794.0,monthly,False
+PMP-016,North America,1.0,0.048,smooth,2606.0,monthly,False
+PMP-018,Asia Pacific,2.0,0.066,intermittent,1853.0,every 2nd month,False
+PMP-018,Europe,1.0,0.135,smooth,1688.0,monthly,False
+PMP-018,India,1.0,0.126,smooth,1891.0,monthly,False
+PMP-018,Latin America,2.75,0.04,intermittent,1334.0,quarterly / 2-of-3,False
+PMP-018,Middle East & Africa,1.0,0.198,smooth,793.0,monthly,False
+PMP-018,North America,1.0,0.08,smooth,2088.0,monthly,False
+PMP-019,Europe,1.5,0.019,intermittent,31.0,short,False
+PMP-019,Middle East & Africa,1.0,0.61,erratic,25.0,short,False
+PMP-019,North America,1.0,0.489,smooth,37.0,short,False
+PMP-021,Asia Pacific,1.091,0.123,smooth,491.0,yearly gap,False
+PMP-021,Europe,1.091,0.092,smooth,1479.0,yearly gap,False
+PMP-021,India,1.0,0.101,smooth,1635.0,monthly,False
+PMP-021,Latin America,1.0,0.14,smooth,717.0,monthly,False
+PMP-021,Middle East & Africa,1.0,0.252,smooth,626.0,monthly,False
+PMP-022,Asia Pacific,1.0,0.083,smooth,1587.0,monthly,False
+PMP-022,India,1.5,0.054,intermittent,1305.0,irregular,True
+PMP-022,Middle East & Africa,1.0,0.151,smooth,976.0,monthly,False
+PMP-022,North America,1.0,0.093,smooth,982.0,monthly,False
+PMP-023,Asia Pacific,1.0,0.078,smooth,2417.0,monthly,False
+PMP-023,Europe,1.0,0.099,smooth,1189.0,monthly,False
+PMP-023,India,1.0,0.101,smooth,2139.0,monthly,False
+PMP-023,Latin America,1.0,0.078,smooth,1887.0,monthly,False
+PMP-023,Middle East & Africa,1.0,0.138,smooth,1087.0,monthly,False
+PMP-023,North America,1.0,0.716,erratic,1540.0,monthly,False
+PMP-024,Asia Pacific,1.0,0.111,smooth,1067.0,monthly,False
+PMP-024,Latin America,1.0,0.106,smooth,2601.0,monthly,False
+PMP-024,Middle East & Africa,1.5,0.217,intermittent,758.0,quarterly / 2-of-3,False
+PMP-024,North America,1.091,0.052,smooth,2369.0,yearly gap,False
+PMP-025,Europe,1.091,0.061,smooth,3040.0,yearly gap,False
+PMP-025,India,1.0,0.091,smooth,2892.0,monthly,False
+PMP-025,Latin America,1.0,0.135,smooth,2512.0,monthly,False
+PMP-025,Middle East & Africa,1.0,0.228,smooth,1574.0,monthly,False
+PMP-025,North America,1.0,0.523,erratic,1885.0,monthly,False
+PMP-026,Asia Pacific,1.0,0.115,smooth,1632.0,monthly,False
+PMP-026,Europe,1.094,0.562,erratic,1546.0,every 2nd month,False
+PMP-026,India,1.0,0.124,smooth,1509.0,monthly,False
+PMP-026,Latin America,1.094,0.106,smooth,1078.0,yearly gap,False
+PMP-026,Middle East & Africa,1.091,0.16,smooth,596.0,yearly gap,False
+PMP-026,North America,1.0,0.122,smooth,2255.0,monthly,False
+PMP-027,Europe,1.0,0.083,smooth,1941.0,monthly,False
+PMP-027,India,1.0,0.087,smooth,2877.0,monthly,False
+PMP-027,Latin America,1.0,0.078,smooth,2110.0,monthly,False
+PMP-027,Middle East & Africa,1.0,0.193,smooth,1390.0,monthly,False
+PMP-027,North America,1.0,0.057,smooth,2269.0,monthly,False
+PMP-028,Asia Pacific,1.889,0.073,intermittent,3061.0,irregular,False
+PMP-028,Europe,1.0,0.082,smooth,2482.0,monthly,False
+PMP-028,Latin America,1.522,0.248,intermittent,2476.0,quarterly / 2-of-3,False
+PMP-028,Middle East & Africa,1.0,0.197,smooth,1145.0,monthly,False
+PMP-028,North America,3.0,0.976,lumpy,2318.0,quarterly / 2-of-3,False
+PMP-029,Asia Pacific,1.091,0.117,smooth,1559.0,yearly gap,False
+PMP-029,India,1.0,0.11,smooth,1711.0,monthly,False
+PMP-029,Latin America,1.5,0.262,intermittent,1508.0,quarterly / 2-of-3,False
+PMP-029,Middle East & Africa,1.0,0.133,smooth,991.0,monthly,False
+PMP-030,Asia Pacific,3.0,0.02,intermittent,2373.0,quarterly / 2-of-3,False
+PMP-030,Europe,1.0,0.121,smooth,1886.0,monthly,False
+PMP-030,Latin America,1.0,0.087,smooth,2132.0,monthly,False
+PMP-030,Middle East & Africa,1.5,0.263,intermittent,882.0,quarterly / 2-of-3,False
+PMP-031,Asia Pacific,1.0,0.115,smooth,2309.0,monthly,False
+PMP-031,Europe,3.091,0.053,intermittent,3387.0,irregular,False
+PMP-031,India,1.0,0.099,smooth,1649.0,monthly,False
+PMP-031,Latin America,1.0,0.078,smooth,3031.0,monthly,False
+PMP-031,Middle East & Africa,1.0,0.162,smooth,1163.0,monthly,False
+PMP-031,North America,2.0,0.096,intermittent,2345.0,every 2nd month,False
+PMP-032,Europe,1.061,0.076,smooth,2532.0,yearly gap,False
+PMP-032,India,1.0,0.116,smooth,1735.0,monthly,False
+PMP-032,Latin America,1.091,0.102,smooth,1682.0,yearly gap,False
+PMP-032,Middle East & Africa,3.0,0.041,intermittent,765.0,quarterly / 2-of-3,False
+PMP-032,North America,1.091,0.049,smooth,1486.0,yearly gap,False
+PMP-033,Asia Pacific,1.0,0.091,smooth,750.0,monthly,False
+PMP-033,India,1.478,0.224,intermittent,1766.0,irregular,False
+PMP-033,Middle East & Africa,1.091,0.114,smooth,601.0,yearly gap,False
+PMP-033,North America,1.0,0.097,smooth,1893.0,monthly,False
+PMP-034,Europe,2.0,0.024,intermittent,1648.0,every 2nd month,False
+PMP-034,India,1.0,0.066,smooth,3256.0,monthly,False
+PMP-034,Middle East & Africa,1.091,0.165,smooth,561.0,yearly gap,False
+PMP-034,North America,1.091,0.071,smooth,1775.0,yearly gap,False
+PMP-035,Asia Pacific,1.0,0.092,smooth,1546.0,monthly,False
+PMP-035,Europe,1.0,0.126,smooth,1168.0,monthly,False
+PMP-035,India,1.091,0.11,smooth,1420.0,yearly gap,False
+PMP-035,Latin America,1.545,0.406,intermittent,1229.0,quarterly / 2-of-3,False
+PMP-035,Middle East & Africa,1.944,0.106,intermittent,1326.0,irregular,False
+PMP-035,North America,1.0,0.105,smooth,2517.0,monthly,False
+PMP-036,Asia Pacific,1.091,0.091,smooth,1802.0,yearly gap,False
+PMP-036,Europe,1.0,0.078,smooth,2566.0,monthly,False
+PMP-036,India,1.0,0.138,smooth,844.0,monthly,False
+PMP-036,Latin America,1.0,0.115,smooth,4708.0,monthly,False
+PMP-036,North America,1.091,0.273,smooth,2615.0,yearly gap,False
+PMP-037,Asia Pacific,1.0,0.159,smooth,1067.0,monthly,False
+PMP-037,Europe,1.091,0.055,smooth,1861.0,yearly gap,False
+PMP-037,India,3.0,0.085,intermittent,3772.0,quarterly / 2-of-3,False
+PMP-037,Latin America,1.091,0.11,smooth,1077.0,yearly gap,False
+PMP-037,Middle East & Africa,2.0,0.09,intermittent,461.0,every 2nd month,False
+PMP-038,Asia Pacific,1.094,0.097,smooth,2470.0,yearly gap,False
+PMP-038,Europe,2.0,0.075,intermittent,2957.0,every 2nd month,False
+PMP-038,India,1.0,0.139,smooth,2237.0,monthly,False
+PMP-038,Middle East & Africa,1.0,0.216,smooth,799.0,monthly,False
+PMP-039,Europe,3.0,0.051,intermittent,1591.0,quarterly / 2-of-3,False
+PMP-039,Latin America,1.0,0.114,smooth,1929.0,monthly,False
+PMP-039,Middle East & Africa,1.0,0.2,smooth,477.0,monthly,False
+PMP-039,North America,2.0,0.101,intermittent,1806.0,every 2nd month,False
+PMP-040,Asia Pacific,1.0,0.08,smooth,2082.0,monthly,False
+PMP-040,Europe,1.091,0.089,smooth,1338.0,yearly gap,False
+PMP-040,India,1.0,0.139,smooth,582.0,monthly,False
+PMP-040,Latin America,1.091,0.121,smooth,2796.0,yearly gap,False
+PMP-040,Middle East & Africa,1.5,0.397,intermittent,443.0,quarterly / 2-of-3,False
+PMP-040,North America,1.0,0.09,smooth,1435.0,monthly,False
+PMP-041,Asia Pacific,2.0,0.091,intermittent,949.0,every 2nd month,False
+PMP-041,India,2.0,0.086,intermittent,2080.0,every 2nd month,False
+PMP-041,Latin America,1.0,0.085,smooth,1448.0,monthly,False
+PMP-041,Middle East & Africa,1.5,0.348,intermittent,725.0,quarterly / 2-of-3,False
+PMP-041,North America,1.0,0.048,smooth,1269.0,monthly,False
+PMP-042,Asia Pacific,1.0,0.086,smooth,2042.0,monthly,False
+PMP-042,Europe,1.0,0.082,smooth,1237.0,monthly,False
+PMP-042,Latin America,1.091,0.106,smooth,1155.0,yearly gap,False
+PMP-042,Middle East & Africa,2.0,0.19,intermittent,519.0,every 2nd month,False
+PMP-043,Asia Pacific,1.0,0.058,smooth,1973.0,monthly,False
+PMP-043,Europe,2.0,0.068,intermittent,3032.0,every 2nd month,False
+PMP-043,India,1.0,0.077,smooth,1457.0,monthly,False
+PMP-043,Latin America,1.0,0.076,smooth,1829.0,monthly,False
+PMP-043,Middle East & Africa,1.0,0.184,smooth,1301.0,monthly,False
+PMP-043,North America,1.5,0.15,intermittent,2389.0,quarterly / 2-of-3,False
+PMP-044,Asia Pacific,1.0,0.127,smooth,1458.0,monthly,False
+PMP-044,Europe,1.0,0.08,smooth,1653.0,monthly,False
+PMP-044,India,1.0,0.067,smooth,3174.0,monthly,False
+PMP-044,Latin America,1.0,0.198,smooth,1668.0,monthly,False
+PMP-044,Middle East & Africa,1.029,0.859,erratic,1189.0,monthly,False
+PMP-045,Asia Pacific,3.0,0.047,intermittent,2601.0,quarterly / 2-of-3,False
+PMP-045,India,1.0,0.089,smooth,1101.0,monthly,False
+PMP-045,Latin America,1.091,0.353,smooth,2019.0,yearly gap,False
+PMP-045,Middle East & Africa,2.0,0.096,intermittent,837.0,every 2nd month,False
+PMP-045,North America,2.917,0.058,intermittent,1549.0,irregular,False
+PMP-046,Asia Pacific,1.5,0.172,intermittent,1246.0,quarterly / 2-of-3,False
+PMP-046,Europe,1.091,0.047,smooth,1513.0,yearly gap,False
+PMP-046,India,1.5,0.162,intermittent,1272.0,quarterly / 2-of-3,False
+PMP-046,Middle East & Africa,1.0,0.162,smooth,717.0,monthly,False
+PMP-046,North America,1.091,0.104,smooth,793.0,yearly gap,False
+PMP-047,Asia Pacific,1.0,0.07,smooth,1136.0,monthly,False
+PMP-047,Europe,1.0,0.531,erratic,2180.0,monthly,False
+PMP-047,India,1.0,0.143,smooth,1404.0,monthly,False
+PMP-047,Latin America,1.0,0.141,smooth,1710.0,monthly,False
+PMP-047,Middle East & Africa,1.0,1.811,erratic,896.0,monthly,False
+PMP-047,North America,1.091,0.062,smooth,2021.0,yearly gap,False
+PMP-048,Asia Pacific,1.0,0.105,smooth,939.0,monthly,False
+PMP-048,Europe,1.091,0.06,smooth,2198.0,yearly gap,False
+PMP-048,India,1.458,0.254,intermittent,1973.0,quarterly / 2-of-3,False
+PMP-048,Latin America,1.0,0.084,smooth,1299.0,monthly,False
+PMP-048,Middle East & Africa,1.0,0.136,smooth,694.0,monthly,False
+PMP-048,North America,1.091,0.069,smooth,3589.0,yearly gap,False
+PMP-049,Asia Pacific,1.0,0.146,smooth,1037.0,monthly,False
+PMP-049,India,1.0,0.085,smooth,2199.0,monthly,False
+PMP-049,Latin America,1.0,0.075,smooth,2654.0,monthly,False
+PMP-049,Middle East & Africa,1.0,0.175,smooth,1025.0,monthly,False
+PMP-050,Asia Pacific,1.0,0.33,smooth,1416.0,monthly,False
+PMP-050,Europe,1.0,0.118,smooth,1098.0,monthly,False
+PMP-050,India,1.458,0.227,intermittent,1424.0,irregular,False
+PMP-050,Latin America,2.0,0.122,intermittent,917.0,every 2nd month,False
+PMP-050,Middle East & Africa,2.917,0.144,intermittent,978.0,quarterly / 2-of-3,False
+PMP-050,North America,1.0,0.107,smooth,1271.0,monthly,False
+PMP-051,Asia Pacific,1.0,0.094,smooth,1170.0,monthly,False
+PMP-051,Europe,1.094,0.08,smooth,1049.0,yearly gap,False
+PMP-051,India,3.0,0.089,intermittent,1701.0,quarterly / 2-of-3,False
+PMP-051,Middle East & Africa,1.5,0.281,intermittent,414.0,quarterly / 2-of-3,False
+PMP-051,North America,1.091,0.085,smooth,1275.0,yearly gap,False
+PMP-052,Asia Pacific,2.917,0.063,intermittent,1368.0,quarterly / 2-of-3,False
+PMP-052,Europe,1.5,0.304,intermittent,1991.0,quarterly / 2-of-3,False
+PMP-052,India,1.0,0.118,smooth,1135.0,monthly,False
+PMP-052,Latin America,2.0,0.112,intermittent,3767.0,every 2nd month,False
+PMP-052,Middle East & Africa,1.0,0.183,smooth,1788.0,monthly,False
+PMP-052,North America,1.0,0.062,smooth,1843.0,monthly,False
+PMP-053,Europe,2.0,0.133,intermittent,3147.0,every 2nd month,False
+PMP-053,India,1.091,0.772,erratic,1798.0,yearly gap,False
+PMP-053,Latin America,2.917,0.113,intermittent,2096.0,irregular,False
+PMP-053,Middle East & Africa,1.029,0.167,smooth,763.0,monthly,False
+PMP-053,North America,3.0,0.099,intermittent,1400.0,quarterly / 2-of-3,False
+PMP-054,Europe,1.0,0.084,smooth,3078.0,monthly,False
+PMP-054,India,1.0,0.077,smooth,2023.0,monthly,False
+PMP-054,Middle East & Africa,1.091,0.155,smooth,358.0,yearly gap,False
+PMP-054,North America,2.0,0.057,intermittent,2005.0,every 2nd month,False
+PMP-055,Asia Pacific,1.0,0.257,smooth,3017.0,monthly,False
+PMP-055,Europe,3.0,0.076,intermittent,1434.0,quarterly / 2-of-3,False
+PMP-055,Latin America,1.0,0.163,smooth,935.0,monthly,False
+PMP-055,Middle East & Africa,1.091,0.143,smooth,1664.0,yearly gap,False
+PMP-056,Asia Pacific,2.917,0.094,intermittent,1215.0,quarterly / 2-of-3,False
+PMP-056,Europe,1.0,0.083,smooth,2656.0,monthly,False
+PMP-056,Latin America,1.0,0.115,smooth,1649.0,monthly,False
+PMP-056,North America,1.5,0.218,intermittent,2389.0,quarterly / 2-of-3,False
+PMP-057,Asia Pacific,1.091,0.106,smooth,1044.0,yearly gap,False
+PMP-057,Europe,1.094,0.259,smooth,3006.0,every 2nd month,False
+PMP-057,India,1.0,0.107,smooth,1236.0,monthly,False
+PMP-057,Latin America,1.0,1.228,erratic,1018.0,monthly,False
+PMP-057,Middle East & Africa,1.091,0.194,smooth,551.0,yearly gap,False
+PMP-057,North America,1.0,0.124,smooth,1519.0,monthly,False
+PMP-058,Asia Pacific,2.0,0.076,intermittent,1040.0,every 2nd month,False
+PMP-058,Europe,1.0,0.202,smooth,2628.0,monthly,False
+PMP-058,India,1.0,0.106,smooth,2279.0,monthly,False
+PMP-058,Latin America,1.0,0.392,smooth,2512.0,monthly,False
+PMP-058,Middle East & Africa,3.0,0.128,intermittent,682.0,quarterly / 2-of-3,False
+PMP-058,North America,2.917,0.056,intermittent,2725.0,quarterly / 2-of-3,False
+PMP-059,Asia Pacific,1.0,0.114,smooth,1858.0,monthly,False
+PMP-059,Europe,2.0,0.093,intermittent,1942.0,every 2nd month,False
+PMP-059,India,1.5,0.277,intermittent,1620.0,quarterly / 2-of-3,False
+PMP-059,Latin America,1.091,0.095,smooth,1165.0,yearly gap,False
+PMP-059,Middle East & Africa,2.0,0.114,intermittent,834.0,every 2nd month,False
+PMP-059,North America,1.0,0.271,smooth,1500.0,monthly,False
+PMP-060,Asia Pacific,1.0,0.073,smooth,3705.0,monthly,False
+PMP-060,Europe,1.091,0.111,smooth,1844.0,yearly gap,False
+PMP-060,Latin America,1.0,0.086,smooth,1876.0,monthly,False
+PMP-060,Middle East & Africa,2.833,0.048,intermittent,813.0,irregular,False
+PMP-061,Asia Pacific,1.0,0.072,smooth,1496.0,monthly,False
+PMP-061,Europe,2.0,0.089,intermittent,1240.0,every 2nd month,False
+PMP-061,India,1.0,0.111,smooth,2921.0,monthly,False
+PMP-061,Latin America,1.094,0.131,smooth,2062.0,yearly gap,False
+PMP-061,Middle East & Africa,1.0,0.155,smooth,1128.0,monthly,False
+PMP-061,North America,1.094,0.067,smooth,1495.0,yearly gap,False
+PMP-062,Asia Pacific,2.0,0.054,intermittent,1813.0,every 2nd month,False
+PMP-062,Europe,1.0,0.101,smooth,1585.0,monthly,False
+PMP-062,India,2.0,0.107,intermittent,2264.0,every 2nd month,False
+PMP-062,Latin America,1.0,0.296,smooth,2423.0,monthly,False
+PMP-062,Middle East & Africa,1.0,0.162,smooth,1844.0,monthly,False
+PMP-062,North America,1.0,0.085,smooth,1217.0,monthly,False
+PMP-063,Asia Pacific,1.0,0.119,smooth,1661.0,monthly,False
+PMP-063,Europe,1.0,0.119,smooth,2098.0,monthly,False
+PMP-063,India,1.0,0.181,smooth,1442.0,monthly,False
+PMP-063,Latin America,1.091,0.183,smooth,1852.0,yearly gap,False
+PMP-063,Middle East & Africa,1.417,0.156,intermittent,1106.0,irregular,False
+PMP-063,North America,1.5,0.223,intermittent,1004.0,quarterly / 2-of-3,False
+PMP-064,Asia Pacific,1.0,0.096,smooth,1250.0,monthly,False
+PMP-064,Europe,2.75,0.072,intermittent,3119.0,quarterly / 2-of-3,False
+PMP-064,India,1.091,0.155,smooth,521.0,yearly gap,False
+PMP-064,Middle East & Africa,1.091,0.102,smooth,846.0,yearly gap,False
+PMP-064,North America,1.522,0.156,intermittent,963.0,irregular,False
+PMP-065,India,1.094,0.077,smooth,1832.0,every 2nd month,False
+PMP-065,Latin America,1.0,0.076,smooth,2431.0,monthly,False
+PMP-065,Middle East & Africa,1.091,0.138,smooth,561.0,yearly gap,False
+PMP-065,North America,1.0,0.095,smooth,2628.0,monthly,False
+PMP-066,Asia Pacific,1.0,0.108,smooth,1961.0,monthly,False
+PMP-066,Europe,3.0,0.041,intermittent,2614.0,quarterly / 2-of-3,False
+PMP-066,India,1.478,0.127,intermittent,2520.0,irregular,False
+PMP-066,Latin America,1.0,0.095,smooth,2396.0,monthly,False
+PMP-066,Middle East & Africa,1.0,0.224,smooth,675.0,monthly,False
+PMP-066,North America,1.0,0.091,smooth,2315.0,monthly,False
+PMP-067,Asia Pacific,1.0,0.091,smooth,2912.0,monthly,False
+PMP-067,Latin America,1.0,0.091,smooth,1188.0,monthly,False
+PMP-067,Middle East & Africa,1.091,0.201,smooth,592.0,yearly gap,False
+PMP-067,North America,1.0,0.061,smooth,1681.0,monthly,False
+PMP-068,Asia Pacific,2.0,0.092,intermittent,1652.0,every 2nd month,False
+PMP-068,Europe,2.0,0.054,intermittent,1368.0,every 2nd month,False
+PMP-068,India,1.0,0.109,smooth,1457.0,monthly,False
+PMP-068,Latin America,1.944,0.099,intermittent,3493.0,every 2nd month,False
+PMP-068,North America,1.0,0.065,smooth,1877.0,monthly,False
+PMP-069,Asia Pacific,1.0,0.125,smooth,1405.0,monthly,False
+PMP-069,Europe,1.091,0.08,smooth,1661.0,yearly gap,False
+PMP-069,India,1.5,0.264,intermittent,1492.0,quarterly / 2-of-3,False
+PMP-069,Latin America,1.094,0.178,smooth,2667.0,yearly gap,False
+PMP-069,Middle East & Africa,1.0,0.176,smooth,892.0,monthly,False
+PMP-070,Asia Pacific,1.5,0.161,intermittent,3283.0,quarterly / 2-of-3,False
+PMP-070,India,2.0,0.066,intermittent,2991.0,every 2nd month,False
+PMP-070,Latin America,1.0,0.184,smooth,1288.0,monthly,False
+PMP-070,Middle East & Africa,1.0,0.169,smooth,1133.0,monthly,False
+PMP-071,Europe,1.091,0.138,smooth,1771.0,yearly gap,False
+PMP-071,India,1.091,0.165,smooth,2160.0,yearly gap,False
+PMP-071,Latin America,1.0,0.348,smooth,4209.0,monthly,False
+PMP-071,Middle East & Africa,2.917,0.124,intermittent,650.0,quarterly / 2-of-3,False
+PMP-071,North America,1.0,0.32,smooth,2241.0,monthly,False
+PMP-072,Asia Pacific,2.917,0.07,intermittent,1768.0,quarterly / 2-of-3,False
+PMP-072,Europe,1.0,0.168,smooth,775.0,monthly,False
+PMP-072,India,1.061,0.198,smooth,1558.0,monthly,False
+PMP-072,Latin America,1.5,0.205,intermittent,2216.0,quarterly / 2-of-3,False
+PMP-072,Middle East & Africa,1.0,0.174,smooth,2189.0,monthly,False
+PMP-072,North America,1.458,0.165,intermittent,3542.0,irregular,False
+PMP-073,Asia Pacific,1.478,0.299,intermittent,878.0,quarterly / 2-of-3,False
+PMP-073,India,2.909,0.16,intermittent,905.0,irregular,False
+PMP-073,Middle East & Africa,2.125,0.221,intermittent,869.0,every 2nd month,False
+PMP-073,North America,1.0,0.379,smooth,2132.0,monthly,False
+PMP-074,Asia Pacific,1.091,0.592,erratic,1718.0,yearly gap,False
+PMP-074,India,1.0,0.091,smooth,4259.0,monthly,False
+PMP-074,Latin America,3.0,0.115,intermittent,2056.0,quarterly / 2-of-3,False
+PMP-074,North America,1.091,0.106,smooth,2430.0,yearly gap,False
+PMP-075,Asia Pacific,1.0,0.102,smooth,2243.0,monthly,False
+PMP-075,Europe,1.0,0.121,smooth,2259.0,monthly,False
+PMP-075,India,1.0,0.1,smooth,1932.0,monthly,False
+PMP-075,Latin America,1.0,0.088,smooth,1188.0,monthly,False
+PMP-075,Middle East & Africa,2.833,0.066,intermittent,448.0,irregular,False
+PMP-075,North America,1.0,0.089,smooth,2062.0,monthly,False
+PMP-076,India,1.5,0.071,intermittent,1042.0,irregular,True
+PMP-076,Latin America,1.0,0.097,smooth,906.0,monthly,False
+PMP-076,Middle East & Africa,2.0,0.183,intermittent,1103.0,every 2nd month,False
+PMP-076,North America,1.0,0.048,smooth,2341.0,monthly,False
+PMP-077,Asia Pacific,1.091,0.097,smooth,2500.0,yearly gap,False
+PMP-077,Europe,1.091,0.133,smooth,2722.0,yearly gap,False
+PMP-077,Latin America,1.0,0.111,smooth,1960.0,monthly,False
+PMP-077,Middle East & Africa,1.0,0.097,smooth,1208.0,monthly,False
+PMP-077,North America,1.0,0.4,smooth,1748.0,monthly,False
+PMP-078,Asia Pacific,1.0,0.118,smooth,984.0,monthly,False
+PMP-078,Europe,3.0,0.055,intermittent,2379.0,quarterly / 2-of-3,False
+PMP-078,Latin America,1.091,0.093,smooth,1546.0,yearly gap,False
+PMP-078,Middle East & Africa,1.0,0.085,smooth,800.0,monthly,False
+PMP-079,Asia Pacific,1.0,0.072,smooth,1894.0,monthly,False
+PMP-079,Europe,1.091,0.09,smooth,2034.0,yearly gap,False
+PMP-079,Latin America,2.0,0.162,intermittent,1590.0,every 2nd month,False
+PMP-079,Middle East & Africa,3.0,0.17,intermittent,1289.0,quarterly / 2-of-3,False
+PMP-079,North America,1.0,0.09,smooth,1980.0,monthly,False
+PMP-080,Asia Pacific,1.094,0.106,smooth,1793.0,yearly gap,False
+PMP-080,India,1.0,0.133,smooth,1875.0,monthly,False
+PMP-080,Latin America,1.0,0.132,smooth,1475.0,monthly,False
+PMP-080,North America,1.0,0.097,smooth,1450.0,monthly,False
+PMP-081,Asia Pacific,1.0,0.552,erratic,1501.0,monthly,False
+PMP-081,Europe,1.0,0.255,smooth,2732.0,monthly,False
+PMP-081,India,2.917,0.074,intermittent,1042.0,quarterly / 2-of-3,False
+PMP-081,Latin America,1.522,0.224,intermittent,1894.0,quarterly / 2-of-3,False
+PMP-081,Middle East & Africa,1.0,0.29,smooth,783.0,monthly,False
+PMP-081,North America,1.0,0.056,smooth,1525.0,monthly,False
+PMP-082,Asia Pacific,1.0,0.073,smooth,1244.0,monthly,False
+PMP-082,Europe,2.0,0.148,intermittent,2058.0,irregular,False
+PMP-082,India,1.091,0.173,smooth,1598.0,yearly gap,False
+PMP-082,Latin America,1.0,0.179,smooth,2577.0,monthly,False
+PMP-082,Middle East & Africa,1.0,0.139,smooth,624.0,monthly,False
+PMP-082,North America,1.5,0.433,intermittent,1640.0,quarterly / 2-of-3,False
+PMP-083,Asia Pacific,1.5,0.216,intermittent,2781.0,quarterly / 2-of-3,False
+PMP-083,Europe,1.094,0.062,smooth,3305.0,yearly gap,False
+PMP-083,India,1.091,0.127,smooth,1882.0,yearly gap,False
+PMP-083,Latin America,1.0,0.129,smooth,3222.0,monthly,False
+PMP-083,North America,1.0,0.127,smooth,1573.0,monthly,False
+PMP-084,Asia Pacific,1.0,0.057,smooth,3063.0,monthly,False
+PMP-084,Europe,1.061,0.09,smooth,1779.0,yearly gap,False
+PMP-084,Latin America,1.0,0.181,smooth,1236.0,monthly,False
+PMP-084,North America,1.0,0.356,smooth,1677.0,monthly,False
+PMP-085,Asia Pacific,1.0,0.096,smooth,1962.0,monthly,False
+PMP-085,Europe,1.0,0.065,smooth,1112.0,monthly,False
+PMP-085,India,1.5,0.137,intermittent,2866.0,quarterly / 2-of-3,False
+PMP-085,Latin America,1.091,0.123,smooth,1520.0,yearly gap,False
+PMP-085,Middle East & Africa,2.0,0.079,intermittent,1424.0,every 2nd month,False
+PMP-085,North America,3.0,0.032,intermittent,1369.0,quarterly / 2-of-3,False
+PMP-086,Asia Pacific,1.091,0.115,smooth,1151.0,yearly gap,False
+PMP-086,Europe,1.0,0.072,smooth,2264.0,monthly,False
+PMP-086,India,1.091,0.089,smooth,1892.0,yearly gap,False
+PMP-086,Latin America,3.0,0.181,intermittent,1371.0,quarterly / 2-of-3,False
+PMP-087,Asia Pacific,1.0,0.132,smooth,1560.0,monthly,False
+PMP-087,Europe,1.0,0.074,smooth,1471.0,monthly,False
+PMP-087,Latin America,1.0,0.103,smooth,3578.0,monthly,False
+PMP-087,Middle East & Africa,1.0,0.167,smooth,488.0,monthly,False
+PMP-087,North America,1.0,0.044,smooth,2051.0,monthly,False
+PTC-001,Asia Pacific,1.125,0.207,smooth,214.0,irregular,False
+PTC-001,Europe,1.091,0.092,smooth,802.0,yearly gap,False
+PTC-001,India,1.091,0.154,smooth,285.0,yearly gap,False
+PTC-001,Latin America,2.0,0.122,intermittent,379.0,every 2nd month,False
+PTC-001,Middle East & Africa,1.0,0.235,smooth,483.0,monthly,False
+PTC-001,North America,1.061,0.188,smooth,319.0,yearly gap,False
+PTC-002,Asia Pacific,1.0,0.609,erratic,2931.0,monthly,False
+PTC-002,Europe,1.061,0.084,smooth,1276.0,monthly,False
+PTC-002,India,1.091,0.197,smooth,1478.0,yearly gap,False
+PTC-002,Latin America,1.091,0.114,smooth,1375.0,yearly gap,False
+PTC-002,Middle East & Africa,1.0,0.118,smooth,973.0,monthly,False
+PTC-002,North America,3.6,0.048,intermittent,2278.0,irregular,True
+PTC-003,Asia Pacific,1.091,0.435,smooth,1880.0,yearly gap,False
+PTC-003,Europe,1.636,0.077,intermittent,2787.0,irregular,True
+PTC-003,India,1.5,0.268,intermittent,1699.0,quarterly / 2-of-3,False
+PTC-003,Latin America,1.0,0.185,smooth,706.0,monthly,False
+PTC-003,Middle East & Africa,1.0,0.111,smooth,1371.0,monthly,False
+PTC-003,North America,1.091,0.122,smooth,1925.0,yearly gap,False
+PTC-004,Asia Pacific,3.0,0.063,intermittent,1176.0,quarterly / 2-of-3,False
+PTC-004,Europe,1.0,0.097,smooth,1753.0,monthly,False
+PTC-004,India,1.091,0.14,smooth,745.0,yearly gap,False
+PTC-004,Latin America,1.094,0.17,smooth,569.0,every 2nd month,False
+PTC-004,Middle East & Africa,1.091,0.182,smooth,657.0,yearly gap,False
+PTC-004,North America,1.091,0.186,smooth,1212.0,yearly gap,False
+PTC-005,Asia Pacific,1.0,0.078,smooth,1741.0,monthly,False
+PTC-005,Europe,1.091,0.076,smooth,1583.0,yearly gap,False
+PTC-005,India,2.0,0.055,intermittent,2816.0,every 2nd month,False
+PTC-005,Latin America,1.091,0.169,smooth,238.0,yearly gap,False
+PTC-005,Middle East & Africa,1.091,0.162,smooth,1576.0,yearly gap,False
+PTC-005,North America,1.091,0.063,smooth,3969.0,yearly gap,False
+PTC-006,Asia Pacific,1.5,0.173,intermittent,2732.0,quarterly / 2-of-3,False
+PTC-006,Europe,1.091,0.066,smooth,5718.0,yearly gap,False
+PTC-006,India,1.0,0.045,smooth,8879.0,monthly,False
+PTC-006,Latin America,1.944,0.141,intermittent,1138.0,irregular,False
+PTC-006,Middle East & Africa,2.0,0.086,intermittent,1374.0,every 2nd month,False
+PTC-006,North America,1.0,0.034,smooth,4245.0,monthly,False
+PTC-007,Asia Pacific,1.0,0.101,smooth,1880.0,monthly,False
+PTC-007,Europe,1.0,0.098,smooth,1330.0,monthly,False
+PTC-007,India,1.091,0.12,smooth,1137.0,yearly gap,False
+PTC-007,Latin America,1.061,0.17,smooth,570.0,monthly,False
+PTC-007,Middle East & Africa,1.091,0.16,smooth,667.0,yearly gap,False
+PTC-007,North America,2.0,0.06,intermittent,2014.0,every 2nd month,False
+PTC-008,Asia Pacific,1.0,0.064,smooth,1461.0,monthly,False
+PTC-008,Europe,2.059,0.125,intermittent,1285.0,every 2nd month,False
+PTC-008,India,1.091,0.19,smooth,1505.0,yearly gap,False
+PTC-008,Latin America,1.091,0.107,smooth,864.0,yearly gap,False
+PTC-008,Middle East & Africa,1.0,0.203,smooth,822.0,monthly,False
+PTC-008,North America,1.094,0.108,smooth,872.0,yearly gap,False
+PTC-009,Asia Pacific,1.0,0.078,smooth,1174.0,monthly,False
+PTC-009,Europe,1.091,0.059,smooth,1101.0,yearly gap,False
+PTC-009,India,1.091,0.229,smooth,330.0,yearly gap,False
+PTC-009,Latin America,1.091,0.163,smooth,847.0,yearly gap,False
+PTC-009,Middle East & Africa,1.0,0.129,smooth,607.0,monthly,False
+PTC-009,North America,1.091,0.082,smooth,912.0,yearly gap,False
+PTC-010,Asia Pacific,1.062,1.278,erratic,704.0,monthly,False
+PTC-010,Europe,1.944,0.148,intermittent,419.0,irregular,False
+PTC-010,India,1.091,0.218,smooth,402.0,yearly gap,False
+PTC-010,Latin America,1.167,0.393,smooth,91.0,quarterly / 2-of-3,False
+PTC-010,Middle East & Africa,1.059,0.237,smooth,131.0,monthly,False
+PTC-010,North America,1.091,0.119,smooth,354.0,yearly gap,False
+PTC-011,Asia Pacific,1.0,0.276,smooth,6391.0,monthly,False
+PTC-011,Europe,1.091,0.038,smooth,3432.0,yearly gap,False
+PTC-011,India,1.091,0.097,smooth,2949.0,yearly gap,False
+PTC-011,Latin America,1.091,0.092,smooth,2189.0,yearly gap,False
+PTC-011,Middle East & Africa,1.091,0.135,smooth,2966.0,yearly gap,False
+PTC-011,North America,1.091,0.057,smooth,4354.0,yearly gap,False
+PTC-012,Asia Pacific,1.0,0.054,smooth,1966.0,monthly,False
+PTC-012,Europe,1.5,0.235,intermittent,1617.0,quarterly / 2-of-3,False
+PTC-012,India,1.0,0.15,smooth,1784.0,monthly,False
+PTC-012,Latin America,1.091,0.133,smooth,434.0,yearly gap,False
+PTC-012,Middle East & Africa,1.0,0.278,smooth,537.0,monthly,False
+PTC-012,North America,3.0,0.049,intermittent,1956.0,quarterly / 2-of-3,False
+PTC-013,Asia Pacific,1.091,0.085,smooth,1294.0,yearly gap,False
+PTC-013,Europe,2.833,0.075,intermittent,783.0,irregular,False
+PTC-013,India,1.091,0.109,smooth,1541.0,yearly gap,False
+PTC-013,Latin America,1.091,0.168,smooth,363.0,yearly gap,False
+PTC-013,Middle East & Africa,1.5,0.278,intermittent,305.0,quarterly / 2-of-3,False
+PTC-013,North America,1.0,0.119,smooth,851.0,monthly,False
+PTC-014,Asia Pacific,1.458,0.251,intermittent,1235.0,quarterly / 2-of-3,False
+PTC-014,Europe,1.091,0.084,smooth,1452.0,yearly gap,False
+PTC-014,India,1.091,0.164,smooth,1207.0,yearly gap,False
+PTC-014,Latin America,1.091,0.166,smooth,617.0,yearly gap,False
+PTC-014,Middle East & Africa,1.0,0.212,smooth,294.0,monthly,False
+PTC-014,North America,1.091,0.169,smooth,668.0,yearly gap,False
+PTC-015,Asia Pacific,1.094,0.307,smooth,1332.0,yearly gap,False
+PTC-015,Europe,1.5,0.168,intermittent,991.0,quarterly / 2-of-3,False
+PTC-015,India,1.0,0.108,smooth,697.0,monthly,False
+PTC-015,Latin America,1.5,0.278,intermittent,332.0,quarterly / 2-of-3,False
+PTC-015,Middle East & Africa,1.0,0.543,erratic,294.0,monthly,False
+PTC-015,North America,1.091,0.133,smooth,762.0,yearly gap,False
+PTC-016,Asia Pacific,1.944,0.083,intermittent,2819.0,every 2nd month,False
+PTC-016,Europe,1.478,0.148,intermittent,1783.0,irregular,False
+PTC-016,India,1.091,0.102,smooth,2731.0,yearly gap,False
+PTC-016,Latin America,1.0,0.145,smooth,970.0,monthly,False
+PTC-016,Middle East & Africa,2.0,0.1,intermittent,527.0,every 2nd month,False
+PTC-016,North America,2.917,0.052,intermittent,2868.0,quarterly / 2-of-3,False
+PTC-017,Asia Pacific,2.917,0.041,intermittent,1832.0,irregular,False
+PTC-017,Europe,1.091,0.054,smooth,2108.0,yearly gap,False
+PTC-017,India,1.0,0.075,smooth,2950.0,monthly,False
+PTC-017,Latin America,1.0,0.208,smooth,1886.0,monthly,False
+PTC-017,Middle East & Africa,1.0,0.199,smooth,1404.0,monthly,False
+PTC-017,North America,1.0,0.072,smooth,4955.0,monthly,False
+PTC-018,Asia Pacific,1.091,0.114,smooth,815.0,yearly gap,False
+PTC-018,Europe,1.0,0.051,smooth,2836.0,monthly,False
+PTC-018,India,1.0,0.091,smooth,2656.0,monthly,False
+PTC-018,Latin America,1.5,0.22,intermittent,954.0,quarterly / 2-of-3,False
+PTC-018,Middle East & Africa,1.0,0.17,smooth,978.0,monthly,False
+PTC-018,North America,1.091,0.079,smooth,3501.0,yearly gap,False
+PTC-019,Asia Pacific,1.5,0.245,intermittent,1701.0,quarterly / 2-of-3,False
+PTC-019,Europe,1.091,0.113,smooth,848.0,yearly gap,False
+PTC-019,India,2.0,0.071,intermittent,1427.0,every 2nd month,False
+PTC-019,Latin America,1.091,0.146,smooth,939.0,yearly gap,False
+PTC-019,Middle East & Africa,1.5,0.4,intermittent,992.0,quarterly / 2-of-3,False
+PTC-019,North America,1.094,0.087,smooth,1713.0,yearly gap,False
+PTC-020,Asia Pacific,1.091,0.096,smooth,1429.0,yearly gap,False
+PTC-020,Europe,1.522,0.137,intermittent,1283.0,irregular,False
+PTC-020,India,1.0,0.099,smooth,1699.0,monthly,False
+PTC-020,Latin America,1.5,0.232,intermittent,615.0,quarterly / 2-of-3,False
+PTC-020,Middle East & Africa,3.0,0.048,intermittent,781.0,quarterly / 2-of-3,False
+PTC-020,North America,1.5,0.158,intermittent,1796.0,quarterly / 2-of-3,False
+PTC-021,Asia Pacific,1.091,0.079,smooth,7621.0,yearly gap,False
+PTC-021,Europe,1.094,0.042,smooth,7658.0,yearly gap,False
+PTC-021,India,1.5,0.213,intermittent,8633.0,quarterly / 2-of-3,False
+PTC-021,Latin America,1.0,0.131,smooth,3442.0,monthly,False
+PTC-021,Middle East & Africa,1.0,0.154,smooth,5005.0,monthly,False
+PTC-021,North America,3.0,0.057,intermittent,5810.0,quarterly / 2-of-3,False
+PTC-022,Asia Pacific,1.091,0.044,smooth,6959.0,yearly gap,False
+PTC-022,Europe,1.0,0.062,smooth,2671.0,monthly,False
+PTC-022,India,1.5,0.183,intermittent,3183.0,quarterly / 2-of-3,False
+PTC-022,Latin America,1.0,0.166,smooth,1762.0,monthly,False
+PTC-022,Middle East & Africa,1.0,0.084,smooth,2333.0,monthly,False
+PTC-022,North America,1.091,0.071,smooth,2493.0,yearly gap,False
+PTC-023,Asia Pacific,1.091,0.087,smooth,1600.0,yearly gap,False
+PTC-023,Europe,1.091,0.111,smooth,2188.0,yearly gap,False
+PTC-023,India,2.917,0.126,intermittent,1080.0,irregular,False
+PTC-023,Latin America,1.091,0.116,smooth,1040.0,yearly gap,False
+PTC-023,Middle East & Africa,3.0,0.234,intermittent,855.0,quarterly / 2-of-3,False
+PTC-023,North America,1.091,0.073,smooth,3302.0,yearly gap,False
+PTC-024,Asia Pacific,1.091,0.129,smooth,1129.0,yearly gap,False
+PTC-024,Europe,3.0,0.065,intermittent,814.0,quarterly / 2-of-3,False
+PTC-024,India,1.061,0.15,smooth,589.0,monthly,False
+PTC-024,Latin America,1.944,0.172,intermittent,659.0,irregular,False
+PTC-024,Middle East & Africa,1.5,0.284,intermittent,669.0,quarterly / 2-of-3,False
+PTC-024,North America,1.091,0.114,smooth,1684.0,yearly gap,False
+PTC-026,Latin America,1.25,0.28,smooth,72.0,,False
+PTC-026,Middle East & Africa,1.0,1.943,erratic,36.0,,False
+PTC-026,North America,1.0,0.091,smooth,153.0,,False
+PTC-027,Asia Pacific,1.0,0.1,smooth,2173.0,monthly,False
+PTC-027,Europe,2.0,0.485,intermittent,2592.0,every 2nd month,False
+PTC-027,Latin America,1.5,0.214,intermittent,2086.0,quarterly / 2-of-3,False
+PTC-027,Middle East & Africa,1.0,0.189,smooth,777.0,monthly,False
+PTC-028,Asia Pacific,1.0,0.132,smooth,1236.0,monthly,False
+PTC-028,India,1.094,0.154,smooth,1206.0,yearly gap,False
+PTC-028,Latin America,1.094,0.214,smooth,1081.0,yearly gap,False
+PTC-028,Middle East & Africa,1.0,0.197,smooth,611.0,monthly,False
+PTC-028,North America,1.094,0.093,smooth,1140.0,yearly gap,False
+PTC-030,Asia Pacific,2.0,0.062,intermittent,2883.0,every 2nd month,False
+PTC-030,India,1.091,0.104,smooth,1688.0,yearly gap,False
+PTC-030,Latin America,1.889,0.103,intermittent,1431.0,every 2nd month,False
+PTC-030,Middle East & Africa,1.5,0.225,intermittent,555.0,quarterly / 2-of-3,False
+PTC-030,North America,1.061,0.082,smooth,1345.0,yearly gap,False
+PTC-031,Asia Pacific,1.0,0.066,smooth,1613.0,monthly,False
+PTC-031,Europe,2.917,0.045,intermittent,2376.0,irregular,False
+PTC-031,India,1.091,0.125,smooth,988.0,yearly gap,False
+PTC-031,Latin America,1.0,0.122,smooth,1024.0,monthly,False
+PTC-031,Middle East & Africa,1.091,0.268,smooth,458.0,yearly gap,False
+PTC-031,North America,1.0,0.079,smooth,1190.0,monthly,False
+PTC-032,Asia Pacific,1.061,0.197,smooth,448.0,yearly gap,False
+PTC-032,Europe,1.0,0.067,smooth,1234.0,monthly,False
+PTC-032,India,1.0,0.734,erratic,1782.0,monthly,False
+PTC-032,Latin America,1.0,0.14,smooth,1331.0,monthly,False
+PTC-032,Middle East & Africa,1.0,0.23,smooth,795.0,monthly,False
+PTC-032,North America,1.0,0.067,smooth,818.0,monthly,False
+PTC-033,Asia Pacific,1.061,0.083,smooth,2311.0,monthly,False
+PTC-033,Europe,1.091,0.052,smooth,1282.0,yearly gap,False
+PTC-033,India,2.0,0.108,intermittent,828.0,every 2nd month,False
+PTC-033,Latin America,1.091,0.113,smooth,2022.0,yearly gap,False
+PTC-033,Middle East & Africa,1.0,0.208,smooth,501.0,monthly,False
+PTC-033,North America,1.0,0.084,smooth,1482.0,monthly,False
+PTC-034,Asia Pacific,3.0,0.063,intermittent,2696.0,quarterly / 2-of-3,False
+PTC-034,Europe,1.0,0.08,smooth,3205.0,monthly,False
+PTC-034,India,1.0,0.129,smooth,1789.0,monthly,False
+PTC-034,Latin America,2.0,0.106,intermittent,2348.0,every 2nd month,False
+PTC-034,Middle East & Africa,1.061,0.22,smooth,577.0,monthly,False
+PTC-034,North America,1.0,0.058,smooth,2194.0,monthly,False
+PTC-035,India,2.059,0.127,intermittent,1256.0,every 2nd month,False
+PTC-035,Latin America,1.0,0.158,smooth,1336.0,monthly,False
+PTC-035,Middle East & Africa,1.0,0.174,smooth,647.0,monthly,False
+PTC-035,North America,1.0,0.038,smooth,2631.0,monthly,False
+PTC-036,Asia Pacific,1.0,0.094,smooth,2865.0,monthly,False
+PTC-036,India,2.0,0.112,intermittent,1706.0,every 2nd month,False
+PTC-036,Middle East & Africa,1.0,0.132,smooth,1255.0,monthly,False
+PTC-036,North America,1.0,0.051,smooth,1435.0,monthly,False
+PTC-037,Asia Pacific,1.458,0.191,intermittent,2497.0,irregular,False
+PTC-037,India,1.0,0.112,smooth,1623.0,monthly,False
+PTC-037,Latin America,1.0,0.094,smooth,1716.0,monthly,False
+PTC-037,North America,1.5,0.151,intermittent,1409.0,quarterly / 2-of-3,False
+PTC-038,Europe,1.091,0.083,smooth,1138.0,yearly gap,False
+PTC-038,India,1.0,0.177,smooth,918.0,monthly,False
+PTC-038,Latin America,1.0,0.084,smooth,1371.0,monthly,False
+PTC-038,Middle East & Africa,1.0,0.126,smooth,1137.0,monthly,False
+PTC-038,North America,2.125,0.223,intermittent,1188.0,irregular,True
+PTC-039,Asia Pacific,1.0,0.54,erratic,2768.0,monthly,False
+PTC-039,India,1.0,0.091,smooth,2111.0,monthly,False
+PTC-039,Latin America,1.091,0.365,smooth,2824.0,yearly gap,False
+PTC-039,Middle East & Africa,1.0,0.694,erratic,941.0,monthly,False
+PTC-040,Asia Pacific,1.0,0.104,smooth,2080.0,monthly,False
+PTC-040,Europe,2.0,0.089,intermittent,1899.0,every 2nd month,False
+PTC-040,Latin America,1.0,0.189,smooth,1640.0,monthly,False
+PTC-040,Middle East & Africa,1.091,0.196,smooth,505.0,yearly gap,False
+PTC-040,North America,1.0,0.06,smooth,1174.0,monthly,False
+PTC-041,Asia Pacific,1.0,0.095,smooth,786.0,monthly,False
+PTC-041,Europe,1.5,0.191,intermittent,522.0,quarterly / 2-of-3,False
+PTC-041,Middle East & Africa,1.0,0.224,smooth,428.0,monthly,False
+PTC-041,North America,1.5,0.184,intermittent,626.0,quarterly / 2-of-3,False
+PTC-042,Asia Pacific,1.0,0.192,smooth,678.0,monthly,False
+PTC-042,Europe,1.0,0.1,smooth,1492.0,monthly,False
+PTC-042,India,2.909,0.194,intermittent,1409.0,irregular,False
+PTC-042,Latin America,1.0,0.214,smooth,1245.0,monthly,False
+PTC-042,North America,3.0,0.162,intermittent,819.0,irregular,False
+PTC-043,Asia Pacific,1.0,0.124,smooth,987.0,monthly,False
+PTC-043,Europe,1.0,0.065,smooth,1732.0,monthly,False
+PTC-043,India,1.091,0.108,smooth,1993.0,yearly gap,False
+PTC-043,Latin America,1.0,0.166,smooth,1035.0,monthly,False
+PTC-043,Middle East & Africa,1.5,0.252,intermittent,786.0,quarterly / 2-of-3,False
+PTC-044,Asia Pacific,1.0,0.099,smooth,1394.0,monthly,False
+PTC-044,Europe,2.0,0.478,intermittent,948.0,every 2nd month,False
+PTC-044,India,1.091,0.151,smooth,974.0,yearly gap,False
+PTC-044,Latin America,1.5,0.35,intermittent,1666.0,quarterly / 2-of-3,False
+PTC-044,Middle East & Africa,1.061,0.194,smooth,1268.0,yearly gap,False
+PTC-045,Europe,1.091,0.114,smooth,1174.0,yearly gap,False
+PTC-045,India,1.0,0.157,smooth,1287.0,monthly,False
+PTC-045,Latin America,1.094,0.125,smooth,855.0,yearly gap,False
+PTC-045,North America,1.0,0.09,smooth,1952.0,monthly,False
+PTC-046,Asia Pacific,1.5,0.191,intermittent,1015.0,quarterly / 2-of-3,False
+PTC-046,Europe,1.091,0.09,smooth,2325.0,yearly gap,False
+PTC-046,India,1.091,0.092,smooth,1231.0,yearly gap,False
+PTC-046,Latin America,1.944,0.118,intermittent,1355.0,every 2nd month,False
+PTC-046,North America,1.0,0.055,smooth,2321.0,monthly,False
+PTC-047,Asia Pacific,1.0,0.059,smooth,1799.0,monthly,False
+PTC-047,India,1.0,0.163,smooth,1216.0,monthly,False
+PTC-047,Latin America,1.091,0.105,smooth,1173.0,yearly gap,False
+PTC-047,North America,2.0,0.071,intermittent,3048.0,every 2nd month,False
+PTC-048,Asia Pacific,1.091,0.077,smooth,1618.0,yearly gap,False
+PTC-048,Europe,1.0,0.105,smooth,2498.0,monthly,False
+PTC-048,India,1.0,0.082,smooth,2016.0,monthly,False
+PTC-048,Latin America,3.0,0.162,intermittent,2202.0,quarterly / 2-of-3,False
+PTC-048,Middle East & Africa,1.091,0.205,smooth,784.0,yearly gap,False
+PTC-049,Asia Pacific,2.0,0.063,intermittent,2206.0,every 2nd month,False
+PTC-049,Europe,1.0,0.07,smooth,1420.0,monthly,False
+PTC-049,India,1.0,0.089,smooth,1730.0,monthly,False
+PTC-049,North America,1.0,0.079,smooth,2448.0,monthly,False
+PTC-050,Asia Pacific,1.0,0.08,smooth,3785.0,monthly,False
+PTC-050,Europe,1.091,0.112,smooth,1196.0,yearly gap,False
+PTC-050,Latin America,1.091,0.313,smooth,1431.0,yearly gap,False
+PTC-050,North America,1.0,0.062,smooth,2369.0,monthly,False
+PTC-051,Asia Pacific,1.0,0.325,smooth,2356.0,monthly,False
+PTC-051,Europe,1.0,0.122,smooth,1876.0,monthly,False
+PTC-051,Middle East & Africa,1.0,0.174,smooth,404.0,monthly,False
+PTC-051,North America,1.094,0.152,smooth,1030.0,yearly gap,False
+PTC-052,Asia Pacific,1.0,0.145,smooth,1646.0,monthly,False
+PTC-052,Europe,1.091,0.121,smooth,880.0,yearly gap,False
+PTC-052,India,1.0,0.344,smooth,1312.0,monthly,False
+PTC-052,Latin America,1.0,0.111,smooth,1443.0,monthly,False
+PTC-052,Middle East & Africa,1.0,0.116,smooth,887.0,monthly,False
+PTC-053,Europe,1.0,0.055,smooth,3000.0,monthly,False
+PTC-053,India,1.0,0.103,smooth,1018.0,monthly,False
+PTC-053,Latin America,1.091,0.175,smooth,1536.0,yearly gap,False
+PTC-053,Middle East & Africa,2.0,0.193,intermittent,1564.0,every 2nd month,False
+PTC-053,North America,1.0,0.485,smooth,2087.0,monthly,False
+PTC-054,Europe,1.5,0.215,intermittent,1646.0,quarterly / 2-of-3,False
+PTC-054,India,1.0,2.019,erratic,693.0,monthly,False
+PTC-054,Latin America,1.091,0.094,smooth,1559.0,yearly gap,False
+PTC-054,Middle East & Africa,2.0,0.062,intermittent,1161.0,every 2nd month,False
+PTC-055,Asia Pacific,1.944,0.315,intermittent,2226.0,every 2nd month,False
+PTC-055,Europe,2.0,0.061,intermittent,2388.0,every 2nd month,False
+PTC-055,India,1.091,0.143,smooth,3673.0,yearly gap,False
+PTC-055,Latin America,1.091,0.14,smooth,1037.0,yearly gap,False
+PTC-055,North America,1.0,0.057,smooth,2055.0,monthly,False
+PTC-056,Asia Pacific,1.0,0.061,smooth,2224.0,monthly,False
+PTC-056,Europe,1.094,0.088,smooth,1999.0,every 2nd month,False
+PTC-056,India,1.061,0.129,smooth,1112.0,monthly,False
+PTC-056,Latin America,2.0,0.096,intermittent,1461.0,every 2nd month,False
+PTC-056,Middle East & Africa,1.0,0.223,smooth,650.0,monthly,False
+PTC-057,Asia Pacific,1.0,0.142,smooth,1240.0,monthly,False
+PTC-057,Europe,1.0,0.094,smooth,1748.0,monthly,False
+PTC-057,India,1.0,0.111,smooth,2768.0,monthly,False
+PTC-057,Latin America,1.091,0.165,smooth,1495.0,yearly gap,False
+PTC-057,Middle East & Africa,1.0,0.168,smooth,519.0,monthly,False
+PTC-057,North America,2.917,0.062,intermittent,1119.0,quarterly / 2-of-3,False
+PTC-058,Asia Pacific,1.0,0.096,smooth,3419.0,monthly,False
+PTC-058,Europe,1.5,0.217,intermittent,1748.0,quarterly / 2-of-3,False
+PTC-058,India,3.182,0.147,intermittent,1015.0,quarterly / 2-of-3,False
+PTC-058,Latin America,1.0,0.096,smooth,2111.0,monthly,False
+PTC-058,Middle East & Africa,1.091,0.153,smooth,1015.0,yearly gap,False
+PTC-058,North America,1.091,0.141,smooth,1301.0,yearly gap,False
+PTC-059,Asia Pacific,1.5,0.236,intermittent,1566.0,quarterly / 2-of-3,False
+PTC-059,Europe,1.062,0.095,smooth,2632.0,monthly,False
+PTC-059,India,1.091,0.094,smooth,1141.0,yearly gap,False
+PTC-059,Middle East & Africa,2.0,0.059,intermittent,711.0,every 2nd month,False
+PTC-059,North America,1.091,0.109,smooth,1430.0,yearly gap,False
+PTC-060,Europe,1.0,0.102,smooth,1386.0,monthly,False
+PTC-060,India,1.0,0.109,smooth,1502.0,monthly,False
+PTC-060,Latin America,2.059,0.089,intermittent,1242.0,irregular,False
+PTC-060,Middle East & Africa,1.091,0.178,smooth,413.0,yearly gap,False
+PTC-060,North America,1.0,0.066,smooth,1402.0,monthly,False
+PTC-061,Europe,1.0,0.124,smooth,732.0,monthly,False
+PTC-061,India,2.0,0.101,intermittent,2878.0,every 2nd month,False
+PTC-061,Latin America,1.5,0.222,intermittent,4744.0,quarterly / 2-of-3,False
+PTC-061,Middle East & Africa,1.0,0.173,smooth,1000.0,monthly,False
+PTC-062,Asia Pacific,1.091,0.095,smooth,1572.0,yearly gap,False
+PTC-062,India,1.5,0.233,intermittent,2868.0,quarterly / 2-of-3,False
+PTC-062,Latin America,1.091,0.145,smooth,1096.0,yearly gap,False
+PTC-062,Middle East & Africa,1.0,0.188,smooth,735.0,monthly,False
+PTC-062,North America,3.0,0.052,intermittent,2809.0,quarterly / 2-of-3,False
+PTC-063,Asia Pacific,1.0,0.049,smooth,883.0,monthly,False
+PTC-063,Europe,1.0,0.057,smooth,2683.0,monthly,False
+PTC-063,India,1.094,0.256,smooth,696.0,yearly gap,False
+PTC-063,Latin America,1.0,0.159,smooth,1193.0,monthly,False
+PTC-063,Middle East & Africa,1.0,0.159,smooth,822.0,monthly,False
+PTC-064,Asia Pacific,1.0,0.098,smooth,1929.0,monthly,False
+PTC-064,India,2.917,0.06,intermittent,2035.0,quarterly / 2-of-3,False
+PTC-064,Latin America,1.091,0.148,smooth,1183.0,yearly gap,False
+PTC-064,North America,1.0,0.063,smooth,1703.0,monthly,False
+PTC-065,Europe,3.0,0.047,intermittent,1345.0,quarterly / 2-of-3,False
+PTC-065,India,1.0,0.151,smooth,874.0,monthly,False
+PTC-065,Latin America,1.0,0.1,smooth,883.0,monthly,False
+PTC-065,Middle East & Africa,1.091,0.164,smooth,474.0,yearly gap,False
+PTC-065,North America,1.091,0.058,smooth,1202.0,yearly gap,False
+PTC-066,Asia Pacific,1.091,0.065,smooth,904.0,yearly gap,False
+PTC-066,India,1.0,0.112,smooth,813.0,monthly,False
+PTC-066,Latin America,1.091,0.113,smooth,1768.0,yearly gap,False
+PTC-066,Middle East & Africa,1.0,0.142,smooth,624.0,monthly,False
+PTC-066,North America,2.0,0.082,intermittent,1603.0,every 2nd month,False
+PTC-067,Asia Pacific,1.944,0.052,intermittent,1620.0,every 2nd month,False
+PTC-067,Europe,1.0,0.111,smooth,711.0,monthly,False
+PTC-067,Middle East & Africa,1.0,0.968,erratic,771.0,monthly,False
+PTC-067,North America,1.0,0.044,smooth,2024.0,monthly,False
+PTC-068,Asia Pacific,1.094,0.144,smooth,583.0,every 2nd month,False
+PTC-068,Europe,1.091,0.066,smooth,1208.0,yearly gap,False
+PTC-068,India,1.0,0.691,erratic,1380.0,monthly,False
+PTC-068,Latin America,1.091,0.118,smooth,868.0,yearly gap,False
+PTC-068,Middle East & Africa,1.0,0.129,smooth,817.0,monthly,False
+PTC-069,Europe,1.029,0.136,smooth,842.0,monthly,False
+PTC-069,India,2.833,0.134,intermittent,1387.0,irregular,False
+PTC-069,Latin America,1.5,0.393,intermittent,942.0,quarterly / 2-of-3,False
+PTC-069,Middle East & Africa,1.0,1.632,erratic,510.0,monthly,False
+PTC-069,North America,1.0,0.217,smooth,1213.0,monthly,False
+PTC-070,Europe,2.0,0.118,intermittent,1208.0,every 2nd month,False
+PTC-070,India,1.944,0.183,intermittent,934.0,irregular,False
+PTC-070,Latin America,1.0,0.128,smooth,800.0,monthly,False
+PTC-070,Middle East & Africa,1.0,0.281,smooth,591.0,monthly,False
+PTC-070,North America,1.0,0.194,smooth,701.0,monthly,False
+PTC-071,Asia Pacific,1.0,0.121,smooth,1038.0,monthly,False
+PTC-071,Europe,1.091,0.076,smooth,1685.0,yearly gap,False
+PTC-071,Latin America,1.0,0.138,smooth,1279.0,monthly,False
+PTC-071,Middle East & Africa,1.0,0.182,smooth,642.0,monthly,False
+PTC-071,North America,2.917,0.078,intermittent,1954.0,quarterly / 2-of-3,False
+PTC-072,Asia Pacific,1.0,0.115,smooth,1914.0,monthly,False
+PTC-072,India,1.0,0.089,smooth,1267.0,monthly,False
+PTC-072,Latin America,1.094,0.134,smooth,2361.0,yearly gap,False
+PTC-072,Middle East & Africa,1.091,0.18,smooth,542.0,yearly gap,False
+PTC-072,North America,1.0,0.162,smooth,1657.0,monthly,False
+PTC-073,Asia Pacific,1.0,0.1,smooth,2222.0,monthly,False
+PTC-073,Europe,1.0,0.115,smooth,2423.0,monthly,False
+PTC-073,India,1.0,0.052,smooth,1176.0,monthly,False
+PTC-073,Middle East & Africa,1.5,0.228,intermittent,673.0,quarterly / 2-of-3,False
+PTC-074,Asia Pacific,1.522,0.272,intermittent,1235.0,irregular,False
+PTC-074,Europe,1.0,0.083,smooth,1435.0,monthly,False
+PTC-074,India,1.091,0.09,smooth,1082.0,yearly gap,False
+PTC-074,Latin America,1.091,0.211,smooth,1009.0,yearly gap,False
+PTC-074,Middle East & Africa,1.091,0.164,smooth,1253.0,yearly gap,False
+PTC-074,North America,1.0,0.058,smooth,1388.0,monthly,False
+PTC-075,Asia Pacific,1.0,0.068,smooth,972.0,monthly,False
+PTC-075,Europe,1.0,0.11,smooth,1217.0,monthly,False
+PTC-075,India,2.917,0.137,intermittent,1965.0,quarterly / 2-of-3,False
+PTC-075,Latin America,1.0,0.169,smooth,791.0,monthly,False
+PTC-075,Middle East & Africa,2.0,0.228,intermittent,795.0,every 2nd month,False
+PTC-075,North America,1.0,0.074,smooth,872.0,monthly,False
+PTC-076,Asia Pacific,1.0,0.125,smooth,1032.0,monthly,False
+PTC-076,Europe,1.061,0.106,smooth,1762.0,monthly,False
+PTC-076,India,1.0,0.207,smooth,984.0,monthly,False
+PTC-076,North America,1.0,0.059,smooth,1845.0,monthly,False
+PTC-077,Europe,1.0,0.089,smooth,1817.0,monthly,False
+PTC-077,India,1.0,0.099,smooth,1032.0,monthly,False
+PTC-077,Latin America,1.0,0.27,smooth,1917.0,monthly,False
+PTC-077,North America,1.0,0.097,smooth,1228.0,monthly,False
+PTC-078,Asia Pacific,1.0,0.104,smooth,1676.0,monthly,False
+PTC-078,India,1.522,0.186,intermittent,1777.0,quarterly / 2-of-3,False
+PTC-078,Latin America,2.75,0.121,intermittent,1278.0,irregular,False
+PTC-078,Middle East & Africa,1.0,0.133,smooth,799.0,monthly,False
+PTC-079,Asia Pacific,2.0,0.072,intermittent,1130.0,every 2nd month,False
+PTC-079,India,1.0,0.083,smooth,2437.0,monthly,False
+PTC-079,Middle East & Africa,1.0,0.128,smooth,913.0,monthly,False
+PTC-079,North America,1.0,0.054,smooth,3082.0,monthly,False
+PTC-080,Asia Pacific,3.0,0.029,intermittent,2853.0,quarterly / 2-of-3,False
+PTC-080,Europe,1.0,0.103,smooth,1142.0,monthly,False
+PTC-080,India,1.0,0.111,smooth,1280.0,monthly,False
+PTC-080,Latin America,1.091,0.626,erratic,1321.0,yearly gap,False
+PTC-080,Middle East & Africa,1.944,0.134,intermittent,902.0,every 2nd month,False
+PTC-080,North America,1.0,0.097,smooth,1709.0,monthly,False
+PTC-081,Europe,1.0,0.086,smooth,2202.0,monthly,False
+PTC-081,India,1.094,0.126,smooth,1493.0,yearly gap,False
+PTC-081,Latin America,1.0,0.133,smooth,1051.0,monthly,False
+PTC-081,Middle East & Africa,1.0,0.192,smooth,581.0,monthly,False
+PTC-081,North America,1.0,0.066,smooth,1294.0,monthly,False
+PTC-082,Asia Pacific,1.0,0.052,smooth,3193.0,monthly,False
+PTC-082,Europe,2.917,0.051,intermittent,1180.0,quarterly / 2-of-3,False
+PTC-082,India,1.0,0.125,smooth,1229.0,monthly,False
+PTC-082,Latin America,1.5,0.308,intermittent,2330.0,quarterly / 2-of-3,False
+PTC-082,Middle East & Africa,1.944,0.118,intermittent,1057.0,every 2nd month,False
+PTC-082,North America,1.0,0.061,smooth,3538.0,monthly,False
+PTC-083,India,1.0,0.063,smooth,955.0,monthly,False
+PTC-083,Latin America,1.0,0.12,smooth,1834.0,monthly,False
+PTC-083,Middle East & Africa,1.0,0.128,smooth,409.0,monthly,False
+PTC-083,North America,1.895,0.168,intermittent,2173.0,every 2nd month,False
+PTC-084,Asia Pacific,1.091,0.103,smooth,2213.0,yearly gap,False
+PTC-084,Europe,1.0,0.126,smooth,1034.0,monthly,False
+PTC-084,Latin America,1.0,0.076,smooth,1133.0,monthly,False
+PTC-084,Middle East & Africa,1.0,0.194,smooth,926.0,monthly,False
+PTC-085,Asia Pacific,1.0,1.387,erratic,745.0,monthly,False
+PTC-085,Europe,1.0,0.129,smooth,1308.0,monthly,False
+PTC-085,India,1.5,0.215,intermittent,2478.0,quarterly / 2-of-3,False
+PTC-085,Middle East & Africa,1.0,0.085,smooth,605.0,monthly,False
+PTC-085,North America,1.0,0.088,smooth,1820.0,monthly,False
+PTC-086,Asia Pacific,1.0,0.281,smooth,3851.0,monthly,False
+PTC-086,Europe,1.0,0.08,smooth,1655.0,monthly,False
+PTC-086,India,1.0,0.117,smooth,873.0,monthly,False
+PTC-086,Latin America,3.0,0.064,intermittent,962.0,quarterly / 2-of-3,False
+PTC-086,North America,1.0,0.073,smooth,2178.0,monthly,False
+PTC-087,Asia Pacific,1.0,0.11,smooth,1914.0,monthly,False
+PTC-087,Europe,1.0,0.223,smooth,672.0,monthly,False
+PTC-087,India,1.0,0.199,smooth,1378.0,monthly,False
+PTC-087,Latin America,1.094,0.593,erratic,997.0,yearly gap,False
+PTC-087,North America,1.0,0.159,smooth,646.0,monthly,False
+THM-001,Asia Pacific,2.0,0.049,intermittent,3305.0,every 2nd month,False
+THM-001,Europe,1.5,0.182,intermittent,3312.0,quarterly / 2-of-3,False
+THM-001,India,1.091,0.106,smooth,1933.0,yearly gap,False
+THM-001,Latin America,1.091,0.074,smooth,1461.0,yearly gap,False
+THM-001,Middle East & Africa,1.0,0.186,smooth,1361.0,monthly,False
+THM-001,North America,1.0,0.087,smooth,1449.0,monthly,False
+THM-002,Asia Pacific,1.0,0.102,smooth,620.0,monthly,False
+THM-002,Europe,1.0,0.075,smooth,970.0,monthly,False
+THM-002,India,1.0,0.082,smooth,1517.0,monthly,False
+THM-002,Latin America,1.0,0.157,smooth,1786.0,monthly,False
+THM-002,Middle East & Africa,1.0,0.186,smooth,594.0,monthly,False
+THM-002,North America,1.091,0.117,smooth,1853.0,yearly gap,False
+THM-003,Asia Pacific,1.5,0.294,intermittent,1428.0,quarterly / 2-of-3,False
+THM-003,Europe,1.091,0.114,smooth,1035.0,yearly gap,False
+THM-003,India,1.5,0.187,intermittent,1976.0,quarterly / 2-of-3,False
+THM-003,Latin America,1.091,0.188,smooth,640.0,yearly gap,False
+THM-003,Middle East & Africa,1.458,0.333,intermittent,692.0,quarterly / 2-of-3,False
+THM-003,North America,1.091,0.105,smooth,1568.0,yearly gap,False
+THM-004,Asia Pacific,1.091,0.138,smooth,534.0,yearly gap,False
+THM-004,Europe,1.0,0.08,smooth,1102.0,monthly,False
+THM-004,India,1.091,0.081,smooth,808.0,yearly gap,False
+THM-004,Latin America,2.833,0.169,intermittent,350.0,quarterly / 2-of-3,False
+THM-004,Middle East & Africa,1.091,0.196,smooth,616.0,yearly gap,False
+THM-004,North America,1.091,0.084,smooth,1165.0,yearly gap,False
+THM-005,Asia Pacific,3.0,0.081,intermittent,2230.0,quarterly / 2-of-3,False
+THM-005,Europe,1.091,0.074,smooth,3248.0,yearly gap,False
+THM-005,India,1.094,0.177,smooth,3973.0,yearly gap,False
+THM-005,Latin America,2.0,0.081,intermittent,3247.0,every 2nd month,False
+THM-005,Middle East & Africa,1.0,0.142,smooth,1614.0,monthly,False
+THM-005,North America,1.0,0.052,smooth,4100.0,monthly,False
+THM-006,Asia Pacific,2.0,0.134,intermittent,3201.0,every 2nd month,False
+THM-006,Europe,2.0,0.104,intermittent,3524.0,every 2nd month,False
+THM-006,India,1.944,0.066,intermittent,1600.0,every 2nd month,False
+THM-006,Latin America,3.0,0.112,intermittent,2484.0,quarterly / 2-of-3,False
+THM-006,Middle East & Africa,1.0,0.305,smooth,1665.0,monthly,False
+THM-006,North America,1.0,0.062,smooth,7474.0,monthly,False
+THM-007,Asia Pacific,1.091,0.063,smooth,3018.0,yearly gap,False
+THM-007,Europe,3.0,0.055,intermittent,4194.0,quarterly / 2-of-3,False
+THM-007,India,1.091,0.084,smooth,2813.0,yearly gap,False
+THM-007,Latin America,1.091,0.263,smooth,1632.0,yearly gap,False
+THM-007,Middle East & Africa,1.0,0.152,smooth,1437.0,monthly,False
+THM-007,North America,1.091,0.082,smooth,2306.0,yearly gap,False
+THM-008,Asia Pacific,1.0,0.08,smooth,3687.0,monthly,False
+THM-008,Europe,1.0,0.065,smooth,1158.0,monthly,False
+THM-008,India,2.0,0.071,intermittent,4914.0,every 2nd month,False
+THM-008,Latin America,1.0,0.157,smooth,728.0,monthly,False
+THM-008,Middle East & Africa,1.0,0.129,smooth,664.0,monthly,False
+THM-008,North America,1.062,0.069,smooth,4533.0,monthly,False
+THM-010,Asia Pacific,1.0,0.131,smooth,2365.0,monthly,False
+THM-010,Europe,1.522,0.299,intermittent,1957.0,quarterly / 2-of-3,False
+THM-010,India,1.091,0.15,smooth,2178.0,yearly gap,False
+THM-010,Latin America,1.0,0.124,smooth,2366.0,monthly,False
+THM-010,Middle East & Africa,1.0,0.215,smooth,1318.0,monthly,False
+THM-010,North America,1.0,0.06,smooth,2245.0,monthly,False
+THM-011,Asia Pacific,1.2,0.267,smooth,111.0,short,False
+THM-011,Europe,1.0,0.408,smooth,51.0,short,False
+THM-011,India,1.0,0.344,smooth,63.0,short,False
+THM-011,Middle East & Africa,1.0,0.636,erratic,58.0,short,False
+THM-011,North America,2.0,0.3,intermittent,139.0,short,False
+THM-013,Asia Pacific,1.0,0.451,smooth,624.0,monthly,False
+THM-013,Europe,1.0,0.114,smooth,1394.0,monthly,False
+THM-013,India,2.0,0.197,intermittent,1183.0,every 2nd month,False
+THM-013,Latin America,1.083,0.254,smooth,2258.0,yearly gap,False
+THM-013,Middle East & Africa,3.25,0.124,intermittent,940.0,quarterly / 2-of-3,False
+THM-013,North America,1.0,0.17,smooth,784.0,monthly,False
+THM-014,Asia Pacific,1.0,0.065,smooth,3046.0,monthly,False
+THM-014,India,1.094,0.083,smooth,1309.0,every 2nd month,False
+THM-014,Latin America,1.0,0.121,smooth,1490.0,monthly,False
+THM-014,Middle East & Africa,1.0,0.227,smooth,951.0,monthly,False
+THM-015,Europe,1.091,0.208,smooth,951.0,yearly gap,False
+THM-015,India,2.0,0.075,intermittent,1941.0,every 2nd month,False
+THM-015,Latin America,3.0,0.086,intermittent,1517.0,quarterly / 2-of-3,False
+THM-015,North America,1.8,0.086,intermittent,958.0,irregular,True
+THM-016,India,1.0,0.158,smooth,926.0,monthly,False
+THM-016,Latin America,1.0,0.153,smooth,1814.0,monthly,False
+THM-016,Middle East & Africa,3.0,0.071,intermittent,1064.0,quarterly / 2-of-3,False
+THM-016,North America,1.0,0.056,smooth,1983.0,monthly,False
+THM-017,Asia Pacific,1.091,0.083,smooth,1641.0,yearly gap,False
+THM-017,Europe,1.091,0.134,smooth,1929.0,yearly gap,False
+THM-017,India,1.0,0.076,smooth,2011.0,monthly,False
+THM-017,Latin America,1.091,0.155,smooth,1443.0,yearly gap,False
+THM-017,Middle East & Africa,1.0,0.149,smooth,574.0,monthly,False
+THM-017,North America,1.091,0.085,smooth,1449.0,yearly gap,False
+THM-018,Asia Pacific,1.062,0.101,smooth,3210.0,monthly,False
+THM-018,Europe,3.0,0.06,intermittent,2944.0,quarterly / 2-of-3,False
+THM-018,Latin America,1.0,0.137,smooth,3821.0,monthly,False
+THM-018,Middle East & Africa,3.0,0.133,intermittent,830.0,quarterly / 2-of-3,False
+THM-018,North America,1.0,0.069,smooth,1481.0,monthly,False
+THM-019,Asia Pacific,1.091,0.1,smooth,2169.0,yearly gap,False
+THM-019,Europe,2.0,0.141,intermittent,2625.0,every 2nd month,False
+THM-019,Latin America,3.091,0.153,intermittent,1104.0,quarterly / 2-of-3,False
+THM-019,Middle East & Africa,1.061,0.152,smooth,1311.0,yearly gap,False
+THM-019,North America,1.0,0.525,erratic,3674.0,monthly,False
+THM-020,Asia Pacific,1.0,0.081,smooth,1343.0,monthly,False
+THM-020,Europe,1.091,0.088,smooth,1497.0,yearly gap,False
+THM-020,India,1.0,0.138,smooth,2631.0,monthly,False
+THM-020,Latin America,1.091,0.118,smooth,2920.0,yearly gap,False
+THM-020,Middle East & Africa,1.944,0.175,intermittent,2092.0,every 2nd month,False
+THM-020,North America,1.0,0.065,smooth,2656.0,monthly,False
+THM-021,Asia Pacific,1.0,0.108,smooth,2339.0,monthly,False
+THM-021,Europe,1.091,0.092,smooth,1451.0,yearly gap,False
+THM-021,India,3.0,0.374,intermittent,2724.0,quarterly / 2-of-3,False
+THM-021,Middle East & Africa,1.0,0.134,smooth,1304.0,monthly,False
+THM-022,Asia Pacific,1.0,0.067,smooth,1707.0,monthly,False
+THM-022,Europe,1.0,0.109,smooth,1649.0,monthly,False
+THM-022,India,1.094,0.097,smooth,1967.0,every 2nd month,False
+THM-022,Latin America,2.917,0.052,intermittent,2199.0,quarterly / 2-of-3,False
+THM-022,North America,1.0,0.157,smooth,1839.0,monthly,False
+THM-023,Europe,1.091,0.084,smooth,2392.0,yearly gap,False
+THM-023,India,1.0,0.088,smooth,2133.0,monthly,False
+THM-023,Latin America,1.0,0.069,smooth,1719.0,monthly,False
+THM-023,North America,2.0,0.058,intermittent,1158.0,every 2nd month,False
+THM-024,Asia Pacific,3.0,0.087,intermittent,2365.0,quarterly / 2-of-3,False
+THM-024,Europe,1.091,0.061,smooth,4337.0,yearly gap,False
+THM-024,India,1.0,0.079,smooth,1688.0,monthly,False
+THM-024,Middle East & Africa,2.0,0.172,intermittent,679.0,every 2nd month,False
+THM-024,North America,1.0,0.06,smooth,2420.0,monthly,False
+THM-025,Asia Pacific,1.0,0.09,smooth,1967.0,monthly,False
+THM-025,Europe,1.5,0.155,intermittent,1411.0,quarterly / 2-of-3,False
+THM-025,India,2.917,0.06,intermittent,2058.0,quarterly / 2-of-3,False
+THM-025,Latin America,1.091,0.149,smooth,1233.0,yearly gap,False
+THM-025,Middle East & Africa,1.091,0.27,smooth,540.0,yearly gap,False
+THM-025,North America,1.0,0.068,smooth,1241.0,monthly,False
+THM-026,Asia Pacific,1.091,0.08,smooth,3383.0,yearly gap,False
+THM-026,Europe,1.091,0.068,smooth,4380.0,yearly gap,False
+THM-026,India,1.0,0.088,smooth,3488.0,monthly,False
+THM-026,Latin America,1.0,0.16,smooth,4179.0,monthly,False
+THM-026,North America,1.0,0.061,smooth,2479.0,monthly,False
+THM-027,Asia Pacific,1.091,0.117,smooth,1336.0,yearly gap,False
+THM-027,Europe,2.0,0.096,intermittent,1980.0,every 2nd month,False
+THM-027,India,1.091,0.087,smooth,2435.0,yearly gap,False
+THM-027,Latin America,1.0,0.196,smooth,2527.0,monthly,False
+THM-027,Middle East & Africa,1.0,0.133,smooth,1726.0,monthly,False
+THM-028,Asia Pacific,2.833,0.079,intermittent,1078.0,quarterly / 2-of-3,False
+THM-028,Europe,1.091,0.083,smooth,2265.0,yearly gap,False
+THM-028,Latin America,1.0,0.139,smooth,1427.0,monthly,False
+THM-028,Middle East & Africa,1.091,0.102,smooth,1633.0,yearly gap,False
+THM-028,North America,1.0,0.063,smooth,2377.0,monthly,False
+THM-029,India,3.0,0.066,intermittent,2171.0,quarterly / 2-of-3,False
+THM-029,Latin America,1.0,0.12,smooth,952.0,monthly,False
+THM-029,Middle East & Africa,1.0,0.22,smooth,502.0,monthly,False
+THM-029,North America,1.0,0.079,smooth,1573.0,monthly,False
+THM-030,Asia Pacific,1.0,0.102,smooth,2813.0,monthly,False
+THM-030,Europe,1.0,0.098,smooth,1852.0,monthly,False
+THM-030,India,2.059,0.044,intermittent,2731.0,irregular,False
+THM-030,Latin America,1.0,0.098,smooth,2631.0,monthly,False
+THM-030,Middle East & Africa,1.0,0.196,smooth,765.0,monthly,False
+THM-030,North America,1.0,0.06,smooth,2788.0,monthly,False
+THM-031,Asia Pacific,1.091,0.121,smooth,1266.0,yearly gap,False
+THM-031,Europe,1.0,0.077,smooth,1630.0,monthly,False
+THM-031,India,3.091,0.072,intermittent,4126.0,quarterly / 2-of-3,False
+THM-031,Latin America,1.0,0.133,smooth,1962.0,monthly,False
+THM-031,Middle East & Africa,1.0,0.098,smooth,724.0,monthly,False
+THM-031,North America,1.0,0.067,smooth,2255.0,monthly,False
+THM-032,Asia Pacific,1.091,0.167,smooth,3263.0,yearly gap,False
+THM-032,Europe,1.094,0.598,erratic,4847.0,yearly gap,False
+THM-032,Latin America,1.458,0.367,intermittent,3282.0,quarterly / 2-of-3,False
+THM-032,North America,1.0,0.1,smooth,1061.0,monthly,False
+THM-033,Asia Pacific,1.091,0.112,smooth,944.0,yearly gap,False
+THM-033,Europe,1.0,0.192,smooth,1934.0,monthly,False
+THM-033,India,1.0,0.115,smooth,2208.0,monthly,False
+THM-033,Latin America,1.0,0.14,smooth,2140.0,monthly,False
+THM-033,Middle East & Africa,1.091,0.232,smooth,415.0,yearly gap,False
+THM-033,North America,1.0,0.215,smooth,1700.0,monthly,False
+THM-034,Asia Pacific,1.0,0.075,smooth,2348.0,monthly,False
+THM-034,Europe,1.0,0.253,smooth,2204.0,monthly,False
+THM-034,India,1.0,0.169,smooth,1377.0,monthly,False
+THM-034,Latin America,3.0,0.088,intermittent,1448.0,quarterly / 2-of-3,False
+THM-034,North America,1.094,0.084,smooth,2156.0,every 2nd month,False
+THM-035,Asia Pacific,1.0,0.081,smooth,1238.0,monthly,False
+THM-035,Europe,1.0,0.105,smooth,1571.0,monthly,False
+THM-035,India,1.091,0.786,erratic,1164.0,yearly gap,False
+THM-035,Latin America,1.0,0.073,smooth,2009.0,monthly,False
+THM-035,Middle East & Africa,1.0,0.187,smooth,1310.0,monthly,False
+THM-035,North America,2.917,0.049,intermittent,2700.0,quarterly / 2-of-3,False
+THM-036,Asia Pacific,1.0,0.095,smooth,3641.0,monthly,False
+THM-036,Europe,1.091,0.054,smooth,1719.0,yearly gap,False
+THM-036,India,1.091,0.095,smooth,1114.0,yearly gap,False
+THM-036,Latin America,1.0,0.173,smooth,980.0,monthly,False
+THM-036,Middle East & Africa,2.0,0.097,intermittent,1643.0,every 2nd month,False
+THM-036,North America,1.5,0.155,intermittent,2710.0,quarterly / 2-of-3,False
+THM-037,Asia Pacific,1.0,0.069,smooth,2250.0,monthly,False
+THM-037,Europe,2.0,0.084,intermittent,1367.0,every 2nd month,False
+THM-037,India,1.0,0.113,smooth,1073.0,monthly,False
+THM-037,Latin America,1.0,0.08,smooth,1973.0,monthly,False
+THM-037,Middle East & Africa,1.091,0.116,smooth,830.0,yearly gap,False
+THM-037,North America,1.0,0.091,smooth,1858.0,monthly,False
+THM-038,Asia Pacific,1.091,0.078,smooth,2413.0,yearly gap,False
+THM-038,Europe,1.0,0.064,smooth,3680.0,monthly,False
+THM-038,India,1.0,0.094,smooth,1417.0,monthly,False
+THM-038,Latin America,1.0,0.159,smooth,1412.0,monthly,False
+THM-038,Middle East & Africa,1.091,0.131,smooth,833.0,yearly gap,False
+THM-039,Asia Pacific,1.0,0.063,smooth,1279.0,monthly,False
+THM-039,Europe,1.0,0.071,smooth,1544.0,monthly,False
+THM-039,India,1.0,0.109,smooth,1579.0,monthly,False
+THM-039,Latin America,2.833,0.19,intermittent,1773.0,quarterly / 2-of-3,False
+THM-039,Middle East & Africa,1.0,0.184,smooth,697.0,monthly,False
+THM-039,North America,1.091,0.101,smooth,3177.0,yearly gap,False
+THM-040,Europe,1.0,0.071,smooth,2804.0,monthly,False
+THM-040,India,1.0,0.106,smooth,2372.0,monthly,False
+THM-040,Latin America,1.0,0.116,smooth,1024.0,monthly,False
+THM-040,Middle East & Africa,1.0,0.116,smooth,961.0,monthly,False
+THM-040,North America,1.0,0.302,smooth,1959.0,monthly,False
+THM-041,Asia Pacific,1.0,0.148,smooth,2061.0,monthly,False
+THM-041,India,1.5,0.205,intermittent,2525.0,quarterly / 2-of-3,False
+THM-041,Latin America,1.0,0.142,smooth,1825.0,monthly,False
+THM-041,Middle East & Africa,1.061,0.176,smooth,1823.0,monthly,False
+THM-041,North America,3.0,0.107,intermittent,986.0,quarterly / 2-of-3,False
+THM-042,Asia Pacific,1.0,0.123,smooth,751.0,monthly,False
+THM-042,Europe,1.0,0.116,smooth,1313.0,monthly,False
+THM-042,India,1.0,0.099,smooth,1644.0,monthly,False
+THM-042,Latin America,1.0,0.132,smooth,1777.0,monthly,False
+THM-042,Middle East & Africa,1.0,0.239,smooth,534.0,monthly,False
+THM-042,North America,1.0,0.042,smooth,2122.0,monthly,False
+THM-043,Asia Pacific,1.0,0.305,smooth,4026.0,monthly,False
+THM-043,Europe,1.0,0.073,smooth,1521.0,monthly,False
+THM-043,India,1.091,0.107,smooth,2753.0,yearly gap,False
+THM-043,Latin America,2.0,0.096,intermittent,1972.0,every 2nd month,False
+THM-043,Middle East & Africa,1.0,0.209,smooth,1114.0,monthly,False
+THM-043,North America,2.917,0.081,intermittent,545.0,irregular,False
+THM-044,Asia Pacific,1.0,0.114,smooth,1193.0,monthly,False
+THM-044,Europe,1.0,0.087,smooth,2709.0,monthly,False
+THM-044,India,1.094,0.21,smooth,2072.0,yearly gap,False
+THM-044,Latin America,1.0,0.158,smooth,1628.0,monthly,False
+THM-045,Asia Pacific,1.0,0.129,smooth,889.0,monthly,False
+THM-045,Europe,1.5,0.188,intermittent,811.0,quarterly / 2-of-3,False
+THM-045,India,1.0,0.149,smooth,2122.0,monthly,False
+THM-045,Latin America,2.0,0.167,intermittent,1528.0,every 2nd month,False
+THM-045,Middle East & Africa,3.0,0.127,intermittent,1298.0,quarterly / 2-of-3,False
+THM-046,Asia Pacific,1.0,0.134,smooth,1350.0,monthly,False
+THM-046,Europe,1.5,0.179,intermittent,2767.0,quarterly / 2-of-3,False
+THM-046,India,1.5,0.242,intermittent,1655.0,quarterly / 2-of-3,False
+THM-046,Latin America,1.091,0.166,smooth,2203.0,yearly gap,False
+THM-046,Middle East & Africa,1.458,0.326,intermittent,868.0,irregular,False
+THM-046,North America,1.0,0.089,smooth,2129.0,monthly,False
+THM-047,Europe,2.0,0.07,intermittent,1747.0,every 2nd month,False
+THM-047,India,2.0,0.198,intermittent,1884.0,every 2nd month,False
+THM-047,Latin America,1.091,0.299,smooth,1812.0,yearly gap,False
+THM-047,Middle East & Africa,1.0,0.17,smooth,1257.0,monthly,False
+THM-047,North America,1.091,0.09,smooth,2938.0,yearly gap,False
+THM-048,Europe,1.0,0.054,smooth,2057.0,monthly,False
+THM-048,India,1.0,0.068,smooth,2919.0,monthly,False
+THM-048,Latin America,1.091,0.096,smooth,2239.0,yearly gap,False
+THM-048,Middle East & Africa,1.0,0.144,smooth,1325.0,monthly,False
+THM-048,North America,1.091,0.075,smooth,3028.0,yearly gap,False
+THM-049,Asia Pacific,1.0,0.098,smooth,1227.0,monthly,False
+THM-049,Europe,2.0,0.098,intermittent,1737.0,every 2nd month,False
+THM-049,India,1.0,0.098,smooth,4265.0,monthly,False
+THM-049,Latin America,1.091,0.082,smooth,2995.0,yearly gap,False
+THM-049,Middle East & Africa,1.091,0.167,smooth,1542.0,yearly gap,False
+THM-049,North America,1.0,0.107,smooth,3516.0,monthly,False
+THM-050,Asia Pacific,1.0,0.146,smooth,1412.0,monthly,False
+THM-050,Europe,1.0,0.107,smooth,964.0,monthly,False
+THM-050,Latin America,1.0,0.107,smooth,5075.0,monthly,False
+THM-050,North America,1.0,0.055,smooth,3459.0,monthly,False
+THM-051,Asia Pacific,3.0,0.06,intermittent,3128.0,quarterly / 2-of-3,False
+THM-051,Europe,1.0,0.265,smooth,3271.0,monthly,False
+THM-051,India,1.0,0.131,smooth,808.0,monthly,False
+THM-051,Latin America,2.0,0.086,intermittent,2027.0,every 2nd month,False
+THM-051,Middle East & Africa,1.091,0.182,smooth,700.0,yearly gap,False
+THM-051,North America,1.0,0.106,smooth,1250.0,monthly,False
+THM-052,Europe,1.091,0.063,smooth,1228.0,yearly gap,False
+THM-052,India,1.094,0.093,smooth,2147.0,yearly gap,False
+THM-052,Middle East & Africa,1.0,0.183,smooth,573.0,monthly,False
+THM-052,North America,1.0,0.044,smooth,2451.0,monthly,False
+THM-053,Asia Pacific,1.0,0.047,smooth,2411.0,monthly,False
+THM-053,Europe,2.0,0.055,intermittent,2195.0,every 2nd month,False
+THM-053,India,1.0,0.129,smooth,1305.0,monthly,False
+THM-053,Middle East & Africa,1.0,0.154,smooth,822.0,monthly,False
+THM-054,Asia Pacific,1.0,0.072,smooth,1757.0,monthly,False
+THM-054,Europe,1.091,0.095,smooth,1590.0,yearly gap,False
+THM-054,India,1.0,0.107,smooth,1749.0,monthly,False
+THM-054,Middle East & Africa,1.0,0.122,smooth,1288.0,monthly,False
+THM-054,North America,1.094,0.111,smooth,1715.0,yearly gap,False
+THM-055,Asia Pacific,1.0,0.214,smooth,1576.0,monthly,False
+THM-055,Europe,1.083,0.061,smooth,1238.0,yearly gap,False
+THM-055,India,1.0,0.144,smooth,1695.0,monthly,False
+THM-055,Latin America,2.889,0.165,intermittent,1210.0,quarterly / 2-of-3,False
+THM-055,Middle East & Africa,2.0,0.193,intermittent,415.0,every 2nd month,False
+THM-055,North America,1.042,0.199,smooth,963.0,monthly,False
+THM-056,Asia Pacific,1.091,0.17,smooth,1197.0,yearly gap,False
+THM-056,Europe,1.091,0.064,smooth,2433.0,yearly gap,False
+THM-056,Latin America,1.0,0.163,smooth,2085.0,monthly,False
+THM-056,Middle East & Africa,1.0,0.16,smooth,1044.0,monthly,False
+THM-056,North America,1.0,0.088,smooth,2183.0,monthly,False
+THM-057,Asia Pacific,2.0,0.087,intermittent,2216.0,every 2nd month,False
+THM-057,Europe,1.091,0.093,smooth,3068.0,yearly gap,False
+THM-057,India,1.094,0.101,smooth,1218.0,yearly gap,False
+THM-057,Latin America,1.091,0.496,erratic,1869.0,yearly gap,False
+THM-058,Europe,1.091,0.26,smooth,1950.0,yearly gap,False
+THM-058,India,1.0,0.094,smooth,2675.0,monthly,False
+THM-058,Middle East & Africa,1.0,0.172,smooth,920.0,monthly,False
+THM-058,North America,1.091,0.104,smooth,2426.0,yearly gap,False
+THM-059,Asia Pacific,1.0,0.086,smooth,2651.0,monthly,False
+THM-059,Europe,1.0,0.077,smooth,1258.0,monthly,False
+THM-059,India,1.0,0.063,smooth,1802.0,monthly,False
+THM-059,Latin America,1.0,0.101,smooth,1431.0,monthly,False
+THM-059,Middle East & Africa,1.091,0.214,smooth,961.0,yearly gap,False
+THM-059,North America,1.0,0.048,smooth,4587.0,monthly,False
+THM-060,Asia Pacific,1.0,0.085,smooth,1018.0,monthly,False
+THM-060,Europe,3.0,0.036,intermittent,1682.0,quarterly / 2-of-3,False
+THM-060,Middle East & Africa,3.0,0.135,intermittent,841.0,quarterly / 2-of-3,False
+THM-060,North America,2.0,0.018,intermittent,1765.0,every 2nd month,False
+THM-061,Asia Pacific,3.0,0.144,intermittent,2200.0,quarterly / 2-of-3,False
+THM-061,Europe,1.0,0.09,smooth,3588.0,monthly,False
+THM-061,India,1.0,0.11,smooth,2431.0,monthly,False
+THM-061,Latin America,1.091,0.163,smooth,991.0,yearly gap,False
+THM-061,Middle East & Africa,1.091,0.636,erratic,1772.0,yearly gap,False
+THM-061,North America,1.0,0.072,smooth,2499.0,monthly,False
+THM-062,Asia Pacific,1.0,0.075,smooth,1462.0,monthly,False
+THM-062,Europe,1.944,0.1,intermittent,588.0,every 2nd month,False
+THM-062,India,1.0,0.106,smooth,3037.0,monthly,False
+THM-062,Middle East & Africa,2.0,0.092,intermittent,985.0,every 2nd month,False
+THM-063,Asia Pacific,1.0,0.128,smooth,623.0,monthly,False
+THM-063,India,1.0,0.151,smooth,566.0,monthly,False
+THM-063,Latin America,1.458,0.217,intermittent,1862.0,quarterly / 2-of-3,False
+THM-063,Middle East & Africa,1.0,0.142,smooth,786.0,monthly,False
+THM-063,North America,2.0,0.067,intermittent,914.0,every 2nd month,False
+THM-064,Asia Pacific,2.917,0.1,intermittent,4463.0,irregular,False
+THM-064,Europe,1.5,0.314,intermittent,2686.0,quarterly / 2-of-3,False
+THM-064,India,3.0,0.039,intermittent,1654.0,quarterly / 2-of-3,False
+THM-064,Latin America,2.0,0.109,intermittent,3827.0,every 2nd month,False
+THM-064,Middle East & Africa,1.0,0.205,smooth,829.0,monthly,False
+THM-064,North America,1.0,0.225,smooth,2483.0,monthly,False
+THM-065,Asia Pacific,1.0,0.092,smooth,3246.0,monthly,False
+THM-065,India,1.0,0.112,smooth,1098.0,monthly,False
+THM-065,Latin America,2.059,0.113,intermittent,2549.0,irregular,False
+THM-065,North America,3.0,0.1,intermittent,1330.0,quarterly / 2-of-3,False
+THM-066,Asia Pacific,1.889,0.065,intermittent,1184.0,every 2nd month,False
+THM-066,Latin America,1.0,0.57,erratic,2048.0,monthly,False
+THM-066,Middle East & Africa,1.0,0.163,smooth,799.0,monthly,False
+THM-066,North America,1.0,0.065,smooth,994.0,monthly,False
+THM-067,Asia Pacific,1.091,0.074,smooth,1854.0,yearly gap,False
+THM-067,Europe,1.0,0.094,smooth,1151.0,monthly,False
+THM-067,India,1.091,0.08,smooth,2056.0,yearly gap,False
+THM-067,Middle East & Africa,1.0,1.953,erratic,1931.0,monthly,False
+THM-067,North America,1.0,0.508,erratic,5269.0,monthly,False
+THM-068,Asia Pacific,1.091,0.054,smooth,4382.0,yearly gap,False
+THM-068,Europe,2.0,0.076,intermittent,1541.0,every 2nd month,False
+THM-068,India,1.0,0.295,smooth,2499.0,monthly,False
+THM-068,Latin America,1.0,0.11,smooth,1603.0,monthly,False
+THM-068,Middle East & Africa,1.0,0.161,smooth,1087.0,monthly,False
+THM-068,North America,1.0,0.09,smooth,1547.0,monthly,False
+THM-069,Europe,1.091,0.158,smooth,1116.0,yearly gap,False
+THM-069,India,1.0,0.101,smooth,1756.0,monthly,False
+THM-069,Latin America,1.0,0.084,smooth,2431.0,monthly,False
+THM-069,Middle East & Africa,1.0,0.147,smooth,1017.0,monthly,False
+THM-070,Europe,1.061,0.115,smooth,2589.0,monthly,False
+THM-070,India,2.0,0.065,intermittent,2005.0,every 2nd month,False
+THM-070,Latin America,1.0,0.155,smooth,1643.0,monthly,False
+THM-070,Middle East & Africa,1.091,0.119,smooth,1089.0,yearly gap,False
+THM-070,North America,1.061,0.091,smooth,3000.0,monthly,False
+THM-071,Asia Pacific,1.5,0.234,intermittent,3715.0,quarterly / 2-of-3,False
+THM-071,Europe,1.0,0.084,smooth,3233.0,monthly,False
+THM-071,India,3.0,0.067,intermittent,2871.0,quarterly / 2-of-3,False
+THM-071,Latin America,1.0,0.096,smooth,2033.0,monthly,False
+THM-071,Middle East & Africa,1.944,0.124,intermittent,1456.0,every 2nd month,False
+THM-071,North America,1.091,0.132,smooth,676.0,yearly gap,False
+THM-072,Asia Pacific,2.75,0.035,intermittent,2218.0,irregular,False
+THM-072,India,1.5,0.232,intermittent,2129.0,quarterly / 2-of-3,False
+THM-072,Latin America,1.091,0.105,smooth,2555.0,yearly gap,False
+THM-072,North America,1.944,0.051,intermittent,4936.0,irregular,False
+THM-073,Asia Pacific,1.0,0.098,smooth,1782.0,monthly,False
+THM-073,Europe,1.5,0.253,intermittent,2304.0,quarterly / 2-of-3,False
+THM-073,India,3.0,0.128,intermittent,3075.0,quarterly / 2-of-3,False
+THM-073,Middle East & Africa,1.0,0.182,smooth,904.0,monthly,False
+THM-073,North America,1.5,0.248,intermittent,2273.0,quarterly / 2-of-3,False
+THM-074,Asia Pacific,1.0,0.084,smooth,4037.0,monthly,False
+THM-074,Europe,1.0,0.087,smooth,2803.0,monthly,False
+THM-074,India,1.0,0.084,smooth,2726.0,monthly,False
+THM-074,Latin America,1.0,0.107,smooth,1751.0,monthly,False
+THM-074,Middle East & Africa,1.0,0.194,smooth,877.0,monthly,False
+THM-074,North America,2.0,0.058,intermittent,2618.0,every 2nd month,False
+THM-075,Asia Pacific,1.458,1.464,lumpy,1668.0,quarterly / 2-of-3,False
+THM-075,Europe,1.458,0.093,intermittent,2535.0,quarterly / 2-of-3,False
+THM-075,India,2.0,0.633,lumpy,1235.0,every 2nd month,False
+THM-075,Latin America,1.091,0.156,smooth,2070.0,yearly gap,False
+THM-075,Middle East & Africa,1.0,0.083,smooth,944.0,monthly,False
+THM-075,North America,1.0,0.071,smooth,3160.0,monthly,False
+THM-076,Asia Pacific,1.0,0.081,smooth,3738.0,monthly,False
+THM-076,Europe,1.0,0.116,smooth,2362.0,monthly,False
+THM-076,India,1.5,0.191,intermittent,2382.0,quarterly / 2-of-3,False
+THM-076,Latin America,1.0,0.122,smooth,1052.0,monthly,False
+THM-076,Middle East & Africa,1.091,0.149,smooth,797.0,yearly gap,False
+THM-076,North America,2.692,0.163,intermittent,1400.0,quarterly / 2-of-3,False
+THM-077,Asia Pacific,1.091,0.136,smooth,1231.0,yearly gap,False
+THM-077,Europe,2.917,0.445,intermittent,1428.0,quarterly / 2-of-3,False
+THM-077,India,1.0,0.106,smooth,1665.0,monthly,False
+THM-077,Latin America,1.0,0.095,smooth,2669.0,monthly,False
+THM-077,Middle East & Africa,1.091,0.145,smooth,1180.0,yearly gap,False
+THM-077,North America,1.091,0.065,smooth,1906.0,yearly gap,False
+THM-078,Asia Pacific,3.0,0.073,intermittent,1105.0,quarterly / 2-of-3,False
+THM-078,Europe,1.091,0.089,smooth,2330.0,yearly gap,False
+THM-078,India,3.0,0.063,intermittent,2129.0,quarterly / 2-of-3,False
+THM-078,Latin America,1.0,0.135,smooth,1599.0,monthly,False
+THM-078,Middle East & Africa,2.0,0.122,intermittent,533.0,every 2nd month,False
+THM-079,Europe,1.0,0.07,smooth,1300.0,monthly,False
+THM-079,India,1.0,0.065,smooth,1709.0,monthly,False
+THM-079,Latin America,1.0,0.123,smooth,3671.0,monthly,False
+THM-079,Middle East & Africa,1.944,0.154,intermittent,634.0,irregular,False
+THM-079,North America,1.094,0.086,smooth,2711.0,yearly gap,False
+THM-080,Europe,1.0,0.107,smooth,1729.0,monthly,False
+THM-080,Latin America,1.091,0.249,smooth,840.0,yearly gap,False
+THM-080,Middle East & Africa,1.0,0.197,smooth,659.0,monthly,False
+THM-080,North America,1.944,0.112,intermittent,2008.0,every 2nd month,False

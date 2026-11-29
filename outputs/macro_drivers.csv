@@ -1,0 +1,8 @@
+Product_Family,driver_1,driver_2,R2
+Brake & Safety Systems,Auto_Production_YoY_Pct (lag 2),New_Vehicle_Orders_Index (lag 1),0.8
+Chassis & Structural,Auto_Production_YoY_Pct (lag 2),New_Vehicle_Orders_Index (lag 1),0.82
+Electrical Assemblies,New_Vehicle_Orders_Index (lag 2),ISM_Manufacturing_PMI (lag 2),0.9
+Hydraulic Systems,ISM_Manufacturing_PMI (lag 3),New_Vehicle_Orders_Index (lag 2),0.93
+Powertrain Components,New_Vehicle_Orders_Index (lag 2),ISM_Manufacturing_PMI (lag 3),0.78
+Precision Machined Parts,New_Vehicle_Orders_Index (lag 2),ISM_Manufacturing_PMI (lag 2),0.76
+Thermal Management,ISM_Manufacturing_PMI (lag 1),New_Vehicle_Orders_Index (lag 1),0.71
