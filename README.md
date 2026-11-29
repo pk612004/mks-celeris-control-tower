@@ -2,14 +2,24 @@
 
 MKS AI/ML Hackathon, Phase 2 · individual submission · Prakash Kumar (`pk612004`)
 
-> **Judges: 30-second start.** Unzip and double-click `dashboard/control_tower.html` (or run `python open_dashboard.py`).
-> It is one offline file built from the outputs already in `outputs/`; nothing needs to be installed or run first.
+> **Live demo (nothing to install):** https://mks-celeris-control-tower.vercel.app
+> **Repository:** https://github.com/pk612004/mks-celeris-control-tower
+>
+> **Judges: 30-second start.** Open the live demo, or unzip and double-click `index.html` / `dashboard/control_tower.html`
+> (or run `python open_dashboard.py`). It is one offline file built from the outputs already in `outputs/`; nothing needs to be installed or run first.
 > Start with the **Take the 8-step tour** button. **⎙ Save as PDF** prints any page as an A4 sheet. `outputs/submission.csv` is the forecast file.
 
-## Live demo
+## Live demo and deployment
 
-`index.html` in the repository root is the same file as `dashboard/control_tower.html`, so GitHub Pages
-(Settings → Pages → Deploy from a branch → `main` / root) serves the dashboard at `https://<user>.github.io/<repo>/`.
+The dashboard is a single static HTML file (no server, no build), deployed on Vercel:
+**https://mks-celeris-control-tower.vercel.app**
+
+`index.html` in the repository root is the same file as `dashboard/control_tower.html`, so any static host serves it as is.
+Vercel settings used: Application Preset **Other**, Build Command empty, Output Directory `.` (root), Install Command `echo skip`
+(the Python pipeline is not run on the host; its outputs are already in the repository).
+GitHub Pages (Settings → Pages → `main` / root) or Netlify work the same way.
+
+To update the live demo after a new run: `python run_all.py`, copy `dashboard/control_tower.html` to `index.html`, commit and push.
 
 One command turns the raw ERP extract into a cleaned history, an anomaly register, a 19-month
 forecast with P10/P50/P90 ranges, `submission.csv`, and an offline dashboard.
@@ -36,10 +46,10 @@ it into decisions with money attached.
 
 ```bash
 pip install -r requirements.txt          # pandas, numpy, scikit-learn, pytest
-# put the 7 challenge CSVs in ./student_data
+# put the 7 challenge CSVs in ./student_data (the hackathon data is not redistributed in this repository)
 python run_all.py                        # full run incl. 19-month backtest (~9 min on 2 cores)
 python run_all.py --fast                 # reuse the last backtest, refit and rebuild (~4 min)
-python -m pytest tests -q                # unit + business-rule tests
+python -m pytest tests -q                # 23 unit + business-rule tests (22 pass + 1 skipped before a full run)
 open dashboard/control_tower.html        # any browser, works offline
 ```
 
@@ -49,7 +59,7 @@ Outputs land in `./outputs` (every file is written by the pipeline; nothing is t
 | --- | --- |
 | `submission.csv` | Date, SKU_ID, Region, Units_Sold_Forecast — one row per test row |
 | `forecast_final.csv` | P10/P50/P90 units, price, revenue and the business rule applied, per test row |
-| `clean_train.csv` | One row per Date-SKU-Region, shipped units **and** unconstrained demand |
+| `clean_train.csv` | One row per Date-SKU-Region, shipped units **and** unconstrained demand (rebuilt by `run_all.py`; not shipped, 45 MB) |
 | `data_quality_report.csv/.json` | Every issue found, rows affected, action taken (machine-readable) |
 | `anomaly_register.csv` | Every flagged point or series change: category (data error / real event / system event / master-data conflict), reason, action |
 | `backtest_metrics.csv`, `backtest_predictions.csv` | 19-month rolling-origin backtest, WAPE and bias by model, family, region, horizon |
@@ -138,16 +148,16 @@ is not scored by the backtest; its evidence is 6–19 consecutive zero months af
 * Leading indicators: Hydraulic Systems follows ISM PMI by 3 months (corr 0.95), stable over time. Electrical, Powertrain and Precision parts follow New Vehicle Orders; their lag lengthened from 2 to 4–6 months between 2021–23 and 2024–26 (customers book earlier). Chassis' link to auto production broke down in 2026.
 * EV shift: EV parts grew from 0% (2019) to 9.9% (2025) of units; ICE parts fell by a third; three ICE SKUs are replaced by EV/Universal SKUs in the forecast window.
 
-## Dashboard (13 views, one filter bar for family, SKU, region, channel, customer + SKU search)
+## Dashboard (13 pages, one filter bar for product group, product, region, sales channel, customer + product search)
 
-**Control tower (home):** turns the forecast into decisions, recomputed for every filter:
+**The big picture (control tower, home):** turns the forecast into decisions, recomputed for every filter:
 * an auto-written summary of the selection (growth, price vs volume, biggest mover, leading indicator and its lag drift, lost accounts, backtest error);
-* money tiles: revenue next 12 months, safety stock to fund (P90 − P50), revenue lost to stockouts 2019–2026, lost-account revenue, price-rise effect;
+* money tiles: sales next 12 months ($1.54B), spare stock to fund (P90 − P50), sales lost to stockouts 2019–2026 ($93.2M), customers who stopped ordering ($9.4M a year), price-rise effect ($55.3M);
 * a revenue bridge (last 12 → next 12 months: price, volume, new launches, EOL run-off, lost accounts);
-* an action center ranked by money at stake (e.g. hold each SKU's buffer once in a central hub instead of per region, watch the leading indicator, win back lost accounts, run down EOL SKUs, cut the Orion retooling months), each linking to its evidence;
+* a "what to do next" list ranked by money at stake (e.g. hold each SKU's buffer once in a central hub instead of per region, which frees $76.5M for the same 90% cover; watch the leading indicator, win back lost accounts, run down EOL SKUs, cut the Orion retooling months), each linking to its evidence;
 * a family health matrix (sparkline history → forecast, growth, EV share, leading indicator with lag then → now, confidence from backtest WAPE).
 
-**Guided tour:** 8-step walkthrough of the key insights for a demo (button in the sidebar).
+**Guided tour:** "Take the 8-step tour" walks through the key insights (button in the sidebar).
 
 **Save as PDF:** the ⎙ button prints the current view (with its filters) as a clean A4 landscape page for people who will not open the HTML.
 
@@ -168,6 +178,21 @@ Future sales: Forecast & how accurate (history + P10/P50/P90 on one timeline, ba
 * Choosing the macro model's drivers on only the most recent 24 or 36 months (to follow the lag drift) was tested and raised its family-month error from 9.5% to 19–23% on the 2025-03 fold, so drivers are chosen on 2021–2026.
 * The Orion retooling depth (×0.2) is taken from the measured Nexon strike (×0.21).
 * Macro correlations include the 2020–21 COVID swing; they are leading signals, not causal effects.
+* The live demo is a static page: the filters, what-if sliders and downloads all run in the browser on data embedded in the page.
+
+## Repository layout
+
+```
+index.html                  dashboard (same as dashboard/control_tower.html), served by the live demo
+run_all.py                  runs the whole pipeline
+open_dashboard.py           opens the dashboard in the default browser
+pipeline/                   clean, anomalies, drivers, features, model, macro_adjust, forecast, build_dashboard
+pipeline/dashboard_template.html, pipeline/fonts/   dashboard template and embedded fonts (Archivo Black, DM Sans)
+outputs/                    every result file, incl. submission.csv
+tests/test_pipeline.py      unit and business-rule tests
+requirements.txt
+```
+
 ## Use of AI tools (transparency)
 
 This submission was built with substantial help from an AI assistant (Claude by Anthropic): drafting and debugging
